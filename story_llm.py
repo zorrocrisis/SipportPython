@@ -1,18 +1,29 @@
 """
 story_llm.py
 ------------
-Turns an already-selected log pool into text via an LLM call through
-OpenRouter, in one of two modes:
-  - "narrative": a short prose chronicle (the original/default mode).
-  - "dialogue": dialogue-only output (PLACEHOLDER PROMPT -- see
-    PROMPTS["dialogue"] below; drop in the real prompt before using
-    this mode).
+Turns an already-selected log pool (or a generated narrative) into text
+via one call to an OpenAI-compatible chat-completions endpoint, in one of
+three modes:
+  - "narrative": a short prose chronicle from the log pool (default).
+  - "dialogue": character dialogue directly from the log pool.
+  - "dialogue_from_narrative": character dialogue from a narrative.
 
-SECURITY NOTE: the OpenRouter API key is read from the OPENROUTER_API_KEY
-environment variable instead -- set it before running, e.g. (PowerShell):
+Each mode's system prompt is read from prompts/<mode>.txt (see
+get_prompt). The endpoint and model are read from models/provider_URL.txt
+and models/model_URL.txt (see get_provider_url / get_model_url). Both
+folders are searched in the same order: the STORY_PROMPTS_DIR / MODELS_DIR
+override, then a folder next to the exe and the copy bundled in it (when
+frozen by PyInstaller), then the folder next to this file.
 
-    $env:OPENROUTER_API_KEY = "sk-or-v1-..."
-    python testing.py
+An optional cast block (other characters in the events, built by the C#
+mod) is added to the prompt. Temporary server errors are retried with
+backoff (see _post_with_retry).
+
+SECURITY NOTE: the API key is read from the GEMINI_API_KEY environment
+variable, never from a file -- set it before running, e.g. (PowerShell):
+
+    $env:GEMINI_API_KEY = "..."
+    python sipport.py
 """
 
 import os
@@ -219,7 +230,7 @@ def generate_story_llm(characters_bios, supporting_content, mode="narrative", ca
         Labels of the logs currently selected in the "Final Log Pool" ("narrative" and "dialogue" modes)
         OR a narrative based on the final logs ("dialogue_from_narrative" mode)
     mode : "narrative" | "dialogue" | "dialogue_from_narrative"
-        Which system prompt (see PROMPTS above) to use.
+        Which system prompt (prompts/<mode>.txt) to use.
     return_usage : bool
         If False (default -- unchanged from before), returns just the
         generated text, same as always. If True, returns a

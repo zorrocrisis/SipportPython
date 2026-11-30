@@ -3,7 +3,7 @@
 *Write right after the session.*
 
 - **Save name:** <...>
-- **In-game span:** <e.g. day 4 to day 7>
+- **In-game span:** <e.g. day 2, 6h to 21h>
 - **Log folder copied from:** SaveData/SipportLogs/<date>
 
 ## What actually happened

@@ -71,6 +71,7 @@ actually uses.
  
 import argparse
 import json
+import os
 import sys
 
 from log_selection import select_final_dialogue_channel_pool
@@ -172,8 +173,14 @@ def run_demo(full_log=None, characters_bios_log=None, seed=42):
     if full_log is None or characters_bios_log is None:
         full_log, characters_bios_log = pipeline.resolve_input_paths()
 
+    # Read the bios before the (slow) preprocessing, so a wrong path fails at once.
+    if not os.path.isfile(characters_bios_log):
+        raise FileNotFoundError(f"Character bios file not found: {characters_bios_log}")
+    with open(characters_bios_log, "r", encoding="utf-8", errors="ignore") as f:
+        characters_bios = f.read()
+
     pipeline_state = pipeline.run_preprocessing(full_log, seed=seed)
-    pipeline_state["characters_bios"] = characters_bios_log
+    pipeline_state["characters_bios"] = characters_bios
     dashboard = build_dashboard(pipeline_state)
     dashboard.servable(title="Log Dendrogram Explorer")
 

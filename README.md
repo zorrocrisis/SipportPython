@@ -90,7 +90,7 @@ Explicit path arguments (`--full-log`, `--bios-log`, ...) override both, so the 
 
 ### Pre-configured Example Scenarios
 
-`config.py` also defines default input file paths (`FULL_LOG_FILE`, `CHARACTERS_BIOS_LOG_FILE`) that point to sample datasets in `Test Scenarios/` (e.g. `all_events_complete_C3Adjusted.txt`, `demo_all_events_complete.txt`, `bios.txt`). They are used when no paths are passed, so the pipeline can be run without supplying custom log files.
+`config.py` also defines default input file paths (`FULL_LOG_FILE`, `CHARACTERS_BIOS_LOG_FILE`) that point to sample datasets in `Test Scenarios/`. They are used when no paths are passed, so the pipeline can be run without supplying custom log files. The active pair is `demo_all_events_complete.txt` with `demo_all_events_charactersbios.txt`, whose bios match the log's colonists; other scenarios are kept commented out for quick swapping. The dashboard reads the bios file at start-up and stops with an error if it is missing.
 
 ---
 

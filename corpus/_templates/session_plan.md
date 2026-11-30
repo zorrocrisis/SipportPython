@@ -3,7 +3,7 @@
 *Write before playing. Keep it short; this is a plan, not the gold.*
 
 - **Loaded from:** <new colony / save name of the previous session>
-- **Planned length:** <e.g. 3 in-game days>
+- **Planned length:** 1 in-game day (6h to 21h)
 
 ## Threads
 

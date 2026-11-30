@@ -20,7 +20,7 @@ from experiments.common.data import is_dialogue, parse_colonists, parse_line
 REQUIRED_SESSION_FILES = ("session_plan.md", "event_logs.txt", "formatted_event_logs.txt", "character_bios.txt",
                           "notes.md")
 PLACEHOLDER = re.compile(r"<[a-z_ /.,'-]+>|<\.\.\.>", re.IGNORECASE)
-SESSION_DIR = re.compile(r"^s(\d+)$")
+SESSION_DIR = re.compile(r"^s(\d+)$", re.IGNORECASE)  # s1 or S1
 
 
 class Report:

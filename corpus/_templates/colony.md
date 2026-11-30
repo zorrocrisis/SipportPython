@@ -9,7 +9,7 @@
 
 ## Settings kept the same for every session
 
-- **Session length:** <e.g. 3 in-game days>
+- **Session length:** 1 in-game day (6h to 21h)
 - **Dev mode:** <only for planned events>
 - **Anything else:**
 

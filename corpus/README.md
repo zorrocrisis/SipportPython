@@ -16,10 +16,12 @@ python -m experiments.corpus_validate
 
 **One session = one map load = one log folder.** The mod creates a new folder under `SaveData/SipportLogs/<date>` each time a map is loaded (`ModPaths.SetLoggingFolder`). Play a session in one sitting: load, play, press F9, save, quit. Don't reload mid-session; that starts a new folder and splits the session in two.
 
+**Sessions are 1 in-game day, 6h to 21h.** The night between two sessions (21h to 6h) is played in its own load, so it gets its own log folder. Those night folders aren't part of the corpus and aren't sifted, but **keep them** (don't delete them): if something notable happens overnight, it would otherwise fall between sessions. Note anything notable from a night in the next session's `notes.md`.
+
 ## 2. Before you record anything
 
 1. **Finalise the definition of interesting continuity** in [`CONTINUITY.md`](CONTINUITY.md). The session plans and, later, the gold matches should both follow it.
-2. **Fix the play settings** you'll keep the same within a colony: session length (the same number of in-game days per session, e.g. 3), game speed habits, and whether dev mode is allowed (yes, but only for planned events, see §4).
+2. **Fix the play settings** you'll keep the same within a colony: session length (1 in-game day per session, 6h to 21h, see §1), game speed habits, and whether dev mode is allowed (yes, but only for planned events, see §4).
 3. **Keep in-game dialogue out of the recordings.** Dialogue the game shows is also written into `event_logs.txt` (the pilot's session 1 has 4 such lines), and `MainEventLogGatherer` triggers dialogue checks periodically while `ModConfig.EnableSupport` is on. Turn that off for recording, or at least don't load or trigger dialogue (L, K, F10, LeftAlt, M). The validator warns if dialogue lines turn up in an event log.
 
 ## 3. Per colony
@@ -55,13 +57,13 @@ python -m experiments.corpus_validate
 
 ## 5. Colony designs (first round)
 
-Each colony gets one design and is played for **3 sessions of 3 in-game days**. Only the planned event differs; everything else is the same across colonies.
+Each colony gets one design and is played for **3 sessions of 1 in-game day (6h to 21h)**. Only the planned event differs; everything else is the same across colonies.
 
 | colony | design | planned event | why |
 |---|---|---|---|
 | **c01** | normal playthrough | none: progress the colony, trigger nothing | baseline: how much continuity arises from ordinary play |
-| **c02** | raid | a raid on **day 2 of s1** (dev mode) | a strong, late thread: its aftermath (injuries, burials, prisoners, repairs) carries into s2 and s3 |
-| **c03** | noteworthy event | **Refugee chased** on **day 1 of s1** (dev mode): a refugee arrives pursued by raiders; accept them | a new character plus a fight on arrival: character continuity (the newcomer's relationships and integration) and the pursuers, with time to develop within s1 and beyond |
+| **c02** | raid | a raid at about the **5-minute mark (real time) of s1** (dev mode) | a strong thread early on: its aftermath (injuries, burials, prisoners, repairs) carries into s2 and s3 |
+| **c03** | noteworthy event | **Refugee pod crash** in **s1** (dev mode): a refugee crashes nearby in a transport pod, downed; rescue and heal them, and accept them if they offer to join | a new character, no fight: character continuity (the newcomer's recovery, joining, relationships and integration), with time to develop within s1 and beyond |
 
 Planned events always happen in **session 1**, so two later sessions (s2, s3) can show their consequences. The RC links each session's dialogue to the next session, so an event in s3 would have no later session to continue in.
 
@@ -107,4 +109,40 @@ For each colony, in session order:
 2. Use that dialogue as the RC reference for session *n+1*.
 3. Write gold matches and topic tags for session *n+1* from what happened, following `CONTINUITY.md`.
 
-These scripts don't exist yet; they will be built on the pilot code (`experiments/`) once the first sessions are in.
+Steps 1 and 2 are done by:
+
+```
+python -m experiments.corpus_generate [--colony C01] [--system-certs] [--dry-run] [--overwrite] [--no-cast-block]
+```
+
+Sessions that already have `generated/<condition>/` are kept, so a new colony can be added without touching the others; `--overwrite` regenerates them.
+
+- **Conditions**, each its own chain s1 → s2 → s3: `original` (the RC scores past dialogue by its own text, as the game does today) and `provenance` (the RC scores each past dialogue line through its source logs). Both: share 0.5, 12 logs, AC seed 42, CC `nearest`, NCD, every event a CC candidate.
+- **Cast block**: built from the game's `generated_cast_block.txt` lines of this session and the earlier ones (a later line replaces an earlier one for the same name), keeping the actors named in the pool; colonists are left out. Actors carry over between sessions, e.g. raiders killed in s1 and buried in s2. The status is the one at the end of the session the line came from, so it can be out of date. The first round (C01–C03) was generated **without** a cast block; `--no-cast-block` reproduces that.
+- **The RC reference is the previous session only**: session *n*'s RC sees session *n−1*'s dialogue (s3 sees s2's, not s1's). A thread from s1 reaches s3 only if s2's dialogue carried it on. s1 has no reference, so the AC fills its whole pool; s1 is identical in both conditions.
+- **Narrative**: the game's prompt (`prompts/narrative.txt`) on the pool, as the game sends it.
+- **Dialogue and provenance**: `experiments/corpus_prompts/dialogue_from_narrative_sources.txt`, the game's dialogue prompt plus a `sources` field. Its input is the narrative followed by the pool's logs, numbered, and each line cites the logs it is about. A cited past dialogue line stands for its own sources, so provenance always ends in event logs. Both conditions use this step. The rule "Address only [N]; don't put another name right after '[N],'" was added (to both prompts) after the first round, so C01–C03 were generated without it.
+- **Logging**: as `DialogueManager.LogDialogue` writes it (`{speaker} said '{line}'`), one minute apart after the session's last event. "[N]" becomes the listener, picked from the other colonists in turn, skipping anyone the line itself names.
+- **Model**: the one `story_llm` is configured with (currently `gemini-3.5-flash-lite`). Replies are cached in `corpus/_llm_cache/`, so reruns make no new calls unless an input changes. A change upstream (a session's dialogue) changes every later session in that chain.
+- **Repairs**: replies that aren't valid JSON in a known way (`- field:` instead of `"field":`, a misspelt `colonist` key, sources written as `[[1], [4]]`) are repaired and listed under *Problems* in that session's `summary.md`.
+
+Per session and condition, `generated/<condition>/` holds:
+
+| file | what |
+|---|---|
+| `summary.md` | pool (with channel), RC pairs, narrative, dialogue with cited sources: start here |
+| `pool.txt` | the pool as the LLM receives it |
+| `narrative.md` | the narrative |
+| `dialogue.json` | the dialogue step's reply, parsed |
+| `dialogue_logs.txt` | the dialogue as game log lines (the next session's RC reference) |
+| `provenance.json` | per dialogue line: cited pool numbers and source log lines |
+| `rc_reference.txt` | the previous session's dialogue, which this session's RC used (not in s1) |
+| `meta.json` | parameters, model, prompts, cache keys, pool with channels, RC pairs, problems |
+
+**Known limitations**
+
+- In the first round, colonists who join during a session (C03's Clover, in S2) have no dialogue until the next session, because `character_bios.txt` was written only when the session's map loads. The mod now rewrites it when someone joins, so in later recordings the joiner is in that session's bios. Colonists who leave or die stay in it until the next load.
+- One generation per session and condition; LLM variance isn't measured.
+- The listener is chosen offline; in the game it is whoever the speaker meets.
+
+Step 3 (gold) is the author's.

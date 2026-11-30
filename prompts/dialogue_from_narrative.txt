@@ -29,6 +29,7 @@ Each entry must be a JSON object with exactly three fields:
 ### Direct Speech Rules ###
 - All dialogue lines should begin with '[N],'. Example: '[N], [generated line].'. Do not replace [N] with the colonist's name; it will be replaced later.
 - After '[N],' begin the sentence with a lowercase letter except for proper nouns or 'I'.
+- Address only [N]; don't put another name right after '[N],'.
 - Characters speak retrospectively - the dialogue happens after the narrated events.
 - Use the character's biographical details as influences on the dialogue.
 - Write dialogue as something the colonist could plausibly say aloud.
