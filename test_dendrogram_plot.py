@@ -439,7 +439,8 @@ class TestCreateDendrogramNew:
         fig = dendrogram_plot.create_dendrogram_new(root_0, labels, depth_map)
         # n=6 labels -> fig_width = max(750, min(1000, 50*6=300)) = 750
         assert fig.layout.width == 750
-        assert fig.layout.height == 1560
+        # height = max(2000, root merge distance * 1.05); NCD distances are <= ~1, so 2000
+        assert fig.layout.height == max(2000, root_0.dist * 1.05) == 2000
 
 
 if __name__ == "__main__":

@@ -200,30 +200,28 @@ class TestRunPreprocessHeadless:
     def test_success_prints_expected_shape_and_logs_metrics(self, test_files, isolated_metrics_log, capsys):
         state = fake_pipeline_state(unique_logs=("A", "B", "C"), after_filtering=("A", "C"))
         with patch("pipeline.run_preprocessing", return_value=state) as mock_run:
-            sipport.run_preprocess_headless(test_files["full_log"], test_files["bios"])
+            sipport.run_preprocess_headless(test_files["full_log"], seed=7)
 
         out = json.loads(capsys.readouterr().out)
         assert out["unique_logs"] == ["A", "B", "C"]
-        assert out["unique_logs_after_filtering"] == ["A", "C"]
         assert "counts" in out and "visibility" in out
 
-        mock_run.assert_called_once_with(test_files["full_log"], test_files["bios"])
+        mock_run.assert_called_once_with(test_files["full_log"], seed=7)
 
         records = read_metrics(isolated_metrics_log)
         assert len(records) == 1
         assert records[0]["success"] is True
         assert records[0]["unique_log_count"] == 3
-        assert records[0]["unique_log_count_after_filtering"] == 2
         assert records[0]["duration_seconds"] >= 0
 
     def test_resolves_paths_via_pipeline_when_not_given(self, test_files, isolated_metrics_log):
         state = fake_pipeline_state()
         with patch("pipeline.resolve_input_paths", return_value=(test_files["full_log"], test_files["bios"])) as mock_resolve, \
              patch("pipeline.run_preprocessing", return_value=state) as mock_run:
-            sipport.run_preprocess_headless(None, None)
+            sipport.run_preprocess_headless(None)
 
-        mock_resolve.assert_called_once()
-        mock_run.assert_called_once_with(test_files["full_log"], test_files["bios"])
+        mock_resolve.assert_called_once_with(need_bios=False)
+        mock_run.assert_called_once_with(test_files["full_log"], seed=42)
 
     def test_failure_still_propagates_with_metrics_logged_first(self, test_files, isolated_metrics_log):
         """
@@ -316,7 +314,8 @@ class TestRunSelectHeadless:
 # -----------------------------------------------------------------------
 class TestRunGenerateFromLogs:
     def test_missing_final_log_pool_short_circuits(self, test_files, isolated_metrics_log, capsys):
-        args = MagicMock(final_log_pool=None, characters_bios_log=test_files["bios"], generation_mode="narrative")
+        args = MagicMock(final_log_pool=None, characters_bios_log=test_files["bios"], generation_mode="narrative",
+                         cast_block_path=None)
         sipport.run_generate_from_logs(args)
 
         out = json.loads(capsys.readouterr().out)
@@ -335,6 +334,7 @@ class TestRunGenerateFromLogs:
             final_log_pool=test_files["final_log_pool"],
             characters_bios_log=test_files["bios"],
             generation_mode="narrative",
+            cast_block_path="cast_block.txt",
         )
         fake_logs = ["Colonist Ava planted crops.[x5][NV]", "A meteor shower struck the base.[x1][V]"]
 
@@ -347,12 +347,14 @@ class TestRunGenerateFromLogs:
             bios_path=test_files["bios"],
             supporting_content="\n\n".join(fake_logs),
             generation_mode="narrative",
+            cast_block_path="cast_block.txt",
         )
 
 
 class TestRunGenerateFromNarrative:
     def test_missing_input_narrative_path_short_circuits(self, isolated_metrics_log, capsys):
-        args = MagicMock(input_narrative_path=None, characters_bios_log="bios.txt", generation_mode="narrative")
+        args = MagicMock(input_narrative_path=None, characters_bios_log="bios.txt", generation_mode="narrative",
+                         cast_block_path=None)
         sipport.run_generate_from_narrative(args)
 
         out = json.loads(capsys.readouterr().out)
@@ -373,6 +375,7 @@ class TestRunGenerateFromNarrative:
             input_narrative_path=test_files["narrative"],
             characters_bios_log=test_files["bios"],
             generation_mode="narrative",  # deliberately NOT dialogue_from_narrative
+            cast_block_path="cast_block.txt",
         )
 
         with patch.object(sipport, "run_generate_headless") as mock_generate:
@@ -382,6 +385,7 @@ class TestRunGenerateFromNarrative:
             bios_path=test_files["bios"],
             supporting_content="The colony endured a long winter.",
             generation_mode="dialogue_from_narrative",
+            cast_block_path="cast_block.txt",
         )
 
 
@@ -413,6 +417,7 @@ class TestRunGenerateHeadless:
             characters_bios="Ava: a hardy farmer.\n",
             supporting_content="the logs",
             mode="narrative",
+            cast_block=None,
             return_usage=True,
         )
 

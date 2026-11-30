@@ -652,7 +652,7 @@ if __name__ == "__main__":
     args = parse_args()
 
     if args.mode == "preprocess":
-        run_preprocess_headless(args.full_log, args.characters_bios_log)
+        run_preprocess_headless(args.full_log, seed=args.seed)
     elif args.mode == "select":
         run_select_headless(args)
     elif args.mode == "generate_from_logs":
