@@ -12,16 +12,21 @@ A compression-based log analysis, hierarchical clustering, and LLM narrative gen
   - [Game Host Integration (`RUNNING_WITHIN_GAME`)](#game-host-integration-running_within_game)
   - [Pre-configured Example Scenarios](#pre-configured-example-scenarios)
 - [Environment Setup & API Key](#environment-setup--api-key)
-- [Configuring LLM Settings & Prompts (`story_llm.py`)](#configuring-llm-settings--prompts-story_llmpy)
-  - [Endpoint URL & Model Configuration](#endpoint-url--model-configuration)
-  - [Customizing System Prompts & Generation Modes](#customizing-system-prompts--generation-modes)
+- [Configuring the LLM (`story_llm.py`)](#configuring-the-llm-story_llmpy)
+  - [Provider & Model (`models/`)](#provider--model-models)
+  - [Prompts & Generation Modes (`prompts/`)](#prompts--generation-modes-prompts)
 - [Core Pipeline & Main Python Functions](#core-pipeline--main-python-functions)
   - [1. Preprocessing (`pipeline.py`)](#1-preprocessing-pipelinepy)
   - [2. Log Selection & Tree Traversal (`log_selection.py`)](#2-log-selection--tree-traversal-log_selectionpy)
   - [3. LLM Narrative Generation (`story_llm.py`)](#3-llm-narrative-generation-story_llmpy)
   - [4. Dashboard & Server (`dashboard.py` & `server.py`)](#4-dashboard--server-dashboardpy--serverpy)
-- [Live Interactive Demo (`main_demo.py`)](#live-interactive-demo-main_demopy)
+- [Entry Point (`sipport.py`)](#entry-point-sipportpy)
+  - [Interactive Dashboard](#interactive-dashboard)
+  - [Headless CLI Modes](#headless-cli-modes)
+  - [Run Logging](#run-logging)
 - [Building an Isolated Executable with PyInstaller](#building-an-isolated-executable-with-pyinstaller)
+- [Tests](#tests)
+- [Experiments & Corpus](#experiments--corpus)
 
 ---
 
@@ -34,7 +39,8 @@ Key capabilities:
 - **Hierarchical Clustering**: Constructs a canonical dendrogram tree using average linkage.
 - **Dynamic Tree Zooming**: Collapses subtrees below an NCD threshold using medoid-based representative selection.
 - **Traversal Strategies**: Selects representative log pools via random walk or least-frequent branch descent.
-- **LLM Narrative Synthesis**: Transforms selected log pools and character bios into stories or character dialogues.
+- **Reference Sifting Channel**: Pairs events from the current session with past dialogue lines by NCD, so the pool can continue earlier threads.
+- **LLM Narrative Synthesis**: Transforms selected log pools, character bios and an optional cast block into stories or character dialogue.
 
 ---
 
@@ -42,19 +48,27 @@ Key capabilities:
 
 | Module / File | Description |
 | :--- | :--- |
-| `config.py` | Static configuration: `RUNNING_WITHIN_GAME` flag, NCD thresholds (`INITIAL_NCD_THRESHOLD = 0.5`), example scenario paths, CSS styling, and backup story fallbacks. |
+| `sipport.py` | Central entry point: interactive dashboard and the headless JSON CLI modes called by the C# mod. |
+| `sipport.spec` | PyInstaller spec file for bundling the framework into a standalone binary (`dist/sipport/`). |
+| `config.py` | Static configuration: `RUNNING_WITHIN_GAME` flag, NCD thresholds (`INITIAL_NCD_THRESHOLD = 0.5`), `MAX_LOG_LINES`, example scenario paths, CSS styling, and backup story fallbacks. |
 | `compression_algorithms.py` | Compression wrappers (`zlib` Deflate) returning compressed payload sizes in bytes. |
 | `ncd_data.py` | In-memory NCD calculations, log line normalization, deduplication, and timestamp extraction. |
 | `tree_utils.py` | Structural tree operations: node depth assignment, subtree frequency aggregation, medoid calculation, and NCD threshold collapsing. |
 | `traversal_strategies.py` | Branch selection algorithms (`Random` vs. `Least Frequent` branch descent). |
-| `pipeline.py` | Main end-to-end processing pipeline (log ingestion -> NCD matrix -> SciPy linkage tree). |
-| `log_selection.py` | Headless log selection wrapper and chronological reordering of selected log pools. |
-| `story_llm.py` | LLM client, prompt templates, and generation modes for OpenRouter / OpenAI-compatible API endpoints. |
+| `pipeline.py` | End-to-end preprocessing (log ingestion -> NCD matrix -> SciPy linkage tree), plus the reference-channel variant. |
+| `log_selection.py` | Headless log selection, the reference-channel pool, and chronological reordering of selected log pools. |
+| `story_llm.py` | LLM client (OpenAI-compatible chat completions, with retries) and prompt loading. |
+| `prompts/` | System prompts, one file per generation mode (`narrative.txt`, `dialogue.txt`, `dialogue_from_narrative.txt`). |
+| `models/` | `provider_URL.txt` (endpoint) and `model_URL.txt` (model id). |
 | `dashboard.py` | Panel UI construction and Plotly dendrogram visualization callbacks. |
 | `dendrogram_plot.py` | Custom Plotly dendrogram renderer with zoom bounds and red traversal path highlighting. |
 | `server.py` | Local web server launcher for Panel with port detection and auto-shutdown logic. |
-| `main_demo.py` | Central entry point supporting both interactive GUI and headless JSON CLI modes. |
-| `main_demo.spec` | PyInstaller spec file for bundling the framework into a standalone binary. |
+| `build_backup_page.py` | Writes `backup_story.html`, a self-contained fallback page showing `config.BACKUP_STORY_*`. Rerun after editing the backup story. |
+| `run_metrics.jsonl` | Append-only record of every `sipport.py` run (see [Run Logging](#run-logging)). |
+| `Test Scenarios/` | Sample logs, bios and cast blocks for local runs. |
+| `test_*.py` | Unit tests for the CLI, tree utilities and dendrogram plot. |
+| `experiments/` | Offline experiments (pilot studies, corpus generation and validation). See `experiments/README.md`. |
+| `corpus/` | Recorded sessions for the two-channel sifting study. See `corpus/README.md`. |
 
 ---
 
@@ -62,81 +76,79 @@ Key capabilities:
 
 ### Game Host Integration (`RUNNING_WITHIN_GAME`)
 
-`config.py` includes a hard-coded flag that controls whether the framework is operating as an embedded module within an external game host process (e.g., a C# enabler/mod host):
+`config.py` includes a hard-coded flag that controls whether the framework is operating as an embedded module within an external game host process (e.g., the C# RimWorld mod):
 
 ```python
 # In config.py:
-RUNNING_WITHIN_GAME = True  # Set to True when running inside the game enabler (C# host process)
+RUNNING_WITHIN_GAME = False  # Set to True when running inside the game enabler (C# host process)
 ```
 
-- **Set to `True`**: Keep this as `True` if you plan to access the Python code or compiled `.exe` from within a game or C# host process.
-- **Set to `False`**: Change to `False` if running standalone, during local CLI debugging, or when executing outside the game environment.
+- **Set to `True`**: when the Python code or compiled `.exe` is called from within the game or a C# host process that passes input paths over stdin.
+- **Set to `False`** (current default): when running standalone, during local CLI debugging, or outside the game.
+
+Explicit path arguments (`--full-log`, `--bios-log`, ...) override both, so the mod can pass paths directly regardless of this flag.
 
 ### Pre-configured Example Scenarios
 
-`config.py` also defines pre-configured example scenarios and default input file paths (referencing sample datasets in `Test Scenarios/`, such as `demo_all_events_complete.txt` and `demo_all_events_charactersbios.txt`). You can utilize these built-in scenario configurations to test pipeline execution without supplying custom log files.
+`config.py` also defines default input file paths (`FULL_LOG_FILE`, `CHARACTERS_BIOS_LOG_FILE`) that point to sample datasets in `Test Scenarios/` (e.g. `all_events_complete_C3Adjusted.txt`, `demo_all_events_complete.txt`, `bios.txt`). They are used when no paths are passed, so the pipeline can be run without supplying custom log files.
 
 ---
 
 ## Environment Setup & API Key
 
-The LLM narrative generator (`story_llm.py`) connects to an external OpenRouter or OpenAI-compatible endpoint. To authenticate, you must set the `OPENROUTER_API_KEY` environment variable in your terminal before running the script.
-
-### Setting the Environment Variable
+The LLM client (`story_llm.py`) reads its API key from the `GEMINI_API_KEY` environment variable. Set it in your terminal before running:
 
 #### Windows (PowerShell)
 ```powershell
-$env:OPENROUTER_API_KEY = "sk-or-v1-your-api-key-here"
-python main_demo.py
+$env:GEMINI_API_KEY = "your-api-key-here"
+python sipport.py
 ```
 
 #### Windows (Command Prompt)
 ```cmd
-set OPENROUTER_API_KEY=sk-or-v1-your-api-key-here
-python main_demo.py
+set GEMINI_API_KEY=your-api-key-here
+python sipport.py
 ```
 
 #### Linux / macOS (Bash / Zsh)
 ```bash
-export OPENROUTER_API_KEY="sk-or-v1-your-api-key-here"
-python main_demo.py
+export GEMINI_API_KEY="your-api-key-here"
+python sipport.py
 ```
 
-*Note: If `OPENROUTER_API_KEY` is not detected, `story_llm.py` will raise a `RuntimeError` on generation requests.*
+*Note: if `GEMINI_API_KEY` is not set, `story_llm.py` raises a `RuntimeError` on generation requests. Headless modes report it in the JSON `error` field instead of crashing.*
 
 ---
 
-## Configuring LLM Settings & Prompts (`story_llm.py`)
+## Configuring the LLM (`story_llm.py`)
 
-### Endpoint URL & Model Configuration
+### Provider & Model (`models/`)
 
-If you want to route requests to a custom LLM endpoint (e.g., local server like LM Studio, Ollama, vLLM, or another API provider), you can manually change the hard-coded endpoint settings directly in `story_llm.py`:
+The endpoint and model are read from two plain text files, so they can be changed without editing code or rebuilding the executable:
 
-```python
-# In story_llm.py:
+| File | Content (current) |
+| :--- | :--- |
+| `models/provider_URL.txt` | `https://generativelanguage.googleapis.com/v1beta/openai/chat/completions` |
+| `models/model_URL.txt` | `gemini-3.5-flash-lite` |
 
-# 1. Base URL for chat completions
-OPENROUTER_URL = "https://openrouter.ai/api/v1/chat/completions"  # Modify this URL if using a custom server
+Any OpenAI-compatible chat-completions endpoint works (OpenRouter, a local LM Studio / Ollama / vLLM server, ...): put its URL in `provider_URL.txt` and the model id in `model_URL.txt`.
 
-# 2. Model Identifier
-OPENROUTER_MODEL = "qwen/qwen3.8-27b:free"  # Change to your target model ID
+The `models` folder is searched in this order:
+1. The folder in the `MODELS_DIR` environment variable, if set.
+2. When running as the PyInstaller executable: a `models/` folder next to the `.exe` (editable without rebuilding), then the copy bundled inside it.
+3. `models/` next to `story_llm.py`.
 
-# 3. Request Timeout
-REQUEST_TIMEOUT_SECONDS = 120
-```
+Temporary server errors (429, 500, 502, 503, 504) are retried with backoff, capped at 15 seconds of waiting in total. The request timeout is `REQUEST_TIMEOUT_SECONDS = 120`.
 
-To switch endpoints, edit `OPENROUTER_URL` to point to your target server (e.g., `http://localhost:1234/v1/chat/completions`).
+### Prompts & Generation Modes (`prompts/`)
 
-### Customizing System Prompts & Generation Modes
+Each generation mode loads its system prompt from `prompts/<mode>.txt`; edit those files to change the output style, formatting or constraints. The prompts folder is searched the same way as `models/`, with `STORY_PROMPTS_DIR` as the override.
 
-You can customize the LLM's output style, formatting, and behavioral constraints by editing the prompt templates in `story_llm.py`. The framework supports three distinct prompt modes:
+1. **Narrative from logs (`mode="narrative"`)**: turns the selected log events and character bios into a prose chronicle.
+2. **Dialogue from logs (`mode="dialogue"`)**: turns the selected log events and character bios directly into character dialogue.
+3. **Dialogue from narrative (`mode="dialogue_from_narrative"`)**: converts a previously generated narrative into character dialogue (JSON lines with `colonist`, `line`, `reported`, `reply`).
 
-1. **Generating a Narrative from Logs (`mode="narrative"`)**:
-   Synthesizes pre-selected log events and character biographies into an atmospheric prose chronicle.
-2. **Generating Dialogue from Logs (`mode="dialogue"`)**:
-   Transforms pre-selected log events and character bios directly into character-driven dialogue exchanges (returned in structured JSON or text format).
-3. **Generating Dialogue from Narrative (`mode="dialogue_from_narrative"`)**:
-   Takes a previously generated prose narrative as input and converts it into character dialogue.
+All modes accept an optional **cast block**: a list of the other characters appearing in the events (raiders, visitors, tamed animals, ...), built by the C# mod, so the LLM knows who they are.
 
 ---
 
@@ -153,7 +165,6 @@ import pipeline
 # Run preprocessing pipeline
 pipeline_state = pipeline.run_preprocessing(
     full_log="Test Scenarios/demo_all_events_complete.txt",
-    characters_bios_log="Test Scenarios/demo_all_events_charactersbios.txt",
     seed=42
 )
 
@@ -162,6 +173,8 @@ unique_logs = pipeline_state["unique_logs"]
 distance_matrix = pipeline_state["distance_matrix"]
 root_0 = pipeline_state["root_0"]  # Canonical SciPy ClusterNode tree
 ```
+
+`pipeline.run_preprocessing_reference_channel(full_log, reference_log_path, seed)` does the same with a file of past dialogue lines, for the reference channel.
 
 ### 2. Log Selection & Tree Traversal (`log_selection.py`)
 Zooms into the canonical tree at a given NCD threshold and applies traversal strategies to pick a representative log pool.
@@ -173,7 +186,7 @@ selection = select_final_log_pool(
     pipeline_state=pipeline_state,
     ncd_threshold=0.5,        # Merge logs below this NCD similarity distance
     control="fixed_depth",    # Options: "fixed_depth" or "target_count"
-    strategy="random",         # Options: "random" or "least_frequent"
+    strategy="random",        # Options: "random" or "least_frequent"
     depth=1,                  # Traversal depth
     target_count=2,           # Desired log pool size (if control="target_count")
     seed=42
@@ -182,20 +195,24 @@ selection = select_final_log_pool(
 print("Selected Log Pool:", selection["final_log_pool_short"])
 ```
 
+`select_final_dialogue_channel_pool(pipeline_state, target_number_of_pairs)` selects the reference channel's event-dialogue pairs from the state built by `run_preprocessing_reference_channel`.
+
 ### 3. LLM Narrative Generation (`story_llm.py`)
-Sends selected logs and character bios to the LLM using one of the three supported prompt modes.
+Sends selected logs and character bios to the LLM using one of the three prompt modes.
 
 ```python
 from story_llm import generate_story_llm
 
 bios_text = "Name: Ava 'Farmer' Smith..."
 log_descriptions = "Colonist Ava planted crops.[x5][NV]\nA meteor shower struck the base.[x1][V]"
+cast_block = "- Gallo: hostile human, from faction Red Hand, male, dead"  # optional
 
 # Mode 1: Generate narrative story from log pool
 narrative = generate_story_llm(
     characters_bios=bios_text,
     supporting_content=log_descriptions,
-    mode="narrative"
+    mode="narrative",
+    cast_block=cast_block
 )
 
 # Mode 2: Generate dialogue directly from log pool
@@ -205,12 +222,14 @@ dialogue = generate_story_llm(
     mode="dialogue"
 )
 
-# Mode 3: Generate dialogue from an existing narrative chronicle
+# Mode 3: Generate dialogue from an existing narrative
 dialogue_from_story = generate_story_llm(
     characters_bios=bios_text,
-    supporting_content=narrative,  # Pass the generated narrative story as input
+    supporting_content=narrative,  # Pass the generated narrative as input
     mode="dialogue_from_narrative"
 )
+
+# return_usage=True returns (text, usage) with token counts and the model id
 ```
 
 ### 4. Dashboard & Server (`dashboard.py` & `server.py`)
@@ -226,16 +245,14 @@ server.serve_dashboard(dashboard, title="Log Dendrogram Explorer")
 
 ---
 
-## Live Interactive Demo (`main_demo.py`)
+## Entry Point (`sipport.py`)
 
-The primary live demo interface is implemented in `main_demo.py`. You can use this to visually explore how compression filtering and tree traversal select representative log events.
-
-### Running the Interactive UI
+### Interactive Dashboard
 
 ```bash
-python main_demo.py
+python sipport.py
 ```
-*(or explicitly: `python main_demo.py demo`)*
+*(or explicitly: `python sipport.py demo`)*
 
 This command:
 1. Runs log preprocessing.
@@ -244,33 +261,66 @@ This command:
 
 ### Headless CLI Modes
 
-`main_demo.py` also provides headless JSON CLI modes (used for automated pipelines or C# game client integration):
+The headless modes are called by the C# RimWorld mod. Each prints one line of JSON to stdout, with no browser window.
+
+| Mode | What it does | Main arguments |
+| :--- | :--- | :--- |
+| `preprocess` | Loads the logs and builds the clustering tree. | `--full-log`, `--bios-log` |
+| `select` | Preprocessing, then selects a final log pool. | `--ncd-threshold`, `--control`, `--strategy`, `--depth`, `--target-count`, `--seed` |
+| `reference_sifting_channel` | Preprocessing with past dialogue, then selects event-dialogue pairs for the reference channel. | `--full-log`, `--reference-log-path`, `--target-reference-channel-count` |
+| `generate_from_logs` | Calls the LLM on an already-selected log pool (no preprocessing, no scipy/numpy import). | `--final-log-pool`, `--bios-log`, `--generation-mode`, `--cast-block-path` |
+| `generate_from_narrative` | Calls the LLM on an already-generated narrative. | `--input-narrative-path`, `--bios-log`, `--generation-mode`, `--cast-block-path` |
 
 ```bash
-# Headless preprocessing JSON output
-python main_demo.py preprocess --full-log "logs.txt" --bios-log "bios.txt"
+# Preprocessing only
+python sipport.py preprocess --full-log "logs.txt" --bios-log "bios.txt"
 
-# Headless selection JSON output
-python main_demo.py select --ncd-threshold 0.5 --control fixed_depth --strategy random
+# Selection
+python sipport.py select --full-log "logs.txt" --bios-log "bios.txt" --ncd-threshold 0.5 --control fixed_depth --strategy random
 
-# Headless story generation from pre-selected log pool file
-python main_demo.py generate_from_logs --final-log-pool "selected_logs.txt" --bios-log "bios.txt" --generation-mode narrative
+# Reference channel: pair this session's events with past dialogue lines
+python sipport.py reference_sifting_channel --full-log "logs.txt" --reference-log-path "dialogue_logs.txt" --target-reference-channel-count 6
+
+# Narrative from a pre-selected log pool, with a cast block
+python sipport.py generate_from_logs --final-log-pool "selected_logs.txt" --bios-log "bios.txt" --generation-mode narrative --cast-block-path "cast_block.txt"
+
+# Dialogue from a generated narrative
+python sipport.py generate_from_narrative --input-narrative-path "narrative.txt" --bios-log "bios.txt" --generation-mode dialogue_from_narrative
 ```
+
+`select` and `generate_*` are separate on purpose: preprocessing is cheap and deterministic, while LLM calls are paid and variable, so the mod can select once and generate several times from the same pool.
+
+### Run Logging
+
+- Every run appends one JSON record to `run_metrics.jsonl` (relative to the working directory; the mod runs the exe from its own folder): mode, paths, durations, success or error, and token usage for generation.
+- Generation modes also overwrite `PythonLogging_generate_<mode>.txt` next to the bios file with the last result, for quick debugging.
 
 ---
 
 ## Building an Isolated Executable with PyInstaller
 
-To bundle the entire framework into a standalone binary that can be deployed or called by an external application (such as a C# host process or game mod) without requiring a Python environment:
-
-Run the following command in the repository root:
+To bundle the framework into a standalone binary that can be called by an external application (such as the C# mod) without a Python environment, run in the repository root:
 
 ```bash
-python -m PyInstaller main_demo.spec
+python -m PyInstaller sipport.spec
 ```
 
 ### Output
-This will build a self-contained executable bundle inside the `dist/` directory:
-- Executable location: `dist/main_demo/main_demo.exe` (Windows) or `dist/main_demo/main_demo` (Linux/macOS)
+- Executable location: `dist/sipport/sipport.exe` (Windows) or `dist/sipport/sipport` (Linux/macOS).
+- `prompts/` and `models/` are bundled inside. A `prompts/` or `models/` folder placed next to the executable takes precedence, so prompts and the model can be changed without rebuilding.
+- The packages used only by the offline experiments (torch, transformers, sentence-transformers, sklearn, ...) are excluded from the build.
 
-You can distribute this executable as an isolated, zero-dependency module for external integrations.
+---
+
+## Tests
+
+```bash
+python -m pytest test_sipport_cli.py test_tree_utils.py test_dendrogram_plot.py experiments/tests
+```
+
+---
+
+## Experiments & Corpus
+
+- `experiments/`: offline studies of the two sifting channels (pilot analyses, corpus generation with `python -m experiments.corpus_generate`, validation with `python -m experiments.corpus_validate`). See `experiments/README.md`.
+- `corpus/`: the recording protocol and recorded sessions for the study. See `corpus/README.md`.
