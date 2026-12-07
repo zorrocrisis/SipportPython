@@ -1,0 +1,83 @@
+[
+  {
+    "colonist": "Antonino 'Toni' Cefalu",
+    "line": "[N], that crash landing still echoes in my mind every time I close my eyes.",
+    "reported": "Toni said that crash landing still echoes in her mind every time she closes her eyes.",
+    "reply": "It gets a little quieter the longer we stay on our feet.",
+    "sources": [
+      1
+    ]
+  },
+  {
+    "colonist": "Antonino 'Toni' Cefalu",
+    "line": "[N], Lucky and Lumi really found each other through all this chaos.",
+    "reported": "Toni said Lucky and Lumi really found each other through all this chaos.",
+    "reply": "They manage to find some light despite everything.",
+    "sources": [
+      3
+    ]
+  },
+  {
+    "colonist": "Antonino 'Toni' Cefalu",
+    "line": "[N], Lumi was chatting about roulette like we aren't living on the edge.",
+    "reported": "Toni said Lumi was chatting about roulette like they aren't living on the edge.",
+    "reply": "Some people just need a distraction from the constant danger.",
+    "sources": [
+      12
+    ]
+  },
+  {
+    "colonist": "Marnon 'Lucky' Navarro",
+    "line": "[N], those raiders hit us out of nowhere when we were completely unprepared.",
+    "reported": "Lucky said those raiders hit them out of nowhere when they were completely unprepared.",
+    "reply": "We were lucky to survive that ambush at all.",
+    "sources": [
+      2
+    ]
+  },
+  {
+    "colonist": "Marnon 'Lucky' Navarro",
+    "line": "[N], my old wreckage stories feel way too close to home now.",
+    "reported": "Lucky said his old wreckage stories feel way too close to home now.",
+    "reply": "At least you're used to dealing with wrecks.",
+    "sources": [
+      1
+    ]
+  },
+  {
+    "colonist": "Marnon 'Lucky' Navarro",
+    "line": "[N], Baccarat stays right by my side no matter what happens.",
+    "reported": "Lucky said Baccarat stays right by his side no matter what happens.",
+    "reply": "A loyal hound is worth more than gold out here.",
+    "sources": [
+      11
+    ]
+  },
+  {
+    "colonist": "Lumine 'Lumi' LeBlanc",
+    "line": "[N], that arrow came so close I could feel the wind off it.",
+    "reported": "Lumi said that arrow came so close she could feel the wind off it.",
+    "reply": "You dodged a disaster right there.",
+    "sources": [
+      4
+    ]
+  },
+  {
+    "colonist": "Lumine 'Lumi' LeBlanc",
+    "line": "[N], stripping gear off those dead raiders was messy, grim work.",
+    "reported": "Lumi said stripping gear off those dead raiders was messy, grim work.",
+    "reply": "We take whatever we need to survive, unpleasant as it is.",
+    "sources": [
+      5
+    ]
+  },
+  {
+    "colonist": "Lumine 'Lumi' LeBlanc",
+    "line": "[N], I got all that vital medicine stored away before things got worse.",
+    "reported": "Lumi said she got all that vital medicine stored away before things got worse.",
+    "reply": "That's going to save lives if another raid hits.",
+    "sources": [
+      9
+    ]
+  }
+]

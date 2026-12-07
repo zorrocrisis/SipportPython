@@ -1,0 +1,3 @@
+Life at the New Arrivals colony settled into a grueling routine of survival and labor. Andrzej Zadlo strained his back hauling heavy logs to fortify the settlement's wooden walls, complaining to Carrie Patterson about the exhausting work. Meanwhile, Carrie managed the heavy lifting of salvaged goods, gearing up in protective flak pants. 
+
+The uneasy quiet was broken when blaring sirens sent a wave of panic through the camp. Amidst the tension, Soleceon Cross donned a flak helmet for safety and swiftly put down an aggressive raccoon with a precise rifle shot. Between the constant toil and danger, the colonists found brief moments of levity, joking about fashion and sharing heartfelt discussions on primitivism as they struck a vein of compacted machinery.

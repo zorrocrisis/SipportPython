@@ -1,0 +1,82 @@
+{
+  "SD2x01": {
+    "cited": [
+      1
+    ],
+    "sources": [
+      "V._JOB_Timestamp_34542_Location_(202, 0, 175)_ID_J4333_Actors_Human642_FullInfo_Toni hauling wood x7 to wall (blueprint)."
+    ]
+  },
+  "SD2x02": {
+    "cited": [
+      3,
+      10
+    ],
+    "sources": [
+      "V._JOB_Timestamp_79460_Location_(187, 0, 175)_ID_J14366_Actors_Human642_FullInfo_Toni hauling wood to wooden fence (building).",
+      "NV._JOB_Timestamp_99992_Location_(194, 0, 177)_ID_J22032_Actors_Human642_FullInfo_Toni hauling steel to steel wall (building)."
+    ]
+  },
+  "SD2x03": {
+    "cited": [
+      2
+    ],
+    "sources": [
+      "NV._JOB_Timestamp_40806_Location_(190, 0, 131)_ID_J5973_Actors_Human648_FullInfo_Lumi stripping Gallo, Weaver (dead)."
+    ]
+  },
+  "SD2x04": {
+    "cited": [
+      9,
+      11
+    ],
+    "sources": [
+      "V._JOB_Timestamp_88092_Location_(188, 0, 179)_ID_J15570_Actors_Yak16174_FullInfo_Baccarat following Lucky.",
+      "V._JOB_Timestamp_100291_Location_(185, 0, 141)_ID_J23127_Actors_Human645_FullInfo_Lucky stripping Crow, Keeper (dead)."
+    ]
+  },
+  "SD2x05": {
+    "cited": [
+      11
+    ],
+    "sources": [
+      "V._JOB_Timestamp_100291_Location_(185, 0, 141)_ID_J23127_Actors_Human645_FullInfo_Lucky stripping Crow, Keeper (dead)."
+    ]
+  },
+  "SD2x06": {
+    "cited": [
+      4,
+      5,
+      6
+    ],
+    "sources": [
+      "NV._CL_Timestamp_80580_Location_(245, 0, 177)_ID_B2_Actors_Cougar21891, Rat21897_FullInfo_Battle: the cougar vs. the rat",
+      "NV._CL_Timestamp_80581_Location_(245, 0, 178)_ID_b70_Actors_Rat21897, Cougar21891_FullInfo_The rat was stunned by the attack.",
+      "NV._CL_Timestamp_80671_Location_(245, 0, 177)_ID_b72_Actors_Cougar21891, Rat21897_FullInfo_A scratch made the rat drop."
+    ]
+  },
+  "SD2x07": {
+    "cited": [
+      2
+    ],
+    "sources": [
+      "NV._JOB_Timestamp_40806_Location_(190, 0, 131)_ID_J5973_Actors_Human648_FullInfo_Lumi stripping Gallo, Weaver (dead)."
+    ]
+  },
+  "SD2x08": {
+    "cited": [
+      12
+    ],
+    "sources": [
+      "NV._JOB_Timestamp_105141_Location_(185, 0, 142)_ID_J26817_Actors_Human648_FullInfo_Lumi burying Gallo, Weaver (dead) in grave."
+    ]
+  },
+  "SD2x09": {
+    "cited": [
+      7
+    ],
+    "sources": [
+      "NV._JOB_Timestamp_81444_Location_(199, 0, 158)_ID_J14332_Actors_Human648_FullInfo_Lumi hauling medicine x5 to Stockpile zone 1."
+    ]
+  }
+}

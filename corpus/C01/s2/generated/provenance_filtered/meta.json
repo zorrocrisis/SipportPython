@@ -1,0 +1,172 @@
+{
+  "colony": "C01",
+  "session": "s2",
+  "condition": "provenance_filtered",
+  "params": {
+    "share": 0.5,
+    "total": 12,
+    "ac_seed": 42,
+    "cc_variant": "nearest",
+    "cc_candidates": "filtered",
+    "similarity": "ncd",
+    "cast_block": null
+  },
+  "reference_sessions": [
+    "s1"
+  ],
+  "reference_lines": 9,
+  "model": "gemini-3.5-flash-lite",
+  "narrative_prompt": "prompts/narrative.txt",
+  "dialogue_prompt": "experiments/corpus_prompts/dialogue_from_narrative_sources_round1.txt",
+  "llm_cache_keys": {
+    "narrative": "74ac6eb8bf70b6d63be1",
+    "dialogue": "2cff9aa5203c1f2351d3"
+  },
+  "pool": [
+    {
+      "n": 1,
+      "channel": "RC dialogue",
+      "label": "Tackles said 'Aabrael, I've been hauling everything we salvaged.'[x1][V]",
+      "id": "SD1x03"
+    },
+    {
+      "n": 2,
+      "channel": "RC dialogue",
+      "label": "Aabrael said 'Tackles, hauling those heavy logs for the walls nearly broke my back.'[x1][V]",
+      "id": "SD1x04"
+    },
+    {
+      "n": 3,
+      "channel": "RC dialogue",
+      "label": "Solec said 'Tackles, breaking through this hard granite is going to take forever.'[x1][V]",
+      "id": "SD1x07"
+    },
+    {
+      "n": 4,
+      "channel": "RC event",
+      "label": "Aabrael hauling.[x5][V]",
+      "id": "J22235"
+    },
+    {
+      "n": 5,
+      "channel": "AC",
+      "label": "Solec hit the raccoon with a bolt-action rifle bullet.[x1][V]",
+      "id": "b19"
+    },
+    {
+      "n": 6,
+      "channel": "AC",
+      "label": "Gunshot in the body caused the raccoon to die.[x1][V]",
+      "id": "b20"
+    },
+    {
+      "n": 7,
+      "channel": "AC",
+      "label": "Tackles wearing flak pants (normal 100%).[x1][NV]",
+      "id": "J23022"
+    },
+    {
+      "n": 8,
+      "channel": "RC event",
+      "label": "Solec digging at area.[x3][V]",
+      "id": "J23108"
+    },
+    {
+      "n": 9,
+      "channel": "RC event",
+      "label": "Aabrael hauling wood x2 to wooden wall (building).[x1][V]",
+      "id": "J26475"
+    },
+    {
+      "n": 10,
+      "channel": "AC",
+      "label": "We have struck compacted machinery![x1][V]",
+      "id": "L9"
+    },
+    {
+      "n": 11,
+      "channel": "AC",
+      "label": "Aabrael hauling wood x34 to Stockpile zone 1.[x1][NV]",
+      "id": "J30270"
+    },
+    {
+      "n": 12,
+      "channel": "AC",
+      "label": "Battle: Solec's report[x1][V]",
+      "id": "B1"
+    }
+  ],
+  "rc_pairs": [
+    {
+      "dialogue_id": "SD1x04",
+      "event": "Aabrael hauling wood x2 to wooden wall (building).",
+      "distance": 0.1698
+    },
+    {
+      "dialogue_id": "SD1x03",
+      "event": "Aabrael hauling.",
+      "distance": 0.3333
+    },
+    {
+      "dialogue_id": "SD1x07",
+      "event": "Solec digging at area.",
+      "distance": 0.3333
+    },
+    {
+      "dialogue_id": "SD1x04",
+      "event": "Aabrael hauling wood x34 to Stockpile zone 1.",
+      "distance": 0.5094
+    },
+    {
+      "dialogue_id": "SD1x08",
+      "event": "Tackles wearing flak pants (normal 100%).",
+      "distance": 0.5192
+    },
+    {
+      "dialogue_id": "SD1x09",
+      "event": "Solec digging at area.",
+      "distance": 0.5484
+    },
+    {
+      "dialogue_id": "SD1x05",
+      "event": "Aabrael communicated thoughts about life with Solec.",
+      "distance": 0.5647
+    },
+    {
+      "dialogue_id": "SD1x02",
+      "event": "Aabrael and Tackles joked about making baseball caps.",
+      "distance": 0.5667
+    },
+    {
+      "dialogue_id": "SD1x02",
+      "event": "Tackles wearing flak pants (normal 100%).",
+      "distance": 0.5714
+    },
+    {
+      "dialogue_id": "SD1x03",
+      "event": "A(n) doe standing.",
+      "distance": 0.5769
+    },
+    {
+      "dialogue_id": "SD1x07",
+      "event": "Solec shot at the raccoon.",
+      "distance": 0.5882
+    },
+    {
+      "dialogue_id": "SD1x05",
+      "event": "Aabrael and Solec had a heartfelt conversation about primitivism.",
+      "distance": 0.5882
+    },
+    {
+      "dialogue_id": "SD1x08",
+      "event": "Tackles and Solec shared a word about facial hair.",
+      "distance": 0.5893
+    },
+    {
+      "dialogue_id": "SD1x02",
+      "event": "Tackles and Solec shared a word about facial hair.",
+      "distance": 0.5893
+    }
+  ],
+  "problems": []
+}

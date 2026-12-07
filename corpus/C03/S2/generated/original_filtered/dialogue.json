@@ -1,0 +1,83 @@
+[
+  {
+    "colonist": "Yoko 'Stumpy' Price",
+    "line": "[N], that crash sure woke me up fast.",
+    "reported": "Stumpy said That crash sure woke me up fast.",
+    "reply": "It startled me right out of my bed too.",
+    "sources": [
+      1
+    ]
+  },
+  {
+    "colonist": "Yoko 'Stumpy' Price",
+    "line": "[N], I'm getting these rations put away before anything else happens.",
+    "reported": "Stumpy said I'm getting these rations put away before anything else happens.",
+    "reply": "Good idea, we need to keep our supplies safe.",
+    "sources": [
+      5
+    ]
+  },
+  {
+    "colonist": "Yoko 'Stumpy' Price",
+    "line": "[N], talking with Norbert about our past losses really helped me tonight.",
+    "reported": "Stumpy said Talking with Norbert about our past losses really helped me tonight.",
+    "reply": "It's always good to share that heavy weight with someone.",
+    "sources": [
+      10
+    ]
+  },
+  {
+    "colonist": "Norbert Moses",
+    "line": "[N], we've got to grab every scrap of steel for those defenses.",
+    "reported": "Norbert said We've got to grab every scrap of steel for those defenses.",
+    "reply": "I'll haul whatever metal is left outside right now.",
+    "sources": [
+      2
+    ]
+  },
+  {
+    "colonist": "Norbert Moses",
+    "line": "[N], Stumpy and I just sat and talked for a good long while.",
+    "reported": "Norbert said Stumpy and I just sat and talked for a good long while.",
+    "reply": "You two both needed a bit of comfort after today.",
+    "sources": [
+      10
+    ]
+  },
+  {
+    "colonist": "Norbert Moses",
+    "line": "[N], we were just swapping stories about horseshoes back by the fire.",
+    "reported": "Norbert said We were just swapping stories about horseshoes back by the fire.",
+    "reply": "Sounds like a nice way to take our minds off the danger.",
+    "sources": [
+      11
+    ]
+  },
+  {
+    "colonist": "Krystal Iseart",
+    "line": "[N], leaving that poor bird out in the cold was just cruel.",
+    "reported": "Krystal said Leaving that poor bird out in the cold was just cruel.",
+    "reply": "There's just no way we could save every animal out here.",
+    "sources": [
+      3
+    ]
+  },
+  {
+    "colonist": "Krystal Iseart",
+    "line": "[N], I spent ages hauling wood back to the beds.",
+    "reported": "Krystal said I spent ages hauling wood back to the beds.",
+    "reply": "At least we'll have proper places to sleep tonight.",
+    "sources": [
+      8
+    ]
+  },
+  {
+    "colonist": "Krystal Iseart",
+    "line": "[N], I lined up my rifle and tracked that guinea pig through the brush.",
+    "reported": "Krystal said I lined up my rifle and tracked that guinea pig through the brush.",
+    "reply": "Did you manage to get a clean shot at it?",
+    "sources": [
+      9
+    ]
+  }
+]

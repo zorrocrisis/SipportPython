@@ -1,0 +1,84 @@
+[
+  {
+    "colonist": "Carrie 'Tackles' Patterson",
+    "line": "[N], that ship was falling apart around us before we even hit the pods.",
+    "reported": "Tackles said That ship was falling apart around us before we even hit the pods.",
+    "reply": "At least we made it out alive.",
+    "sources": [
+      1
+    ]
+  },
+  {
+    "colonist": "Carrie 'Tackles' Patterson",
+    "line": "[N], I grabbed the revolver and secured our meals right away.",
+    "reported": "Tackles said I grabbed the revolver and secured our meals right away.",
+    "reply": "Good thing you did, we need to stay armed out here.",
+    "sources": [
+      3,
+      4
+    ]
+  },
+  {
+    "colonist": "Carrie 'Tackles' Patterson",
+    "line": "[N], I've been hauling everything we salvaged.",
+    "reported": "Tackles said I've been hauling everything we salvaged.",
+    "reply": "We appreciate the effort.",
+    "sources": [
+      5
+    ]
+  },
+  {
+    "colonist": "Andrzej 'Aabrael' Zadlo",
+    "line": "[N], hauling those heavy logs for the walls nearly broke my back.",
+    "reported": "Aabrael said Hauling those heavy logs for the walls nearly broke my back.",
+    "reply": "Take a breather if you need to.",
+    "sources": [
+      6
+    ]
+  },
+  {
+    "colonist": "Andrzej 'Aabrael' Zadlo",
+    "line": "[N], it's just terrifying realizing how completely empty space really is.",
+    "reported": "Aabrael said It's just terrifying realizing how completely empty space really is.",
+    "reply": "It's quiet, but we'll manage.",
+    "sources": [
+      9
+    ]
+  },
+  {
+    "colonist": "Andrzej 'Aabrael' Zadlo",
+    "line": "[N], waking up to those blaring sirens gave me a heart attack.",
+    "reported": "Aabrael said Waking up to those blaring sirens gave me a heart attack.",
+    "reply": "The alarms were deafening.",
+    "sources": [
+      1
+    ]
+  },
+  {
+    "colonist": "Soleceon 'Solec' Cross",
+    "line": "[N], breaking through this hard granite is going to take forever.",
+    "reported": "Solec said Breaking through this hard granite is going to take forever.",
+    "reply": "Just take it one strike at a time.",
+    "sources": [
+      8
+    ]
+  },
+  {
+    "colonist": "Soleceon 'Solec' Cross",
+    "line": "[N], putting on this flak helmet makes me feel slightly safer.",
+    "reported": "Solec said Putting on this flak helmet makes me feel slightly safer.",
+    "reply": "You can never be too careful out here.",
+    "sources": [
+      11
+    ]
+  },
+  {
+    "colonist": "Soleceon 'Solec' Cross",
+    "line": "[N], I went for a walk just to clear my head after the crash.",
+    "reported": "Solec said I went for a walk just to clear my head after the crash.",
+    "reply": "Did you see anything useful?",
+    "sources": [
+      10
+    ]
+  }
+]

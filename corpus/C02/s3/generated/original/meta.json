@@ -1,0 +1,174 @@
+{
+  "colony": "C02",
+  "session": "s3",
+  "condition": "original",
+  "params": {
+    "share": 0.5,
+    "total": 12,
+    "ac_seed": 42,
+    "cc_variant": "nearest",
+    "cc_candidates": "all",
+    "similarity": "ncd",
+    "cast_block": null
+  },
+  "reference_sessions": [
+    "s2"
+  ],
+  "reference_lines": 9,
+  "model": "gemini-3.5-flash-lite",
+  "narrative_prompt": "prompts/narrative.txt",
+  "dialogue_prompt": "experiments/corpus_prompts/dialogue_from_narrative_sources.txt",
+  "llm_cache_keys": {
+    "narrative": "e45d0d765fcf45b35416",
+    "dialogue": "6e16309877af0e4dc857"
+  },
+  "pool": [
+    {
+      "n": 1,
+      "channel": "RC dialogue",
+      "label": "Lucky said 'Lumi, I was chatting with Toni about those old blacksmiths.'[x1][V]",
+      "id": "SD2x06"
+    },
+    {
+      "n": 2,
+      "channel": "RC dialogue",
+      "label": "Lumi said 'Toni, that arrow nearly had my name on it.'[x1][V]",
+      "id": "SD2x07"
+    },
+    {
+      "n": 3,
+      "channel": "AC",
+      "label": "The cougar nipped the hare.[x1][NV]",
+      "id": "b84"
+    },
+    {
+      "n": 4,
+      "channel": "AC",
+      "label": "The hare expired.[x1][NV]",
+      "id": "b85"
+    },
+    {
+      "n": 5,
+      "channel": "AC",
+      "label": "Pork x5 has rotted away in storage.[x1][V]",
+      "id": "L15"
+    },
+    {
+      "n": 6,
+      "channel": "AC",
+      "label": "Lucky hauling wood x20 to torch lamp (building).[x1][NV]",
+      "id": "J32417"
+    },
+    {
+      "n": 7,
+      "channel": "AC",
+      "label": "As Toni draws near the ancient wall, a sense of foreboding overcomes her. She isn't sure why, but she feels that this dusty structure may contain great danger.[x1][V]",
+      "id": "L2"
+    },
+    {
+      "n": 8,
+      "channel": "RC event",
+      "label": "The pikeman tried to shoot at Toni with its needle gun.[x1][NV]",
+      "id": "b94"
+    },
+    {
+      "n": 9,
+      "channel": "AC",
+      "label": "The pikeman's needle shot missed.[x1][V]",
+      "id": "b109"
+    },
+    {
+      "n": 10,
+      "channel": "RC event",
+      "label": "White was afflicted with (a) Shot out (fresh) (left eye)[x1][V]",
+      "id": "H151"
+    },
+    {
+      "n": 11,
+      "channel": "RC event",
+      "label": "Lumi's bolt-action rifle bullet hit the limestone.[x1][V]",
+      "id": "b222"
+    },
+    {
+      "n": 12,
+      "channel": "RC event",
+      "label": "Lucky made a comment about training weasels to Toni.[x1][V]",
+      "id": "S227"
+    }
+  ],
+  "rc_pairs": [
+    {
+      "dialogue_id": "SD2x06",
+      "event": "Lucky made a comment about training weasels to Toni.",
+      "distance": 0.5526
+    },
+    {
+      "dialogue_id": "SD2x07",
+      "event": "Lucky made a comment about training weasels to Toni.",
+      "distance": 0.5645
+    },
+    {
+      "dialogue_id": "SD2x07",
+      "event": "Lumi's bolt-action rifle bullet hit the limestone.",
+      "distance": 0.5645
+    },
+    {
+      "dialogue_id": "SD2x07",
+      "event": "The pikeman tried to shoot at Toni with its needle gun.",
+      "distance": 0.5645
+    },
+    {
+      "dialogue_id": "SD2x07",
+      "event": "White was afflicted with (a) Shot out (fresh) (left eye)",
+      "distance": 0.5645
+    },
+    {
+      "dialogue_id": "SD2x04",
+      "event": "Lucky made a comment about training weasels to Toni.",
+      "distance": 0.5696
+    },
+    {
+      "dialogue_id": "SD2x07",
+      "event": "The centipede blaster's charge blaster shot missed by a small margin.",
+      "distance": 0.5735
+    },
+    {
+      "dialogue_id": "SD2x07",
+      "event": "The pikeman narrowly missed Toni and hit the limestone with a needle shot.",
+      "distance": 0.5775
+    },
+    {
+      "dialogue_id": "SD2x07",
+      "event": "The centipede blaster's shot missed White and hit the wall.",
+      "distance": 0.5781
+    },
+    {
+      "dialogue_id": "SD2x07",
+      "event": "The pikeman missed White with a hit from its front right leg.",
+      "distance": 0.5781
+    },
+    {
+      "dialogue_id": "SD2x07",
+      "event": "Lumi tried to shoot at the pikeman with her bolt-action rifle.",
+      "distance": 0.5781
+    },
+    {
+      "dialogue_id": "SD2x06",
+      "event": "The centipede blaster fired a burst at Lumi with its heavy charge blaster.",
+      "distance": 0.5789
+    },
+    {
+      "dialogue_id": "SD2x06",
+      "event": "The centipede blaster opened fire at Lumi with its heavy charge blaster.",
+      "distance": 0.5789
+    },
+    {
+      "dialogue_id": "SD2x01",
+      "event": "Lucky made a comment about training weasels to Toni.",
+      "distance": 0.5797
+    }
+  ],
+  "problems": [
+    "the dialogue reply was not valid JSON (`- field:` instead of `\"field\":`); repaired"
+  ]
+}

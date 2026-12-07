@@ -1,0 +1,99 @@
+{
+  "colony": "C01",
+  "session": "s1",
+  "condition": "original",
+  "params": {
+    "share": 0.5,
+    "total": 12,
+    "ac_seed": 42,
+    "cc_variant": "nearest",
+    "cc_candidates": "all",
+    "similarity": "ncd",
+    "cast_block": null
+  },
+  "reference_sessions": [],
+  "reference_lines": 0,
+  "model": "gemini-3.5-flash-lite",
+  "narrative_prompt": "prompts/narrative.txt",
+  "dialogue_prompt": "experiments/corpus_prompts/dialogue_from_narrative_sources.txt",
+  "llm_cache_keys": {
+    "narrative": "30e6e9f74c02f631a7f3",
+    "dialogue": "0bc12f06a46d78490a1c"
+  },
+  "pool": [
+    {
+      "n": 1,
+      "channel": "AC",
+      "label": "The three of you awake in your cryptosleep sarcophagi to the sound of sirens and ripping metal. You barely get to the escape pods before the ship is torn apart. Some time later, you land on this unknown rimworld. As pieces of the shredded starship fall around you, you start making plans to survive.[x1][V]",
+      "id": "L0"
+    },
+    {
+      "n": 2,
+      "channel": "AC",
+      "label": "Aabrael[x1][V]",
+      "id": "J2"
+    },
+    {
+      "n": 3,
+      "channel": "AC",
+      "label": "Tackles taking packaged survival meal to inventory.[x1][NV]",
+      "id": "J2019"
+    },
+    {
+      "n": 4,
+      "channel": "AC",
+      "label": "Tackles equipping revolver (normal).[x1][NV]",
+      "id": "J3125"
+    },
+    {
+      "n": 5,
+      "channel": "AC",
+      "label": "Tackles hauling.[x1][NV]",
+      "id": "J5192"
+    },
+    {
+      "n": 6,
+      "channel": "AC",
+      "label": "Aabrael hauling wood to wooden wall (building).[x2][V]",
+      "id": "J5555"
+    },
+    {
+      "n": 7,
+      "channel": "AC",
+      "label": "A(n) boomrat consuming dandelions.[x1][NV]",
+      "id": "J11132"
+    },
+    {
+      "n": 8,
+      "channel": "AC",
+      "label": "Solec digging at granite.[x1][V]",
+      "id": "J10357"
+    },
+    {
+      "n": 9,
+      "channel": "AC",
+      "label": "Aabrael exchanged ideas about the connection between the absence of aliens and terror with Solec.[x1][V]",
+      "id": "S7"
+    },
+    {
+      "n": 10,
+      "channel": "AC",
+      "label": "Solec going for a walk.[x1][NV]",
+      "id": "J11438"
+    },
+    {
+      "n": 11,
+      "channel": "AC",
+      "label": "Solec wearing plasteel flak helmet (normal).[x1][V]",
+      "id": "J14356"
+    },
+    {
+      "n": 12,
+      "channel": "AC",
+      "label": "Giselle consuming bush.[x1][V]",
+      "id": "J15334"
+    }
+  ],
+  "rc_pairs": [],
+  "problems": []
+}

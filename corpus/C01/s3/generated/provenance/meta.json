@@ -1,0 +1,172 @@
+{
+  "colony": "C01",
+  "session": "s3",
+  "condition": "provenance",
+  "params": {
+    "share": 0.5,
+    "total": 12,
+    "ac_seed": 42,
+    "cc_variant": "nearest",
+    "cc_candidates": "all",
+    "similarity": "ncd",
+    "cast_block": null
+  },
+  "reference_sessions": [
+    "s2"
+  ],
+  "reference_lines": 9,
+  "model": "gemini-3.5-flash-lite",
+  "narrative_prompt": "prompts/narrative.txt",
+  "dialogue_prompt": "experiments/corpus_prompts/dialogue_from_narrative_sources.txt",
+  "llm_cache_keys": {
+    "narrative": "a77a853011328d870ef7",
+    "dialogue": "07f742b20a322a176060"
+  },
+  "pool": [
+    {
+      "n": 1,
+      "channel": "RC dialogue",
+      "label": "Aabrael said 'Solec, my back is still aching from carrying all that wood to build the walls.'[x1][V]",
+      "id": "SD2x05"
+    },
+    {
+      "n": 2,
+      "channel": "RC dialogue",
+      "label": "Aabrael said 'Tackles, I hauled so much timber today my arms feel like lead.'[x1][V]",
+      "id": "SD2x06"
+    },
+    {
+      "n": 3,
+      "channel": "RC event",
+      "label": "Aabrael hauling wood x5 to wooden wall (building).[x4][V]",
+      "id": "J42663"
+    },
+    {
+      "n": 4,
+      "channel": "RC event",
+      "label": "Aabrael hauling wood x29 to Stockpile zone 1.[x1][NV]",
+      "id": "J46048"
+    },
+    {
+      "n": 5,
+      "channel": "AC",
+      "label": "Solec fired at the raccoon.[x1][NV]",
+      "id": "b51"
+    },
+    {
+      "n": 6,
+      "channel": "AC",
+      "label": "Aabrael hauling wood x8 to wall torch lamp (building).[x1][V]",
+      "id": "J47557"
+    },
+    {
+      "n": 7,
+      "channel": "RC event",
+      "label": "Aabrael hauling wood x4 to Stockpile zone 1.[x2][V]",
+      "id": "J51896"
+    },
+    {
+      "n": 8,
+      "channel": "AC",
+      "label": "Tackles is on a fire starting spree. She will wander around for a while, randomly starting fires. This happened because of the trait: Pyromaniac.[x1][V]",
+      "id": "L0"
+    },
+    {
+      "n": 9,
+      "channel": "RC event",
+      "label": "Aabrael hauling wood x75 to Stockpile zone 1.[x1][V]",
+      "id": "J54136"
+    },
+    {
+      "n": 10,
+      "channel": "AC",
+      "label": "Aabrael slandered Tackles's hardiness.[x1][V]",
+      "id": "S71"
+    },
+    {
+      "n": 11,
+      "channel": "AC",
+      "label": "Aabrael harvesting berry bush.[x1][V]",
+      "id": "J55201"
+    },
+    {
+      "n": 12,
+      "channel": "AC",
+      "label": "Aabrael repairing wooden door.[x1][V]",
+      "id": "J56955"
+    }
+  ],
+  "rc_pairs": [
+    {
+      "dialogue_id": "SD2x06",
+      "event": "Aabrael hauling wood x4 to Stockpile zone 1.",
+      "distance": 0.1132
+    },
+    {
+      "dialogue_id": "SD2x06",
+      "event": "Aabrael hauling wood x29 to Stockpile zone 1.",
+      "distance": 0.1321
+    },
+    {
+      "dialogue_id": "SD2x05",
+      "event": "Aabrael hauling wood x5 to wooden wall (building).",
+      "distance": 0.1321
+    },
+    {
+      "dialogue_id": "SD2x06",
+      "event": "Aabrael hauling wood x75 to Stockpile zone 1.",
+      "distance": 0.1321
+    },
+    {
+      "dialogue_id": "SD2x04",
+      "event": "Aabrael hauling wood x5 to wooden wall (building).",
+      "distance": 0.1321
+    },
+    {
+      "dialogue_id": "SD2x06",
+      "event": "Aabrael hauling wood x5 to wooden wall (building).",
+      "distance": 0.1321
+    },
+    {
+      "dialogue_id": "SD2x09",
+      "event": "Solec's bolt-action rifle bullet hit the raccoon.",
+      "distance": 0.25
+    },
+    {
+      "dialogue_id": "SD2x08",
+      "event": "Tackles digging at granite.",
+      "distance": 0.2571
+    },
+    {
+      "dialogue_id": "SD2x07",
+      "event": "Tackles digging at granite.",
+      "distance": 0.2571
+    },
+    {
+      "dialogue_id": "SD2x09",
+      "event": "Solec fired at the raccoon with his bolt-action rifle.",
+      "distance": 0.2667
+    },
+    {
+      "dialogue_id": "SD2x09",
+      "event": "Solec took a shot at the raccoon with his bolt-action rifle.",
+      "distance": 0.2857
+    },
+    {
+      "dialogue_id": "SD2x07",
+      "event": "Solec digging at area.",
+      "distance": 0.3333
+    },
+    {
+      "dialogue_id": "SD2x09",
+      "event": "Solec discharged his bolt-action rifle at the raccoon.",
+      "distance": 0.3333
+    },
+    {
+      "dialogue_id": "SD2x02",
+      "event": "Solec hauling.",
+      "distance": 0.3333
+    }
+  ],
+  "problems": []
+}

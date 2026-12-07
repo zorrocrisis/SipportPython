@@ -1,0 +1,26 @@
+Player's colony name: New Arrivals
+
+Name: Carrie 'Tackles' Patterson
+Gender: female
+Age: 29
+Backstories: test subject, civil servant
+Incapable of: caring, socializing, firefighting
+Traits: pyromaniac, misandrist
+Relations: Daiki Santana (ex-lover), Olesya 'Lumpy' Patterson (mother), Vince Wolfe (father)
+
+Name: Andrzej 'Aabrael' Zadlo
+Gender: male
+Age: 22
+Backstories: convent child, gardener
+Incapable of: violence, skilled labor, crafting
+Traits: gay, tortured artist, abrasive
+Relations: Carrie 'Tackles' Patterson (friend), Soleceon 'Solec' Cross (friend)
+
+Name: Soleceon 'Solec' Cross
+Gender: male
+Age: 59
+Backstories: child of glass, lone traveler
+Incapable of: socializing, animal handling
+Traits: careful shooter, chemical interest, lazy
+Relations: Andrzej 'Aabrael' Zadlo (friend), Carrie 'Tackles' Patterson (friend)
+

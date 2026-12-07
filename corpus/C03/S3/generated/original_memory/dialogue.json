@@ -1,0 +1,114 @@
+[
+  {
+    "colonist": "Yoko 'Stumpy' Price",
+    "line": "[N], I just got the last of those fresh berries tucked away in the food storage.",
+    "reported": "Stumpy said she just got the last of those fresh berries tucked away in the food storage.",
+    "reply": "Good, keeping our supplies safe is what matters right now.",
+    "sources": [
+      8
+    ]
+  },
+  {
+    "colonist": "Yoko 'Stumpy' Price",
+    "line": "[N], did you hear that strange noise out in the wilderness earlier?",
+    "reported": "Stumpy asked if I had heard that strange noise out in the wilderness earlier.",
+    "reply": "I heard something, but it's better not to go looking for trouble out there.",
+    "sources": [
+      1
+    ]
+  },
+  {
+    "colonist": "Yoko 'Stumpy' Price",
+    "line": "[N], it feels like something got hurt out in the dark woods just now.",
+    "reported": "Stumpy said it felt like something got hurt out in the dark woods just now.",
+    "reply": "Let's just stay close to the camp and mind our own business.",
+    "sources": [
+      2,
+      4
+    ]
+  },
+  {
+    "colonist": "Norbert Moses",
+    "line": "[N], I made sure to add more wood to keep the campfire burning steady.",
+    "reported": "Norbert said he made sure to add more wood to keep the campfire burning steady.",
+    "reply": "Thanks, the warmth and light really help keep the gloom away.",
+    "sources": [
+      6
+    ]
+  },
+  {
+    "colonist": "Norbert Moses",
+    "line": "[N], I carried the steel over to where we marked out the simple research bench.",
+    "reported": "Norbert said he carried the steel over to where we marked out the simple research bench.",
+    "reply": "Excellent, we need to get that setup finished soon.",
+    "sources": [
+      9
+    ]
+  },
+  {
+    "colonist": "Norbert Moses",
+    "line": "[N], I was talking to Krystal about what we could possibly cook with pumpkins.",
+    "reported": "Norbert said he was talking to Krystal about what we could possibly cook with pumpkins.",
+    "reply": "I'm open to anything that tastes better than our usual rations.",
+    "sources": [
+      10
+    ]
+  },
+  {
+    "colonist": "Krystal Iseart",
+    "line": "[N], Norbert kept talking to me about cooking ideas while I was busy.",
+    "reported": "Krystal said Norbert kept talking to her about cooking ideas while she was busy.",
+    "reply": "He always finds time to chat, no matter how much work there is.",
+    "sources": [
+      10
+    ]
+  },
+  {
+    "colonist": "Krystal Iseart",
+    "line": "[N], something made a terrible commotion out in the brush today.",
+    "reported": "Krystal said something made a terrible commotion out in the brush today.",
+    "reply": "Whatever it was, I hope it stays away from our settlement.",
+    "sources": [
+      1,
+      2
+    ]
+  },
+  {
+    "colonist": "Krystal Iseart",
+    "line": "[N], my hands are stiff from working on all those beds for everyone.",
+    "reported": "Krystal said her hands were stiff from working on all those beds for everyone.",
+    "reply": "You've done plenty, so take a break and rest.",
+    "sources": [
+      10
+    ]
+  },
+  {
+    "colonist": "Allison 'Clover' Thompson",
+    "line": "[N], I hauled some wood over to finish up the wall torch lamps.",
+    "reported": "Clover said she hauled some wood over to finish up the wall torch lamps.",
+    "reply": "Every little bit of light helps us see our way around at night.",
+    "sources": [
+      7
+    ]
+  },
+  {
+    "colonist": "Allison 'Clover' Thompson",
+    "line": "[N], did you hear that awful sound coming from the wild trees earlier?",
+    "reported": "Clover asked if I heard that awful sound coming from the wild trees earlier.",
+    "reply": "I did, and it sounded like some animal got into a fight.",
+    "sources": [
+      1,
+      4
+    ]
+  },
+  {
+    "colonist": "Allison 'Clover' Thompson",
+    "line": "[N], I hope whatever attacked that creature out there doesn't come near us.",
+    "reported": "Clover said she hoped whatever attacked that creature out there didn't come near us.",
+    "reply": "We are safe behind our walls and fires, don't worry.",
+    "sources": [
+      1,
+      5
+    ]
+  }
+]

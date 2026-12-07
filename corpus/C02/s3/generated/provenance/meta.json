@@ -1,0 +1,172 @@
+{
+  "colony": "C02",
+  "session": "s3",
+  "condition": "provenance",
+  "params": {
+    "share": 0.5,
+    "total": 12,
+    "ac_seed": 42,
+    "cc_variant": "nearest",
+    "cc_candidates": "all",
+    "similarity": "ncd",
+    "cast_block": null
+  },
+  "reference_sessions": [
+    "s2"
+  ],
+  "reference_lines": 9,
+  "model": "gemini-3.5-flash-lite",
+  "narrative_prompt": "prompts/narrative.txt",
+  "dialogue_prompt": "experiments/corpus_prompts/dialogue_from_narrative_sources.txt",
+  "llm_cache_keys": {
+    "narrative": "69b720ed00c4af7d4724",
+    "dialogue": "d4c4564f86fcfc6f1ae1"
+  },
+  "pool": [
+    {
+      "n": 1,
+      "channel": "RC dialogue",
+      "label": "Toni said 'Lumi, hauling all that steel and wood for the new walls nearly broke my back.'[x1][V]",
+      "id": "SD2x02"
+    },
+    {
+      "n": 2,
+      "channel": "RC dialogue",
+      "label": "Lucky said 'Toni, I swear I saw a cougar take down a rat in the brush today.'[x1][V]",
+      "id": "SD2x06"
+    },
+    {
+      "n": 3,
+      "channel": "RC dialogue",
+      "label": "Lumi said 'Toni, all the medicine is safely stored away in the stockpile now.'[x1][V]",
+      "id": "SD2x09"
+    },
+    {
+      "n": 4,
+      "channel": "RC event",
+      "label": "Toni hauling steel to steel wall (building).[x1][V]",
+      "id": "J30619"
+    },
+    {
+      "n": 5,
+      "channel": "RC event",
+      "label": "Battle: the cougar vs. the hare[x1][NV]",
+      "id": "B3"
+    },
+    {
+      "n": 6,
+      "channel": "AC",
+      "label": "The cougar nipped the hare.[x1][NV]",
+      "id": "b84"
+    },
+    {
+      "n": 7,
+      "channel": "AC",
+      "label": "The hare expired.[x1][NV]",
+      "id": "b85"
+    },
+    {
+      "n": 8,
+      "channel": "AC",
+      "label": "Pork x5 has rotted away in storage.[x1][V]",
+      "id": "L15"
+    },
+    {
+      "n": 9,
+      "channel": "RC event",
+      "label": "Lumi hauling wood x15 to Stockpile zone 1.[x1][V]",
+      "id": "J31548"
+    },
+    {
+      "n": 10,
+      "channel": "AC",
+      "label": "Lucky hauling wood x20 to torch lamp (building).[x1][NV]",
+      "id": "J32417"
+    },
+    {
+      "n": 11,
+      "channel": "AC",
+      "label": "As Toni draws near the ancient wall, a sense of foreboding overcomes her. She isn't sure why, but she feels that this dusty structure may contain great danger.[x1][V]",
+      "id": "L2"
+    },
+    {
+      "n": 12,
+      "channel": "AC",
+      "label": "The pikeman's needle shot missed.[x1][V]",
+      "id": "b109"
+    }
+  ],
+  "rc_pairs": [
+    {
+      "dialogue_id": "SD2x02",
+      "event": "Toni hauling steel to steel wall (building).",
+      "distance": 0.0889
+    },
+    {
+      "dialogue_id": "SD2x06",
+      "event": "Battle: the cougar vs. the hare",
+      "distance": 0.2286
+    },
+    {
+      "dialogue_id": "SD2x09",
+      "event": "Lumi hauling wood x15 to Stockpile zone 1.",
+      "distance": 0.2692
+    },
+    {
+      "dialogue_id": "SD2x09",
+      "event": "Lumi hauling steel x68 to Stockpile zone 1.",
+      "distance": 0.2885
+    },
+    {
+      "dialogue_id": "SD2x09",
+      "event": "Toni hauling steel x52 to Stockpile zone 1.",
+      "distance": 0.3269
+    },
+    {
+      "dialogue_id": "SD2x09",
+      "event": "Toni hauling skull to Stockpile zone 1.",
+      "distance": 0.3269
+    },
+    {
+      "dialogue_id": "SD2x09",
+      "event": "Lumi hauling marble blocks x10 to Stockpile zone 1.",
+      "distance": 0.3393
+    },
+    {
+      "dialogue_id": "SD2x09",
+      "event": "Lumi hauling slate blocks x63 to Stockpile zone 1.",
+      "distance": 0.3571
+    },
+    {
+      "dialogue_id": "SD2x09",
+      "event": "Lumi hauling limestone blocks x62 to Stockpile zone 1.",
+      "distance": 0.3793
+    },
+    {
+      "dialogue_id": "SD2x02",
+      "event": "Lucky hauling steel x45 to steel bed (building).",
+      "distance": 0.3878
+    },
+    {
+      "dialogue_id": "SD2x09",
+      "event": "Toni hauling slate blocks x10 to Stockpile zone 1.",
+      "distance": 0.3929
+    },
+    {
+      "dialogue_id": "SD2x09",
+      "event": "Toni hauling slate blocks x52 to Stockpile zone 1.",
+      "distance": 0.3929
+    },
+    {
+      "dialogue_id": "SD2x09",
+      "event": "Lumi hauling short bow (poor 95%) to Stockpile zone 1.",
+      "distance": 0.4032
+    },
+    {
+      "dialogue_id": "SD2x02",
+      "event": "Lucky hauling wood x20 to torch lamp (building).",
+      "distance": 0.4717
+    }
+  ],
+  "problems": []
+}

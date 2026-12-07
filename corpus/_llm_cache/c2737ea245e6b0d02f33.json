@@ -1,0 +1,15 @@
+{
+  "text": "Life in the New Arrivals colony settled into a steady rhythm of construction and labor. Fulfilling earlier grievances about the exhausting timber work, Norbert and Krystal hauled more wood to finish the wooden beds. Norbert continued his grueling efforts, dragging heavy loads of steel across the settlement to construct a steel stool and the colony's new cooler, while Stumpy managed the camp's supplies, refueling the campfire and storing survival meals. Out in the wilderness, away from the colonists' heavy lifting, a wild panther hunted down and killed a rat.",
+  "usage": {
+    "completion_tokens": 108,
+    "prompt_tokens": 1332,
+    "total_tokens": 1440,
+    "model": "gemini-3.5-flash-lite"
+  },
+  "model": "gemini-3.5-flash-lite",
+  "mode": "narrative",
+  "key": "c2737ea245e6b0d02f33",
+  "cast_block": null,
+  "seconds": 2.1,
+  "prompt_file": "experiments/corpus_prompts/narrative_memory.txt"
+}

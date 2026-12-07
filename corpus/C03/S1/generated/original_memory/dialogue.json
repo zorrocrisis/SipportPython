@@ -1,0 +1,85 @@
+[
+  {
+    "colonist": "Yoko 'Stumpy' Price",
+    "line": "[N], that drop pod landing still has my ears ringing.",
+    "reported": "Stumpy said that drop pod landing still had her ears ringing.",
+    "reply": "Mine too, but at least we made it down in one piece.",
+    "sources": [
+      1
+    ]
+  },
+  {
+    "colonist": "Yoko 'Stumpy' Price",
+    "line": "[N], I actually found some intact machinery buried in the dirt.",
+    "reported": "Stumpy said she actually found some intact machinery buried in the dirt.",
+    "reply": "That'll be a huge help once we start building proper gear.",
+    "sources": [
+      9
+    ]
+  },
+  {
+    "colonist": "Yoko 'Stumpy' Price",
+    "line": "[N], Norbert needs to learn when to shut his mouth instead of running it.",
+    "reported": "Stumpy said Norbert needed to learn when to shut his mouth instead of running it.",
+    "reply": "He just doesn't know when to quit sometimes.",
+    "sources": [
+      11
+    ]
+  },
+  {
+    "colonist": "Norbert Moses",
+    "line": "[N], I hit a massive vein of compacted steel while digging out the walls.",
+    "reported": "Norbert said he hit a massive vein of compacted steel while digging out the walls.",
+    "reply": "That's fantastic news for our defenses.",
+    "sources": [
+      6
+    ]
+  },
+  {
+    "colonist": "Norbert Moses",
+    "line": "[N], hauling all this timber and steel for the shelter is wearing me out.",
+    "reported": "Norbert said hauling all that timber and steel for the shelter was wearing him out.",
+    "reply": "Take a breather, we still have plenty of work left.",
+    "sources": [
+      4,
+      7
+    ]
+  },
+  {
+    "colonist": "Norbert Moses",
+    "line": "[N], I saw a large bird just wandering around outside the camp earlier.",
+    "reported": "Norbert said he saw a large bird just wandering around outside the camp earlier.",
+    "reply": "Just leave it alone and focus on the job.",
+    "sources": [
+      5
+    ]
+  },
+  {
+    "colonist": "Krystal Iseart",
+    "line": "[N], I grabbed that bolt-action rifle the moment we unpacked our gear.",
+    "reported": "Krystal said she grabbed that bolt-action rifle the moment they unpacked their gear.",
+    "reply": "Good, we need all the protection we can get out here.",
+    "sources": [
+      3
+    ]
+  },
+  {
+    "colonist": "Krystal Iseart",
+    "line": "[N], I managed to drag that wounded stranger back inside before it got worse.",
+    "reported": "Krystal said she managed to drag that wounded stranger back inside before it got worse.",
+    "reply": "Let's hope she recovers soon.",
+    "sources": [
+      8,
+      10
+    ]
+  },
+  {
+    "colonist": "Krystal Iseart",
+    "line": "[N], this place looks miserable compared to where we came from.",
+    "reported": "Krystal said that place looked miserable compared to where they came from.",
+    "reply": "We will just have to make the best of it.",
+    "sources": [
+      1
+    ]
+  }
+]

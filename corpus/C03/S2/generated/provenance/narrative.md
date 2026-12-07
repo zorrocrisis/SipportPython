@@ -1,0 +1,3 @@
+Life at the New Arrivals colony settled into a grueling routine of construction and survival. Norbert Moses labored tirelessly, hauling logs and valuable steel to reinforce the fledgling settlement's walls, doors, and cooling units, stopping only to update Yoko Price on the day's heavy progress. Amidst the persistent manual labor, Yoko managed the camp's supplies, refueling the fire and securing survival rations, while Krystal Iseart focused on furnishing their quarters. 
+
+Unseen beyond the perimeter, nature continued its own indifferent cycle as a prowling panther swiftly dispatched a rat in the undergrowth—a quiet reminder of the wild frontier surrounding the colony's fragile walls.

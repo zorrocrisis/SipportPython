@@ -1,0 +1,3 @@
+Awakening to the blare of sirens and tearing metal, survivors Carrie, Andrzej, and Soleceon narrowly escaped their disintegrating starship via drop pod, crash-landing onto an uncharted rimworld amid a shower of orbital debris. 
+
+As the trio scrambled to establish a foothold, Carrie armed herself with a revolver and began securing their meager supplies, while Andrzej hauled timber to construct initial defenses. Between bouts of manual labor, Andrzej and Soleceon discussed the eerie absence of alien life and existential dread. While Solec soon donned a plasteel flak helmet and set to carving into the granite landscape, local wildlife quietly grazed nearby, setting the stage for their uncertain survival.

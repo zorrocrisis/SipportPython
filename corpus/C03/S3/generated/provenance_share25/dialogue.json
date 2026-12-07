@@ -1,0 +1,140 @@
+[
+  {
+    "colonist": "Yoko 'Stumpy' Price",
+    "line": "[N], I spent all morning hauling steel and checking on little Clover.",
+    "reported": "Stumpy said she spent all morning hauling steel and checking on little Clover.",
+    "reply": "She always needs a bit of cheering up.",
+    "sources": [
+      [
+        7
+      ],
+      [
+        12
+      ]
+    ]
+  },
+  {
+    "colonist": "Yoko 'Stumpy' Price",
+    "line": "[N], those berries are safely stored away in the pantry now.",
+    "reported": "Stumpy said those berries are safely stored away in the pantry now.",
+    "reply": "Good, we need to keep our food supplies secure.",
+    "sources": [
+      [
+        8
+      ]
+    ]
+  },
+  {
+    "colonist": "Yoko 'Stumpy' Price",
+    "line": "[N], did you see that panther attack a poor monkey out in the woods?",
+    "reported": "Stumpy said she saw that panther attack a poor monkey out in the woods.",
+    "reply": "That wilderness out there is getting too dangerous.",
+    "sources": [
+      [
+        2
+      ]
+    ]
+  },
+  {
+    "colonist": "Norbert Moses",
+    "line": "[N], I kept the campfire burning strong all day long.",
+    "reported": "Norbert said he kept the campfire burning strong all day long.",
+    "reply": "Thanks for keeping the hearth warm for us.",
+    "sources": [
+      [
+        6
+      ]
+    ]
+  },
+  {
+    "colonist": "Norbert Moses",
+    "line": "[N], that traveling vet from Verevebium stopped by briefly.",
+    "reported": "Norbert said that traveling vet from Verevebium stopped by briefly.",
+    "reply": "Did he have anything useful to trade?",
+    "sources": [
+      [
+        11
+      ]
+    ]
+  },
+  {
+    "colonist": "Norbert Moses",
+    "line": "[N], that wild panther left the poor monkey completely mangled.",
+    "reported": "Norbert said that wild panther left the poor monkey completely mangled.",
+    "reply": "Nature out there is brutal sometimes.",
+    "sources": [
+      [
+        2
+      ],
+      [
+        5
+      ]
+    ]
+  },
+  {
+    "colonist": "Krystal Iseart",
+    "line": "[N], this plasteel flak helmet fits me just right.",
+    "reported": "Krystal said this plasteel flak helmet fits her just right.",
+    "reply": "At least you'll be well protected if something attacks us.",
+    "sources": [
+      [
+        10
+      ]
+    ]
+  },
+  {
+    "colonist": "Krystal Iseart",
+    "line": "[N], Crimson is just finishing up another survival meal.",
+    "reported": "Krystal said Crimson is just finishing up another survival meal.",
+    "reply": "That animal eats better than half of us do.",
+    "sources": [
+      [
+        9
+      ]
+    ]
+  },
+  {
+    "colonist": "Krystal Iseart",
+    "line": "[N], that veterinarian didn't stay long enough to trade much.",
+    "reported": "Krystal said that veterinarian didn't stay long enough to trade much.",
+    "reply": "Shame, we could have used some supplies.",
+    "sources": [
+      [
+        11
+      ]
+    ]
+  },
+  {
+    "colonist": "Allison 'Clover' Thompson",
+    "line": "[N], Stumpy came over earlier just to cheer me up.",
+    "reported": "Clover said Stumpy came over earlier just to cheer her up.",
+    "reply": "She's always looking out for you when you're feeling sick.",
+    "sources": [
+      [
+        12
+      ]
+    ]
+  },
+  {
+    "colonist": "Allison 'Clover' Thompson",
+    "line": "[N], I heard a panther attacked a monkey right outside our perimeter.",
+    "reported": "Clover said she heard a panther attacked a monkey right outside our perimeter.",
+    "reply": "We should stay well away from the edge of camp.",
+    "sources": [
+      [
+        2
+      ]
+    ]
+  },
+  {
+    "colonist": "Allison 'Clover' Thompson",
+    "line": "[N], Norbert made sure the campfire stayed nice and hot today.",
+    "reported": "Clover said Norbert made sure the campfire stayed nice and hot today.",
+    "reply": "It's the only thing keeping this cold air away.",
+    "sources": [
+      [
+        6
+      ]
+    ]
+  }
+]

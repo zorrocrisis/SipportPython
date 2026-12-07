@@ -1,0 +1,14 @@
+{
+  "text": "Life at the New Arrivals colony was defined by relentless physical labor as the settlers carved out their foothold. Norbert Moses voiced his exhaustion to Yoko 'Stumpy' Price, complaining that hauling heavy timber and installing steel doors amidst the constant debris had nearly broken his back. Despite the grueling work, the settlement slowly took shape. Stumpy tended to the campfire and secured vital food supplies, while an aging Krystal Iseart contributed by hauling lumber to construct new beds. Norbert continued ferrying steel supplies to finish the cooling units and furnishings. Unseen in the surrounding wilderness, nature took its course as a bonded panther swiftly dispatched a rat.",
+  "usage": {
+    "completion_tokens": 127,
+    "prompt_tokens": 916,
+    "total_tokens": 1043,
+    "model": "gemini-3.5-flash-lite"
+  },
+  "model": "gemini-3.5-flash-lite",
+  "mode": "narrative",
+  "key": "73175988defd3a31768b",
+  "cast_block": null,
+  "prompt_file": "prompts/narrative.txt"
+}

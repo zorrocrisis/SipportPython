@@ -1,0 +1,3 @@
+Awakening to sirens and ripping metal, Yoko, Norbert, and Krystal barely escaped their doomed starship before crash-landing on an unknown rimworld. Amidst the falling debris, the trio immediately began carving out a survival plan. 
+
+While Norbert busied himself hauling wood and steel to fortify their new home, and Krystal armed herself with a bolt-action rifle, Yoko set to work mining compacted machinery and striking a vein of valuable steel. The harsh wilderness soon claimed local wildlife, prompting Krystal to bravely rescue a fallen creature named Clover. Tensions and affections also began to surface within the cramped settlement; Norbert attempted to playfully flirt with Yoko by teasing her facial hair, though his romantic advance was met with stony silence.

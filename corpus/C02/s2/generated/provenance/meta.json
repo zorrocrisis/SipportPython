@@ -1,0 +1,172 @@
+{
+  "colony": "C02",
+  "session": "s2",
+  "condition": "provenance",
+  "params": {
+    "share": 0.5,
+    "total": 12,
+    "ac_seed": 42,
+    "cc_variant": "nearest",
+    "cc_candidates": "all",
+    "similarity": "ncd",
+    "cast_block": null
+  },
+  "reference_sessions": [
+    "s1"
+  ],
+  "reference_lines": 9,
+  "model": "gemini-3.5-flash-lite",
+  "narrative_prompt": "prompts/narrative.txt",
+  "dialogue_prompt": "experiments/corpus_prompts/dialogue_from_narrative_sources.txt",
+  "llm_cache_keys": {
+    "narrative": "b90c8dccd7d0e89449a2",
+    "dialogue": "3894ed4bee91eb616694"
+  },
+  "pool": [
+    {
+      "n": 1,
+      "channel": "RC dialogue",
+      "label": "Toni said 'Lumi, I stacked enough timber to keep us sheltered for days.'[x1][V]",
+      "id": "SD1x02"
+    },
+    {
+      "n": 2,
+      "channel": "RC dialogue",
+      "label": "Lumi said 'Toni, stripping those dead raiders of their gear was grim work.'[x1][V]",
+      "id": "SD1x09"
+    },
+    {
+      "n": 3,
+      "channel": "RC event",
+      "label": "Toni hauling wood to wooden fence (building).[x1][V]",
+      "id": "J14366"
+    },
+    {
+      "n": 4,
+      "channel": "AC",
+      "label": "Battle: the cougar vs. the rat[x1][NV]",
+      "id": "B2"
+    },
+    {
+      "n": 5,
+      "channel": "AC",
+      "label": "The rat was stunned by the attack.[x1][NV]",
+      "id": "b70"
+    },
+    {
+      "n": 6,
+      "channel": "AC",
+      "label": "A scratch made the rat drop.[x1][NV]",
+      "id": "b72"
+    },
+    {
+      "n": 7,
+      "channel": "AC",
+      "label": "Lumi hauling medicine x5 to Stockpile zone 1.[x1][NV]",
+      "id": "J14332"
+    },
+    {
+      "n": 8,
+      "channel": "AC",
+      "label": "Lumi hauling.[x1][NV]",
+      "id": "J14749"
+    },
+    {
+      "n": 9,
+      "channel": "AC",
+      "label": "Baccarat following Lucky.[x1][V]",
+      "id": "J15570"
+    },
+    {
+      "n": 10,
+      "channel": "RC event",
+      "label": "Toni hauling steel to steel wall (building).[x1][NV]",
+      "id": "J22032"
+    },
+    {
+      "n": 11,
+      "channel": "RC event",
+      "label": "Lucky stripping Crow, Keeper (dead).[x1][V]",
+      "id": "J23127"
+    },
+    {
+      "n": 12,
+      "channel": "RC event",
+      "label": "Lumi burying Gallo, Weaver (dead) in grave.[x1][NV]",
+      "id": "J26817"
+    }
+  ],
+  "rc_pairs": [
+    {
+      "dialogue_id": "SD1x09",
+      "event": "Lumi burying Gallo, Weaver (dead) in grave.",
+      "distance": 0.36
+    },
+    {
+      "dialogue_id": "SD1x09",
+      "event": "Lucky stripping Crow, Keeper (dead).",
+      "distance": 0.4318
+    },
+    {
+      "dialogue_id": "SD1x02",
+      "event": "Toni hauling wood to wooden fence (building).",
+      "distance": 0.449
+    },
+    {
+      "dialogue_id": "SD1x02",
+      "event": "Toni hauling steel to steel wall (building).",
+      "distance": 0.4898
+    },
+    {
+      "dialogue_id": "SD1x02",
+      "event": "Toni hauling steel x3 to steel wall (building).",
+      "distance": 0.5102
+    },
+    {
+      "dialogue_id": "SD1x02",
+      "event": "Toni hauling steel x5 to steel wall (building).",
+      "distance": 0.5102
+    },
+    {
+      "dialogue_id": "SD1x02",
+      "event": "Toni hauling wood x25 to wooden fence gate (building).",
+      "distance": 0.5263
+    },
+    {
+      "dialogue_id": "SD1x05",
+      "event": "Lucky standing.",
+      "distance": 0.5357
+    },
+    {
+      "dialogue_id": "SD1x05",
+      "event": "Baccarat following Lucky.",
+      "distance": 0.5758
+    },
+    {
+      "dialogue_id": "SD1x02",
+      "event": "Toni hauling steel x25 to steel stool (building).",
+      "distance": 0.58
+    },
+    {
+      "dialogue_id": "SD1x02",
+      "event": "Lumi hauling wood x10 to wooden horseshoes pin (building).",
+      "distance": 0.5902
+    },
+    {
+      "dialogue_id": "SD1x02",
+      "event": "Toni hauling steel x3 to Stockpile zone 3.",
+      "distance": 0.6
+    },
+    {
+      "dialogue_id": "SD1x05",
+      "event": "Lucky building area.",
+      "distance": 0.6071
+    },
+    {
+      "dialogue_id": "SD1x02",
+      "event": "Toni was afflicted with (a) heatstroke (initial)",
+      "distance": 0.625
+    }
+  ],
+  "problems": []
+}

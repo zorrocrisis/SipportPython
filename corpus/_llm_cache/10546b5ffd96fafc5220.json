@@ -1,0 +1,15 @@
+{
+  "text": "True to Stumpy’s earlier words about spending the day moving supplies, Stumpy continued hauling provisions to storage. Meanwhile, fulfilling the camp's ongoing chores, Norbert refueled the campfire and dragged timber toward the wooden door construction, keeping the camp operational. In the wilderness beyond the settlement, a panther ambushed a monkey, swiftly bringing the creature down with a crippling scratch that severed its right pinky. Elsewhere, Crimson tended to its hunger by consuming a packaged survival meal.",
+  "usage": {
+    "completion_tokens": 97,
+    "prompt_tokens": 1253,
+    "total_tokens": 1350,
+    "model": "gemini-3.5-flash-lite"
+  },
+  "model": "gemini-3.5-flash-lite",
+  "mode": "narrative",
+  "key": "10546b5ffd96fafc5220",
+  "cast_block": null,
+  "seconds": 5.76,
+  "prompt_file": "experiments/corpus_prompts/narrative_memory.txt"
+}

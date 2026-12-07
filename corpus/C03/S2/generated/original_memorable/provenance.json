@@ -1,0 +1,88 @@
+{
+  "SD2x01": {
+    "cited": [
+      2,
+      10
+    ],
+    "sources": [
+      "V._JOB_Timestamp_16754_Location_(117, 0, 145)_ID_J892_Actors_Human979_FullInfo_Krystal equipping bolt-action rifle (normal).",
+      "NV._CL_Timestamp_88648_Location_(185, 0, 94)_ID_b26_Actors_Human979, GuineaPig47096_FullInfo_Krystal shot a bolt-action rifle bullet at the guinea pig."
+    ]
+  },
+  "SD2x02": {
+    "cited": [
+      3,
+      4
+    ],
+    "sources": [
+      "V._JOB_Timestamp_75617_Location_(130, 0, 189)_ID_J25665_Actors_Human973_FullInfo_Stumpy refueling campfire.",
+      "V._JOB_Timestamp_78699_Location_(128, 0, 191)_ID_J25943_Actors_Human973_FullInfo_Stumpy hauling packaged survival meal x3 to Food storage."
+    ]
+  },
+  "SD2x03": {
+    "cited": [
+      2,
+      10
+    ],
+    "sources": [
+      "V._JOB_Timestamp_16754_Location_(117, 0, 145)_ID_J892_Actors_Human979_FullInfo_Krystal equipping bolt-action rifle (normal).",
+      "NV._CL_Timestamp_88648_Location_(185, 0, 94)_ID_b26_Actors_Human979, GuineaPig47096_FullInfo_Krystal shot a bolt-action rifle bullet at the guinea pig."
+    ]
+  },
+  "SD2x04": {
+    "cited": [
+      1
+    ],
+    "sources": [
+      "V._SL_Timestamp_52734_Location_(130, 0, 188)_ID_S10_Actors_Human976, Human973_FullInfo_Norbert tried to attract Stumpy by playfully making fun of her facial hair. Stumpy ignored the advance."
+    ]
+  },
+  "SD2x05": {
+    "cited": [
+      11,
+      12
+    ],
+    "sources": [
+      "V._SL_Timestamp_102907_Location_(138, 0, 193)_ID_S37_Actors_Human979, Human976_FullInfo_Krystal chatted about comfortable furniture with Norbert.",
+      "V._SL_Timestamp_109207_Location_(129, 0, 193)_ID_S39_Actors_Human979, Human976_FullInfo_Krystal chatted about making evening gowns with Norbert."
+    ]
+  },
+  "SD2x06": {
+    "cited": [
+      1
+    ],
+    "sources": [
+      "V._SL_Timestamp_52734_Location_(130, 0, 188)_ID_S10_Actors_Human976, Human973_FullInfo_Norbert tried to attract Stumpy by playfully making fun of her facial hair. Stumpy ignored the advance."
+    ]
+  },
+  "SD2x07": {
+    "cited": [
+      8,
+      10
+    ],
+    "sources": [
+      "NV._CL_Timestamp_87135_Location_(164, 0, 107)_ID_b19_Actors_Human979, GuineaPig47096_FullInfo_The guinea pig jolted aside at the last instant, Krystal's bolt-action rifle bullet flying high into the air.",
+      "NV._CL_Timestamp_88648_Location_(185, 0, 94)_ID_b26_Actors_Human979, GuineaPig47096_FullInfo_Krystal shot a bolt-action rifle bullet at the guinea pig."
+    ]
+  },
+  "SD2x08": {
+    "cited": [
+      11,
+      12
+    ],
+    "sources": [
+      "V._SL_Timestamp_102907_Location_(138, 0, 193)_ID_S37_Actors_Human979, Human976_FullInfo_Krystal chatted about comfortable furniture with Norbert.",
+      "V._SL_Timestamp_109207_Location_(129, 0, 193)_ID_S39_Actors_Human979, Human976_FullInfo_Krystal chatted about making evening gowns with Norbert."
+    ]
+  },
+  "SD2x09": {
+    "cited": [
+      2,
+      4
+    ],
+    "sources": [
+      "V._JOB_Timestamp_16754_Location_(117, 0, 145)_ID_J892_Actors_Human979_FullInfo_Krystal equipping bolt-action rifle (normal).",
+      "V._JOB_Timestamp_78699_Location_(128, 0, 191)_ID_J25943_Actors_Human973_FullInfo_Stumpy hauling packaged survival meal x3 to Food storage."
+    ]
+  }
+}

@@ -1,0 +1,172 @@
+{
+  "colony": "C02",
+  "session": "s2",
+  "condition": "original_filtered",
+  "params": {
+    "share": 0.5,
+    "total": 12,
+    "ac_seed": 42,
+    "cc_variant": "nearest",
+    "cc_candidates": "filtered",
+    "similarity": "ncd",
+    "cast_block": null
+  },
+  "reference_sessions": [
+    "s1"
+  ],
+  "reference_lines": 9,
+  "model": "gemini-3.5-flash-lite",
+  "narrative_prompt": "prompts/narrative.txt",
+  "dialogue_prompt": "experiments/corpus_prompts/dialogue_from_narrative_sources_round1.txt",
+  "llm_cache_keys": {
+    "narrative": "7046357b6f632b8541c3",
+    "dialogue": "6076de3a818b409f360c"
+  },
+  "pool": [
+    {
+      "n": 1,
+      "channel": "RC dialogue",
+      "label": "Toni said 'Lucky, that crash landing still rings in my head.'[x1][V]",
+      "id": "SD1x01"
+    },
+    {
+      "n": 2,
+      "channel": "RC dialogue",
+      "label": "Lucky said 'Toni, those raiders hit us hard right out of nowhere.'[x1][V]",
+      "id": "SD1x04"
+    },
+    {
+      "n": 3,
+      "channel": "RC dialogue",
+      "label": "Lucky said 'Toni, teasing Lumi about her friends actually worked out for me.'[x1][V]",
+      "id": "SD1x06"
+    },
+    {
+      "n": 4,
+      "channel": "RC dialogue",
+      "label": "Lumi said 'Toni, that arrow nearly had my name on it.'[x1][V]",
+      "id": "SD1x07"
+    },
+    {
+      "n": 5,
+      "channel": "RC dialogue",
+      "label": "Lumi said 'Toni, stripping those dead raiders of their gear was grim work.'[x1][V]",
+      "id": "SD1x09"
+    },
+    {
+      "n": 6,
+      "channel": "AC",
+      "label": "Battle: the cougar vs. the rat[x1][NV]",
+      "id": "B2"
+    },
+    {
+      "n": 7,
+      "channel": "AC",
+      "label": "The rat was stunned by the attack.[x1][NV]",
+      "id": "b70"
+    },
+    {
+      "n": 8,
+      "channel": "AC",
+      "label": "A scratch made the rat drop.[x1][NV]",
+      "id": "b72"
+    },
+    {
+      "n": 9,
+      "channel": "AC",
+      "label": "Lumi hauling medicine x5 to Stockpile zone 1.[x1][NV]",
+      "id": "J14332"
+    },
+    {
+      "n": 10,
+      "channel": "AC",
+      "label": "Lumi hauling.[x1][NV]",
+      "id": "J14749"
+    },
+    {
+      "n": 11,
+      "channel": "AC",
+      "label": "Baccarat following Lucky.[x1][V]",
+      "id": "J15570"
+    },
+    {
+      "n": 12,
+      "channel": "RC event",
+      "label": "Lumi said a word about learning roulette to Toni.[x1][V]",
+      "id": "S79"
+    }
+  ],
+  "rc_pairs": [
+    {
+      "dialogue_id": "SD1x07",
+      "event": "Lumi said a word about learning roulette to Toni.",
+      "distance": 0.5484
+    },
+    {
+      "dialogue_id": "SD1x01",
+      "event": "Lumi said a word about learning roulette to Toni.",
+      "distance": 0.5821
+    },
+    {
+      "dialogue_id": "SD1x04",
+      "event": "Lumi said a word about learning roulette to Toni.",
+      "distance": 0.6
+    },
+    {
+      "dialogue_id": "SD1x09",
+      "event": "Lumi said a word about learning roulette to Toni.",
+      "distance": 0.6
+    },
+    {
+      "dialogue_id": "SD1x06",
+      "event": "Lumi said a word about learning roulette to Toni.",
+      "distance": 0.6076
+    },
+    {
+      "dialogue_id": "SD1x06",
+      "event": "Lucky chatted about baseball caps with Lumi.",
+      "distance": 0.6076
+    },
+    {
+      "dialogue_id": "SD1x01",
+      "event": "Lucky chatted about baseball caps with Lumi.",
+      "distance": 0.6119
+    },
+    {
+      "dialogue_id": "SD1x07",
+      "event": "Lucky chatted about baseball caps with Lumi.",
+      "distance": 0.6129
+    },
+    {
+      "dialogue_id": "SD1x07",
+      "event": "The cougar tore the rat with her right claw.",
+      "distance": 0.6129
+    },
+    {
+      "dialogue_id": "SD1x01",
+      "event": "A(n) rat was afflicted with (a) scratch (cougar claw) (head)",
+      "distance": 0.6269
+    },
+    {
+      "dialogue_id": "SD1x07",
+      "event": "Lumi and Toni chatted about vomiting.",
+      "distance": 0.629
+    },
+    {
+      "dialogue_id": "SD1x07",
+      "event": "Lumi deconstructing slate large stele.",
+      "distance": 0.629
+    },
+    {
+      "dialogue_id": "SD1x08",
+      "event": "Lucky chatted about baseball caps with Lumi.",
+      "distance": 0.6324
+    },
+    {
+      "dialogue_id": "SD1x07",
+      "event": "A(n) rat was afflicted with (a) scratch (cougar claw) (head)",
+      "distance": 0.6406
+    }
+  ],
+  "problems": []
+}

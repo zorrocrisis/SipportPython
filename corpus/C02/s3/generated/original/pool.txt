@@ -1,0 +1,23 @@
+Lucky said 'Lumi, I was chatting with Toni about those old blacksmiths.'[x1][V]
+
+Lumi said 'Toni, that arrow nearly had my name on it.'[x1][V]
+
+The cougar nipped the hare.[x1][NV]
+
+The hare expired.[x1][NV]
+
+Pork x5 has rotted away in storage.[x1][V]
+
+Lucky hauling wood x20 to torch lamp (building).[x1][NV]
+
+As Toni draws near the ancient wall, a sense of foreboding overcomes her. She isn't sure why, but she feels that this dusty structure may contain great danger.[x1][V]
+
+The pikeman tried to shoot at Toni with its needle gun.[x1][NV]
+
+The pikeman's needle shot missed.[x1][V]
+
+White was afflicted with (a) Shot out (fresh) (left eye)[x1][V]
+
+Lumi's bolt-action rifle bullet hit the limestone.[x1][V]
+
+Lucky made a comment about training weasels to Toni.[x1][V]

@@ -1,0 +1,14 @@
+{
+  "text": "Life at New Arrivals settled into a steady rhythm of survival and construction. Norbert Moses labored through the morning, hauling logs and steel to fortify the settlement's walls and cool storage. Meanwhile, Yoko \"Stumpy\" Price tended to the campfire and secured vital rations, keeping the colony sustained. Amid the heavy labor, Krystal Iseart expressed sorrow for a neglected bird left to the elements, though her attention soon shifted to finishing the wooden beds. Beyond the perimeter, unseen by the weary colonists, a stealthy panther ruthlessly hunted and dispatched a rat, quietly underscoring the raw, untamed nature of their new home.",
+  "usage": {
+    "completion_tokens": 129,
+    "prompt_tokens": 913,
+    "total_tokens": 1042,
+    "model": "gemini-3.5-flash-lite"
+  },
+  "model": "gemini-3.5-flash-lite",
+  "mode": "narrative",
+  "key": "9a1e24406f730006fcfc",
+  "cast_block": null,
+  "prompt_file": "prompts/narrative.txt"
+}

@@ -1,0 +1,112 @@
+{
+  "SD3x01": {
+    "cited": [
+      7,
+      9
+    ],
+    "sources": [
+      "NV._JOB_Timestamp_147305_Location_(108, 0, 183)_ID_J54186_Actors_Human973_FullInfo_Stumpy hauling.",
+      "V._JOB_Timestamp_153926_Location_(121, 0, 197)_ID_J57641_Actors_Human973_FullInfo_Stumpy hauling berries x20 to Food storage."
+    ]
+  },
+  "SD3x02": {
+    "cited": [
+      2
+    ],
+    "sources": [
+      "NV._CL_Timestamp_136175_Location_(108, 0, 50)_ID_B3_Actors_Panther47079, Monkey47101_FullInfo_Battle: the panther vs. the monkey"
+    ]
+  },
+  "SD3x03": {
+    "cited": [
+      7,
+      9
+    ],
+    "sources": [
+      "NV._JOB_Timestamp_147305_Location_(108, 0, 183)_ID_J54186_Actors_Human973_FullInfo_Stumpy hauling.",
+      "V._JOB_Timestamp_153926_Location_(121, 0, 197)_ID_J57641_Actors_Human973_FullInfo_Stumpy hauling berries x20 to Food storage."
+    ]
+  },
+  "SD3x04": {
+    "cited": [
+      6
+    ],
+    "sources": [
+      "V._JOB_Timestamp_146797_Location_(130, 0, 189)_ID_J53649_Actors_Human976_FullInfo_Norbert refueling campfire."
+    ]
+  },
+  "SD3x05": {
+    "cited": [
+      1,
+      8
+    ],
+    "sources": [
+      "NV._JOB_Timestamp_135687_Location_(239, 0, 174)_ID_J48236_Actors_Cassowary47106_FullInfo_A(n) cassowary consuming area.",
+      "NV._JOB_Timestamp_149359_Location_(2, 0, 66)_ID_J55619_Actors_Cassowary47120_FullInfo_A(n) cassowary consuming grass."
+    ]
+  },
+  "SD3x06": {
+    "cited": [
+      2,
+      3
+    ],
+    "sources": [
+      "NV._CL_Timestamp_136175_Location_(108, 0, 50)_ID_B3_Actors_Panther47079, Monkey47101_FullInfo_Battle: the panther vs. the monkey",
+      "NV._CL_Timestamp_136176_Location_(108, 0, 51)_ID_b44_Actors_Monkey47101, Panther47079_FullInfo_The monkey was disoriented by the attack."
+    ]
+  },
+  "SD3x07": {
+    "cited": [
+      1,
+      8
+    ],
+    "sources": [
+      "NV._JOB_Timestamp_135687_Location_(239, 0, 174)_ID_J48236_Actors_Cassowary47106_FullInfo_A(n) cassowary consuming area.",
+      "NV._JOB_Timestamp_149359_Location_(2, 0, 66)_ID_J55619_Actors_Cassowary47120_FullInfo_A(n) cassowary consuming grass."
+    ]
+  },
+  "SD3x08": {
+    "cited": [
+      2,
+      4,
+      5
+    ],
+    "sources": [
+      "NV._CL_Timestamp_136175_Location_(108, 0, 50)_ID_B3_Actors_Panther47079, Monkey47101_FullInfo_Battle: the panther vs. the monkey",
+      "NV._CL_Timestamp_136716_Location_(108, 0, 50)_ID_b53_Actors_Panther47079, Monkey47101_FullInfo_A scratch made the monkey crumple.",
+      "NV._HP_Timestamp_138486_Location_(108, 0, 51)_ID_H203_Actors_Monkey47101_FullInfo_A(n) monkey was afflicted with (a) Bitten off (right pinky)"
+    ]
+  },
+  "SD3x09": {
+    "cited": [
+      1
+    ],
+    "sources": [
+      "NV._JOB_Timestamp_135687_Location_(239, 0, 174)_ID_J48236_Actors_Cassowary47106_FullInfo_A(n) cassowary consuming area."
+    ]
+  },
+  "SD3x10": {
+    "cited": [
+      6
+    ],
+    "sources": [
+      "V._JOB_Timestamp_146797_Location_(130, 0, 189)_ID_J53649_Actors_Human976_FullInfo_Norbert refueling campfire."
+    ]
+  },
+  "SD3x11": {
+    "cited": [
+      2
+    ],
+    "sources": [
+      "NV._CL_Timestamp_136175_Location_(108, 0, 50)_ID_B3_Actors_Panther47079, Monkey47101_FullInfo_Battle: the panther vs. the monkey"
+    ]
+  },
+  "SD3x12": {
+    "cited": [
+      8
+    ],
+    "sources": [
+      "NV._JOB_Timestamp_149359_Location_(2, 0, 66)_ID_J55619_Actors_Cassowary47120_FullInfo_A(n) cassowary consuming grass."
+    ]
+  }
+}

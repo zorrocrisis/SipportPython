@@ -1,0 +1,92 @@
+[
+  {
+    "colonist": "Carrie 'Tackles' Patterson",
+    "line": "[N], I just wanted to watch the flames spread after all those complaints.",
+    "reported": "Tackles said she just wanted to watch the flames spread after all those complaints.",
+    "reply": "Watching things burn doesn't solve any of our problems out here.",
+    "sources": [
+      9,
+      10
+    ]
+  },
+  {
+    "colonist": "Carrie 'Tackles' Patterson",
+    "line": "[N], the men can complain about hauling logs all they want.",
+    "reported": "Tackles said the men could complain about hauling logs all they wanted.",
+    "reply": "Maybe if you helped haul them, we wouldn't be so exhausted.",
+    "sources": [
+      1,
+      2
+    ]
+  },
+  {
+    "colonist": "Carrie 'Tackles' Patterson",
+    "line": "[N], I got sick of everyone talking down to me while I dug.",
+    "reported": "Tackles said she got sick of everyone talking down to her while she dug.",
+    "reply": "Nobody asked you to make things harder by starting fires everywhere.",
+    "sources": [
+      5,
+      10
+    ]
+  },
+  {
+    "colonist": "Andrzej 'Aabrael' Zadlo",
+    "line": "[N], I spent hours hauling wood just to get our perimeter set up.",
+    "reported": "Aabrael said he spent hours hauling wood just to get our perimeter set up.",
+    "reply": "And all that hard work almost went up in smoke.",
+    "sources": [
+      2,
+      4
+    ]
+  },
+  {
+    "colonist": "Andrzej 'Aabrael' Zadlo",
+    "line": "[N], someone had to say something about her lack of toughness.",
+    "reported": "Aabrael said someone had to say something about her lack of toughness.",
+    "reply": "Critique wasn't an invitation to burn the compound down.",
+    "sources": [
+      9,
+      10
+    ]
+  },
+  {
+    "colonist": "Andrzej 'Aabrael' Zadlo",
+    "line": "[N], I was busy repairing doors and harvesting berries before she lost it.",
+    "reported": "Aabrael said he was busy repairing doors and harvesting berries before she lost it.",
+    "reply": "At least those chores kept you out of the path of the flames.",
+    "sources": [
+      9,
+      11,
+      12
+    ]
+  },
+  {
+    "colonist": "Soleceon 'Solec' Cross",
+    "line": "[N], hacking away at that stubborn granite was taking forever.",
+    "reported": "Solec said hacking away at that stubborn granite was taking forever.",
+    "reply": "At least breaking stone doesn't cause any fires around the camp.",
+    "sources": [
+      3,
+      9
+    ]
+  },
+  {
+    "colonist": "Soleceon 'Solec' Cross",
+    "line": "[N], I took a shot at that raccoon near the perimeter.",
+    "reported": "Solec said he took a shot at that raccoon near the perimeter.",
+    "reply": "Did you hit it, or did the noise just draw more attention?",
+    "sources": [
+      7
+    ]
+  },
+  {
+    "colonist": "Soleceon 'Solec' Cross",
+    "line": "[N], tensions were already high before the fire starting spree started.",
+    "reported": "Solec said tensions were already high before the fire starting spree started.",
+    "reply": "We need to keep a much closer eye on everyone from now on.",
+    "sources": [
+      9,
+      10
+    ]
+  }
+]

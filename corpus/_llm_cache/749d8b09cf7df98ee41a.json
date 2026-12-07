@@ -1,0 +1,14 @@
+{
+  "text": "As the newly landed colonists settled into their unfamiliar surroundings, Krystal Iseart immediately secured a bolt-action rifle, boasting about the weapon to Yoko Price. While Stumpy busied himself fueling the campfire and hauling survival meals to storage, Krystal focused on securing resources, transporting timber to construct wooden beds. \n\nBeyond the camp's perimeter, the harsh reality of the wilderness unfolded unseen: a panther swiftly dispatched a rat with a single, lethal claw strike. Meanwhile, Krystal turned her attention to local wildlife, taking a series of tentative shots with her rifle at a stray guinea pig in the brush.",
+  "usage": {
+    "completion_tokens": 124,
+    "prompt_tokens": 916,
+    "total_tokens": 1040,
+    "model": "gemini-3.5-flash-lite"
+  },
+  "model": "gemini-3.5-flash-lite",
+  "mode": "narrative",
+  "key": "749d8b09cf7df98ee41a",
+  "cast_block": null,
+  "prompt_file": "prompts/narrative.txt"
+}

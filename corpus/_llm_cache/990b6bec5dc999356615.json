@@ -1,0 +1,14 @@
+{
+  "text": "Life at New Arrivals settled into a precarious routine amidst the wilderness, where a cougar's silent hunt claimed a hare in the underbrush while stored provisions quietly spoiled. Tensions lingered just beneath the surface; Lumi confided in Toni about a harrowing near-miss with an arrow, and Lucky vowed that his loyal companion Baccarat would never leave his side, even casually joking about training weasels. \n\nThe relative calm shattered when hostile mechanoids attacked. Outside the perimeter, a mechanical centipede unleashed a barrage of plasma fire that scorched the compound walls. Amidst the chaos of flying needle shots and exploding energy charges, Toni approached the ancient ruins, overwhelmed by a sudden, chilling premonition of the deep dangers lying dormant within.",
+  "usage": {
+    "completion_tokens": 148,
+    "prompt_tokens": 993,
+    "total_tokens": 1141,
+    "model": "gemini-3.5-flash-lite"
+  },
+  "model": "gemini-3.5-flash-lite",
+  "mode": "narrative",
+  "key": "990b6bec5dc999356615",
+  "cast_block": null,
+  "prompt_file": "prompts/narrative.txt"
+}

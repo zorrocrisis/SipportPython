@@ -1,0 +1,15 @@
+{
+  "text": "[\n  {\"colonist\": \"Yoko 'Stumpy' Price\", \"line\": \"[N], that steel vein we found is going to make our walls hold.\", \"reported\": \"Stumpy said that steel vein they found was going to make their walls hold.\", \"reply\": \"It'll take a lot of work to clear out.\", \"sources\": [2]},\n  {\"colonist\": \"Yoko 'Stumpy' Price\", \"line\": \"[N], Norbert just loves bringing up those old ship alarms.\", \"reported\": \"Stumpy said Norbert just loved bringing up those old ship alarms.\", \"reply\": \"Some sounds just stay with you.\", \"sources\": [1]},\n  {\"colonist\": \"Yoko 'Stumpy' Price\", \"line\": \"[N], I think Norbert and I understand each other's losses better now.\", \"reported\": \"Stumpy said she thought she and Norbert understood each other's losses better now.\", \"reply\": \"Time tends to bring those memories out.\", \"sources\": [9]},\n  {\"colonist\": \"Norbert Moses\", \"line\": \"[N], I hauled all that timber over for the perimeter wall.\", \"reported\": \"Norbert said he hauled all that timber over for the perimeter wall.\", \"reply\": \"That should keep things secure for a while.\", \"sources\": [3]},\n  {\"colonist\": \"Norbert Moses\", \"line\": \"[N], Stumpy just has no idea how things actually work around here.\", \"reported\": \"Norbert said Stumpy just had no idea how things actually worked around here.\", \"reply\": \"You two always find something to argue about.\", \"sources\": [12]},\n  {\"colonist\": \"Norbert Moses\", \"line\": \"[N], do you want to pitch horseshoes later today?\", \"reported\": \"Norbert asked if I wanted to pitch horseshoes later that day.\", \"reply\": \"Sure, if we get our chores done first.\", \"sources\": [10]},\n  {\"colonist\": \"Krystal Iseart\", \"line\": \"[N], I finally got all the wood hauled over for those new beds.\", \"reported\": \"Krystal said she finally got all the wood hauled over for those new beds.\", \"reply\": \"Everyone's going to sleep much better tonight.\", \"sources\": [8]},\n  {\"colonist\": \"Krystal Iseart\", \"line\": \"[N], I heard something small dying out in the brush just now.\", \"reported\": \"Krystal said she heard something small dying out in the brush just now.\", \"reply\": \"Probably just a predator hunting.\", \"sources\": [6, 7]},\n  {\"colonist\": \"Krystal Iseart\", \"line\": \"[N], these survival meals need to be sorted properly.\", \"reported\": \"Krystal said those survival meals needed to be sorted properly.\", \"reply\": \"I'll take care of it right away.\", \"sources\": [5]}\n]",
+  "usage": {
+    "completion_tokens": 624,
+    "prompt_tokens": 1784,
+    "total_tokens": 2408,
+    "model": "gemini-3.5-flash-lite"
+  },
+  "model": "gemini-3.5-flash-lite",
+  "mode": "dialogue_from_narrative",
+  "key": "84630f70e20a7964eb67",
+  "cast_block": null,
+  "seconds": 37.24,
+  "prompt_file": "experiments/corpus_prompts/dialogue_from_narrative_sources_spread_v2.txt"
+}

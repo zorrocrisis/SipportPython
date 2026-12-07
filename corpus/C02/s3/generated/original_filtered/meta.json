@@ -1,0 +1,172 @@
+{
+  "colony": "C02",
+  "session": "s3",
+  "condition": "original_filtered",
+  "params": {
+    "share": 0.5,
+    "total": 12,
+    "ac_seed": 42,
+    "cc_variant": "nearest",
+    "cc_candidates": "filtered",
+    "similarity": "ncd",
+    "cast_block": null
+  },
+  "reference_sessions": [
+    "s2"
+  ],
+  "reference_lines": 9,
+  "model": "gemini-3.5-flash-lite",
+  "narrative_prompt": "prompts/narrative.txt",
+  "dialogue_prompt": "experiments/corpus_prompts/dialogue_from_narrative_sources_round1.txt",
+  "llm_cache_keys": {
+    "narrative": "990b6bec5dc999356615",
+    "dialogue": "4f84758ec313353d31b7"
+  },
+  "pool": [
+    {
+      "n": 1,
+      "channel": "RC dialogue",
+      "label": "Lucky said 'Toni, Baccarat stays right by my side no matter what happens.'[x1][V]",
+      "id": "SD2x06"
+    },
+    {
+      "n": 2,
+      "channel": "RC dialogue",
+      "label": "Lumi said 'Toni, that arrow came so close I could feel the wind off it.'[x1][V]",
+      "id": "SD2x07"
+    },
+    {
+      "n": 3,
+      "channel": "AC",
+      "label": "The cougar nipped the hare.[x1][NV]",
+      "id": "b84"
+    },
+    {
+      "n": 4,
+      "channel": "AC",
+      "label": "The hare expired.[x1][NV]",
+      "id": "b85"
+    },
+    {
+      "n": 5,
+      "channel": "AC",
+      "label": "Pork x5 has rotted away in storage.[x1][V]",
+      "id": "L15"
+    },
+    {
+      "n": 6,
+      "channel": "AC",
+      "label": "Lucky hauling wood x20 to torch lamp (building).[x1][NV]",
+      "id": "J32417"
+    },
+    {
+      "n": 7,
+      "channel": "AC",
+      "label": "As Toni draws near the ancient wall, a sense of foreboding overcomes her. She isn't sure why, but she feels that this dusty structure may contain great danger.[x1][V]",
+      "id": "L2"
+    },
+    {
+      "n": 8,
+      "channel": "RC event",
+      "label": "The pikeman narrowly missed Toni and hit the limestone with a needle shot.[x1][NV]",
+      "id": "b95"
+    },
+    {
+      "n": 9,
+      "channel": "RC event",
+      "label": "The centipede blaster hit the wall with a charge blaster shot.[x4][V]",
+      "id": "b102"
+    },
+    {
+      "n": 10,
+      "channel": "AC",
+      "label": "The pikeman's needle shot missed.[x1][V]",
+      "id": "b109"
+    },
+    {
+      "n": 11,
+      "channel": "RC event",
+      "label": "Ace ducked aside at the last moment, the centipede blaster's charge blaster shot going wide.[x1][NV]",
+      "id": "b152"
+    },
+    {
+      "n": 12,
+      "channel": "RC event",
+      "label": "Lucky made a comment about training weasels to Toni.[x1][V]",
+      "id": "S227"
+    }
+  ],
+  "rc_pairs": [
+    {
+      "dialogue_id": "SD2x07",
+      "event": "The pikeman narrowly missed Toni and hit the limestone with a needle shot.",
+      "distance": 0.5867
+    },
+    {
+      "dialogue_id": "SD2x06",
+      "event": "Ace ducked aside at the last moment, the centipede blaster's charge blaster shot going wide.",
+      "distance": 0.6098
+    },
+    {
+      "dialogue_id": "SD2x07",
+      "event": "The centipede blaster hit the wall with a charge blaster shot.",
+      "distance": 0.6133
+    },
+    {
+      "dialogue_id": "SD2x07",
+      "event": "Lucky made a comment about training weasels to Toni.",
+      "distance": 0.6133
+    },
+    {
+      "dialogue_id": "SD2x07",
+      "event": "A new area has been revealed. It contains ancient, hostile mechanoids.",
+      "distance": 0.6133
+    },
+    {
+      "dialogue_id": "SD2x03",
+      "event": "Lucky made a comment about training weasels to Toni.",
+      "distance": 0.6145
+    },
+    {
+      "dialogue_id": "SD2x06",
+      "event": "The pikeman narrowly missed Toni and hit the limestone with a needle shot.",
+      "distance": 0.6154
+    },
+    {
+      "dialogue_id": "SD2x06",
+      "event": "White hit the ancient cryptosleep casket with a shotgun blast.",
+      "distance": 0.6154
+    },
+    {
+      "dialogue_id": "SD2x06",
+      "event": "Lucky made a comment about training weasels to Toni.",
+      "distance": 0.6154
+    },
+    {
+      "dialogue_id": "SD2x09",
+      "event": "Toni jerked aside at the last instant, the pikeman's needle shot passing within a meter of Toni.",
+      "distance": 0.619
+    },
+    {
+      "dialogue_id": "SD2x05",
+      "event": "Lucky made a comment about training weasels to Toni.",
+      "distance": 0.6216
+    },
+    {
+      "dialogue_id": "SD2x05",
+      "event": "White hit the ancient cryptosleep casket with a shotgun blast.",
+      "distance": 0.6216
+    },
+    {
+      "dialogue_id": "SD2x02",
+      "event": "Ace ducked aside at the last moment, the centipede blaster's charge blaster shot going wide.",
+      "distance": 0.622
+    },
+    {
+      "dialogue_id": "SD2x08",
+      "event": "Lucky made a comment about training weasels to Toni.",
+      "distance": 0.6234
+    }
+  ],
+  "problems": []
+}

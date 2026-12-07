@@ -1,0 +1,15 @@
+{
+  "text": "Life in the New Arrivals camp settles into a quiet routine. While Norbert refuels the campfire and chats with Krystal about pumpkin recipes, Stumpy stores harvested berries away. Nearby, Krystal finds a moment of quiet comfort as her bonded animal, Crimson, gently rubs his nose against her hand. Out in the surrounding wilderness, nature continues its indifferent course as a panther swiftly ambushes and downs a monkey.",
+  "usage": {
+    "completion_tokens": 81,
+    "prompt_tokens": 1327,
+    "total_tokens": 1408,
+    "model": "gemini-3.5-flash-lite"
+  },
+  "model": "gemini-3.5-flash-lite",
+  "mode": "narrative",
+  "key": "7140aec42ee39e6b034b",
+  "cast_block": null,
+  "seconds": 9.86,
+  "prompt_file": "experiments/corpus_prompts/narrative_memory.txt"
+}

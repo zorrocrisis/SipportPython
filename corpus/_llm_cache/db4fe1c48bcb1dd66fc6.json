@@ -1,0 +1,15 @@
+{
+  "text": "Life at New Arrivals settled into a steady rhythm of survival and domestic upkeep. While Stumpy tended the campfire and hauled rations, she found solace in sharing grief over dead loved ones with Norbert, their ears still ringing from the chaotic drop pod landing days prior. Meanwhile, Krystal sought fresh game with the bolt-action rifle she had unpacked upon arrival, though her marksmanship proved less than stellar when a nimble guinea pig effortlessly dodged her shot. Outside the camp's immediate chores, local wildlife engaged in its own brutal struggle as a panther cleanly dispatched a rat.",
+  "usage": {
+    "completion_tokens": 113,
+    "prompt_tokens": 1262,
+    "total_tokens": 1375,
+    "model": "gemini-3.5-flash-lite"
+  },
+  "model": "gemini-3.5-flash-lite",
+  "mode": "narrative",
+  "key": "db4fe1c48bcb1dd66fc6",
+  "cast_block": null,
+  "seconds": 16.55,
+  "prompt_file": "experiments/corpus_prompts/narrative_memory.txt"
+}

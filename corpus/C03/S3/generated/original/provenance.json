@@ -1,0 +1,75 @@
+{
+  "SD3x01": {
+    "cited": [
+      1
+    ],
+    "sources": [
+      "V._SL_Timestamp_87790_Location_(122, 0, 184)_ID_S22_Actors_Human973, Human976_FullInfo_Stumpy connected on the topic of dead loved ones with Norbert."
+    ]
+  },
+  "SD3x02": {
+    "cited": [
+      11
+    ],
+    "sources": [
+      "V._JOB_Timestamp_153926_Location_(121, 0, 197)_ID_J57641_Actors_Human973_FullInfo_Stumpy hauling berries x20 to Food storage."
+    ]
+  },
+  "SD3x03": {
+    "cited": [
+      5
+    ],
+    "sources": [
+      "NV._CL_Timestamp_136175_Location_(108, 0, 50)_ID_B3_Actors_Panther47079, Monkey47101_FullInfo_Battle: the panther vs. the monkey"
+    ]
+  },
+  "SD3x04": {
+    "cited": [
+      2
+    ],
+    "sources": [
+      "V._SL_Timestamp_87790_Location_(122, 0, 184)_ID_S22_Actors_Human973, Human976_FullInfo_Stumpy connected on the topic of dead loved ones with Norbert."
+    ]
+  },
+  "SD3x05": {
+    "cited": [
+      10
+    ],
+    "sources": [
+      "V._JOB_Timestamp_146797_Location_(130, 0, 189)_ID_J53649_Actors_Human976_FullInfo_Norbert refueling campfire."
+    ]
+  },
+  "SD3x06": {
+    "cited": [
+      12
+    ],
+    "sources": [
+      "V._SL_Timestamp_171969_Location_(121, 0, 182)_ID_S69_Actors_Human976, Human979_FullInfo_Norbert said a word about cooking with pumpkins to Krystal."
+    ]
+  },
+  "SD3x07": {
+    "cited": [
+      4
+    ],
+    "sources": [
+      "V._SL_Timestamp_102907_Location_(138, 0, 193)_ID_S37_Actors_Human979, Human976_FullInfo_Krystal chatted about comfortable furniture with Norbert."
+    ]
+  },
+  "SD3x08": {
+    "cited": [
+      3
+    ],
+    "sources": [
+      "NV._CL_Timestamp_88115_Location_(182, 0, 98)_ID_b23_Actors_Human979, GuineaPig47096_FullInfo_Krystal shot her bolt-action rifle at the guinea pig.",
+      "NV._CL_Timestamp_88648_Location_(185, 0, 94)_ID_b26_Actors_Human979, GuineaPig47096_FullInfo_Krystal shot a bolt-action rifle bullet at the guinea pig."
+    ]
+  },
+  "SD3x09": {
+    "cited": [
+      5
+    ],
+    "sources": [
+      "NV._CL_Timestamp_136175_Location_(108, 0, 50)_ID_B3_Actors_Panther47079, Monkey47101_FullInfo_Battle: the panther vs. the monkey"
+    ]
+  }
+}

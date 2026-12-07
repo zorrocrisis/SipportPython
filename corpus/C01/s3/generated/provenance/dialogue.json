@@ -1,0 +1,90 @@
+[
+  {
+    "colonist": "Carrie 'Tackles' Patterson",
+    "line": "[N], everything just looked so much better once the flames finally started spreading around.",
+    "reported": "Tackles said Everything just looked so much better once the flames finally started spreading around.",
+    "reply": "You're insane, those fires could have burned us all to ash!",
+    "sources": [
+      8
+    ]
+  },
+  {
+    "colonist": "Carrie 'Tackles' Patterson",
+    "line": "[N], men like Andrzej always whine when actual physical work needs to be done.",
+    "reported": "Tackles said Men like Andrzej always whine when actual physical work needs to be done.",
+    "reply": "Maybe I would complain less if you weren't constantly trying to burn the whole place down.",
+    "sources": [
+      1,
+      10
+    ]
+  },
+  {
+    "colonist": "Carrie 'Tackles' Patterson",
+    "line": "[N], watching things burn is the only way to get any peace in this dump.",
+    "reported": "Tackles said Watching things burn is the only way to get any peace in this dump.",
+    "reply": "That is a terrifying way to look for peace.",
+    "sources": [
+      8
+    ]
+  },
+  {
+    "colonist": "Andrzej 'Aabrael' Zadlo",
+    "line": "[N], my arms still feel like absolute lead after hauling all that timber today.",
+    "reported": "Aabrael said My arms still feel like absolute lead after hauling all that timber today.",
+    "reply": "At least your arms work, unlike Carrie's brain when she gets her torches out.",
+    "sources": [
+      2,
+      3
+    ]
+  },
+  {
+    "colonist": "Andrzej 'Aabrael' Zadlo",
+    "line": "[N], I told Carrie straight to her face that she isn't half as tough as she pretends.",
+    "reported": "Aabrael said I told Carrie straight to her face that she isn't half as tough as she pretends.",
+    "reply": "And then she went and set half the compound on fire to prove a point.",
+    "sources": [
+      8,
+      10
+    ]
+  },
+  {
+    "colonist": "Andrzej 'Aabrael' Zadlo",
+    "line": "[N], I barely had time to pick berries before I was fixing the doors she burned.",
+    "reported": "Aabrael said I barely had time to pick berries before I was fixing the doors she burned.",
+    "reply": "It's a miracle the whole wall didn't collapse.",
+    "sources": [
+      8,
+      11,
+      12
+    ]
+  },
+  {
+    "colonist": "Soleceon 'Solec' Cross",
+    "line": "[N], I took care of that raccoon out in the brush without making a sound.",
+    "reported": "Solec said I took care of that raccoon out in the brush without making a sound.",
+    "reply": "Too bad you couldn't be as quiet when Carrie started her pyromania routine.",
+    "sources": [
+      5
+    ]
+  },
+  {
+    "colonist": "Soleceon 'Solec' Cross",
+    "line": "[N], hunting pests is easier than dealing with whatever is wrong with Carrie today.",
+    "reported": "Solec said Hunting pests is easier than dealing with whatever is wrong with Carrie today.",
+    "reply": "Ain't that the truth. I'm exhausted from fixing her mess.",
+    "sources": [
+      5,
+      8
+    ]
+  },
+  {
+    "colonist": "Soleceon 'Solec' Cross",
+    "line": "[N], I just stayed out by the brush until the fire madness finally blew over.",
+    "reported": "Solec said I just stayed out by the brush until the fire madness finally blew over.",
+    "reply": "Must be nice to just ignore it while the rest of us sweat.",
+    "sources": [
+      5,
+      8
+    ]
+  }
+]

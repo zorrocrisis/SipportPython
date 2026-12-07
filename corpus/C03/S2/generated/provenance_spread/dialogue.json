@@ -1,0 +1,89 @@
+[
+  {
+    "colonist": "Yoko 'Stumpy' Price",
+    "line": "[N], I spent the morning keeping the campfire lit and sorting out the survival meals.",
+    "reported": "Stumpy said she spent the morning keeping the campfire lit and sorting out the survival meals.",
+    "reply": "At least someone was keeping the food organized while we built.",
+    "sources": [
+      2,
+      3
+    ]
+  },
+  {
+    "colonist": "Yoko 'Stumpy' Price",
+    "line": "[N], I've been hauling supplies all day to get everything put away properly.",
+    "reported": "Stumpy said she'd been hauling supplies all day to get everything put away properly.",
+    "reply": "Your help with the heavy lifting saved us a lot of time.",
+    "sources": [
+      3,
+      7
+    ]
+  },
+  {
+    "colonist": "Yoko 'Stumpy' Price",
+    "line": "[N], I think something big just hunted a rat out past the perimeter trees.",
+    "reported": "Stumpy said she thought something big just hunted a rat out past the perimeter trees.",
+    "reply": "Out there? Best stay inside the walls then.",
+    "sources": [
+      4
+    ]
+  },
+  {
+    "colonist": "Norbert Moses",
+    "line": "[N], I spent all morning dragging timber and steel over to build those walls.",
+    "reported": "Norbert said he spent all morning dragging timber and steel over to build those walls.",
+    "reply": "Those perimeter walls are going to keep us safe if anything approaches.",
+    "sources": [
+      1
+    ]
+  },
+  {
+    "colonist": "Norbert Moses",
+    "line": "[N], my back is aching after carrying all that heavy steel for the cooler and wind turbine.",
+    "reported": "Norbert said his back was aching after carrying all that heavy steel for the cooler and wind turbine.",
+    "reply": "The extra refrigeration will keep our meals from spoiling in this heat.",
+    "sources": [
+      9,
+      10,
+      11
+    ]
+  },
+  {
+    "colonist": "Norbert Moses",
+    "line": "[N], I hauled more wood over so we can finally finish assembling those new beds.",
+    "reported": "Norbert said he hauled more wood over so we can finally finish assembling those new beds.",
+    "reply": "Finally, I'm tired of sleeping on the floor.",
+    "sources": [
+      12
+    ]
+  },
+  {
+    "colonist": "Krystal Iseart",
+    "line": "[N], I carried all that wood over to help get the new beds built.",
+    "reported": "Krystal said she carried all that wood over to help get the new beds built.",
+    "reply": "Thanks for bringing the timber over, it made the carpentry go much faster.",
+    "sources": [
+      6
+    ]
+  },
+  {
+    "colonist": "Krystal Iseart",
+    "line": "[N], I heard a strange noise in the brush like some predator taking down prey.",
+    "reported": "Krystal said she heard a strange noise in the brush like some predator taking down prey.",
+    "reply": "I heard it too, sounded vicious.",
+    "sources": [
+      4,
+      5
+    ]
+  },
+  {
+    "colonist": "Krystal Iseart",
+    "line": "[N], Norbert didn't stop hauling steel and timber across the camp all morning.",
+    "reported": "Krystal said Norbert didn't stop hauling steel and timber across the camp all morning.",
+    "reply": "He really wears himself out with all that heavy lifting.",
+    "sources": [
+      1,
+      8
+    ]
+  }
+]

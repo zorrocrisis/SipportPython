@@ -1,0 +1,78 @@
+{
+  "SD2x01": {
+    "cited": [
+      1
+    ],
+    "sources": [
+      "NV._JOB_Timestamp_3377896_Location_(70, 0, 123)_ID_J5192_Actors_Human684_FullInfo_Tackles hauling."
+    ]
+  },
+  "SD2x02": {
+    "cited": [
+      7
+    ],
+    "sources": [
+      "NV._JOB_Timestamp_3431955_Location_(81, 0, 125)_ID_J23022_Actors_Human684_FullInfo_Tackles wearing flak pants (normal 100%)."
+    ]
+  },
+  "SD2x03": {
+    "cited": [
+      9
+    ],
+    "sources": [
+      "V._SL_Timestamp_3439130_Location_(75, 0, 136)_ID_S21_Actors_Human687, Human684_FullInfo_Aabrael and Tackles joked about making baseball caps."
+    ]
+  },
+  "SD2x04": {
+    "cited": [
+      2,
+      8
+    ],
+    "sources": [
+      "V._JOB_Timestamp_3378023_Location_(75, 0, 133)_ID_J5555_Actors_Human687_FullInfo_Aabrael hauling wood to wooden wall (building).",
+      "V._JOB_Timestamp_3437831_Location_(75, 0, 140)_ID_J26475_Actors_Human687_FullInfo_Aabrael hauling wood x2 to wooden wall (building)."
+    ]
+  },
+  "SD2x05": {
+    "cited": [
+      3
+    ],
+    "sources": [
+      "V._ARC_Timestamp_3367500_Location_(0, 0, 0)_ID_L0_Actors_NoSpecifiedActor_FullInfo_The three of you awake in your cryptosleep sarcophagi to the sound of sirens and ripping metal. You barely get to the escape pods before the ship is torn apart. Some time later, you land on this unknown rimworld. As pieces of the shredded starship fall around you, you start making plans to survive."
+    ]
+  },
+  "SD2x06": {
+    "cited": [
+      10
+    ],
+    "sources": [
+      "V._ARC_Timestamp_3441616_Location_(69, 0, 137)_ID_L9_Actors_NoSpecifiedActor_FullInfo_We have struck compacted machinery!"
+    ]
+  },
+  "SD2x07": {
+    "cited": [
+      4
+    ],
+    "sources": [
+      "V._JOB_Timestamp_3393601_Location_(82, 0, 125)_ID_J14356_Actors_Human690_FullInfo_Solec wearing plasteel flak helmet (normal)."
+    ]
+  },
+  "SD2x08": {
+    "cited": [
+      5,
+      6
+    ],
+    "sources": [
+      "V._CL_Timestamp_3430763_Location_(79, 0, 141)_ID_b19_Actors_Human690, Raccoon37216, Raccoon37216_FullInfo_Solec hit the raccoon with a bolt-action rifle bullet.",
+      "V._CL_Timestamp_3430763_Location_(79, 0, 141)_ID_b20_Actors_Human690, Raccoon37216_FullInfo_Gunshot in the body caused the raccoon to die."
+    ]
+  },
+  "SD2x09": {
+    "cited": [
+      12
+    ],
+    "sources": [
+      "V._SL_Timestamp_3462486_Location_(81, 0, 134)_ID_S36_Actors_Human687, Human690_FullInfo_Aabrael and Solec had a heartfelt conversation about primitivism."
+    ]
+  }
+}

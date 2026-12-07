@@ -1,0 +1,3 @@
+A jarring crash shattered the quiet night at New Arrivals, jolting Stumpy and Norbert awake and prompting a reflective exchange about their pasts with Krystal. Unseen in the surrounding wilderness, a panther ruthlessly stalked and mauled a disoriented monkey, inflicting a severe, crippling injury that brought the creature down. 
+
+As dawn broke, life in the colony resumed its fragile routine. Krystal shared a quiet moment of solace with her bonded animal, Crimson, who gently nosed her hand. Meanwhile, Norbert tended to the campfire, and Stumpy hauled harvested berries to food storage after a casual morning chat about breakfast and facial hair with Norbert.

@@ -1,0 +1,15 @@
+{
+  "text": "Life in the rough shelter settled into a quiet routine, realizing Norbert's earlier musings on their primitive existence as he discussed cooking pumpkins with Krystal. As Krystal found quiet comfort when her bonded animal, Crimson, gently rubbed his nose against her hand, the colony's domestic rhythm held steady. Norbert tended the campfire while Stumpy hauled fresh berries to food storage, later quipping with Norbert about lavish meals—a lighthearted nod to the provisions they had safely stowed away earlier. \n\nUnseen in the surrounding wilderness, nature played out its own harsh drama: a panther ambushed a monkey, its calculated strike leaving the disoriented creature crippled by a vicious bite to the hand before it crumpled to the earth.",
+  "usage": {
+    "completion_tokens": 146,
+    "prompt_tokens": 1183,
+    "total_tokens": 1329,
+    "model": "gemini-3.5-flash-lite"
+  },
+  "model": "gemini-3.5-flash-lite",
+  "mode": "narrative",
+  "key": "7ff5cf804a575726982f",
+  "cast_block": null,
+  "seconds": 10.74,
+  "prompt_file": "experiments/corpus_prompts/narrative_memory.txt"
+}

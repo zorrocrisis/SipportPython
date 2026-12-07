@@ -1,0 +1,13 @@
+{
+  "text": "At the New Arrivals colony, daily routine gave way to labor as Norbert Moses dedicated his morning to hauling heavy logs and scarce steel to fortify the settlement's new wooden walls and doors, earning appreciative remarks from Yoko 'Stumpy' Price and Krystal Iseart. While the colonists focused on construction and sustenance—with Norbert tending the campfire and Stumpy securing provisions in storage—unseen threats loomed in the surrounding wilderness. Off-screen, a violent predator struck, leaving a disoriented monkey critically wounded and mutilated in the brush, a grim reminder of the untamed perils lurking just beyond the colony's rising defenses.",
+  "usage": {
+    "completion_tokens": 128,
+    "prompt_tokens": 1003,
+    "total_tokens": 1131,
+    "model": "gemini-3.5-flash-lite"
+  },
+  "model": "gemini-3.5-flash-lite",
+  "mode": "narrative",
+  "key": "41b17f4072c3b0475696",
+  "prompt_file": "prompts/narrative.txt"
+}

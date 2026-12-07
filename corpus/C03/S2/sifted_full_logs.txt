@@ -1,0 +1,6 @@
+V._JOB_Timestamp_75617_Location_(130, 0, 189)_ID_J25665_Actors_Human973_FullInfo_Stumpy refueling campfire.[x1][V]
+NV._JOB_Timestamp_77240_Location_(235, 0, 126)_ID_J25743_Actors_Cassowary47106_FullInfo_A(n) cassowary consuming grass.[x2][NV]
+NV._CL_Timestamp_82227_Location_(170, 0, 209)_ID_b15_Actors_Panther47104, Rat47077_FullInfo_Scratch in the body caused the rat to die.[x1][NV]
+V._JOB_Timestamp_85988_Location_(111, 0, 179)_ID_J30062_Actors_Human973_FullInfo_Stumpy hauling steel x32 to Stockpile zone 1.[x1][V]
+V._JOB_Timestamp_92922_Location_(109, 0, 179)_ID_J32702_Actors_Human979_FullInfo_Krystal wearing flak pants (normal 96%).[x1][V]
+V._ARC_Timestamp_102259_Location_(116, 0, 190)_ID_L1_Actors_Human47356_FullInfo_Clover is thankful that you rescued her. She has decided that she would rather stay than leave, and is joining your colony.[x1][V]

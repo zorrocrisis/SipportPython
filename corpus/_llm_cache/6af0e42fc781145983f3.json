@@ -1,0 +1,15 @@
+{
+  "text": "Life at New Arrivals settled into a steady routine as Stumpy refueled the campfire and managed food supplies. Meanwhile, Krystal's hope that keeping the bolt-action rifle close would make her feel safer was put to the test. Seeking fresh game, she repeatedly fired at a nimble guinea pig, though her shots flew high, dug into the dirt, and missed by narrow margins. In the surrounding wilderness, a panther swiftly hunted and killed a rat.",
+  "usage": {
+    "completion_tokens": 92,
+    "prompt_tokens": 1348,
+    "total_tokens": 1440,
+    "model": "gemini-3.5-flash-lite"
+  },
+  "model": "gemini-3.5-flash-lite",
+  "mode": "narrative",
+  "key": "6af0e42fc781145983f3",
+  "cast_block": null,
+  "seconds": 1.65,
+  "prompt_file": "experiments/corpus_prompts/narrative_memory.txt"
+}

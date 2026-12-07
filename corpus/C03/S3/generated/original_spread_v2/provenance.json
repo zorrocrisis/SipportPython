@@ -1,0 +1,104 @@
+{
+  "SD3x01": {
+    "cited": [
+      11
+    ],
+    "sources": [
+      "V._JOB_Timestamp_153926_Location_(121, 0, 197)_ID_J57641_Actors_Human973_FullInfo_Stumpy hauling berries x20 to Food storage."
+    ]
+  },
+  "SD3x02": {
+    "cited": [
+      2
+    ],
+    "sources": [
+      "V._JOB_Timestamp_78699_Location_(128, 0, 191)_ID_J25943_Actors_Human973_FullInfo_Stumpy hauling packaged survival meal x3 to Food storage."
+    ]
+  },
+  "SD3x03": {
+    "cited": [
+      1
+    ],
+    "sources": [
+      "NV._CL_Timestamp_82227_Location_(170, 0, 209)_ID_b14_Actors_Panther47104, Rat47077_FullInfo_The panther tore the rat with her left claw.",
+      "NV._CL_Timestamp_82227_Location_(170, 0, 209)_ID_b15_Actors_Panther47104, Rat47077_FullInfo_Scratch in the body caused the rat to die."
+    ]
+  },
+  "SD3x04": {
+    "cited": [
+      10
+    ],
+    "sources": [
+      "V._JOB_Timestamp_146797_Location_(130, 0, 189)_ID_J53649_Actors_Human976_FullInfo_Norbert refueling campfire."
+    ]
+  },
+  "SD3x05": {
+    "cited": [
+      12
+    ],
+    "sources": [
+      "V._SL_Timestamp_171969_Location_(121, 0, 182)_ID_S69_Actors_Human976, Human979_FullInfo_Norbert said a word about cooking with pumpkins to Krystal."
+    ]
+  },
+  "SD3x06": {
+    "cited": [
+      1
+    ],
+    "sources": [
+      "NV._CL_Timestamp_82227_Location_(170, 0, 209)_ID_b14_Actors_Panther47104, Rat47077_FullInfo_The panther tore the rat with her left claw.",
+      "NV._CL_Timestamp_82227_Location_(170, 0, 209)_ID_b15_Actors_Panther47104, Rat47077_FullInfo_Scratch in the body caused the rat to die."
+    ]
+  },
+  "SD3x07": {
+    "cited": [
+      2
+    ],
+    "sources": [
+      "V._JOB_Timestamp_78699_Location_(128, 0, 191)_ID_J25943_Actors_Human973_FullInfo_Stumpy hauling packaged survival meal x3 to Food storage."
+    ]
+  },
+  "SD3x08": {
+    "cited": [
+      1
+    ],
+    "sources": [
+      "NV._CL_Timestamp_82227_Location_(170, 0, 209)_ID_b14_Actors_Panther47104, Rat47077_FullInfo_The panther tore the rat with her left claw.",
+      "NV._CL_Timestamp_82227_Location_(170, 0, 209)_ID_b15_Actors_Panther47104, Rat47077_FullInfo_Scratch in the body caused the rat to die."
+    ]
+  },
+  "SD3x09": {
+    "cited": [
+      9
+    ],
+    "sources": [
+      "NV._SL_Timestamp_141932_Location_(142, 0, 211)_ID_S57_Actors_YorkshireTerrier10056, Human979_FullInfo_Crimson lightly rubbed his nose against Krystal's hand."
+    ]
+  },
+  "SD3x10": {
+    "cited": [
+      1
+    ],
+    "sources": [
+      "NV._CL_Timestamp_82227_Location_(170, 0, 209)_ID_b14_Actors_Panther47104, Rat47077_FullInfo_The panther tore the rat with her left claw.",
+      "NV._CL_Timestamp_82227_Location_(170, 0, 209)_ID_b15_Actors_Panther47104, Rat47077_FullInfo_Scratch in the body caused the rat to die."
+    ]
+  },
+  "SD3x11": {
+    "cited": [
+      10,
+      12
+    ],
+    "sources": [
+      "V._JOB_Timestamp_146797_Location_(130, 0, 189)_ID_J53649_Actors_Human976_FullInfo_Norbert refueling campfire.",
+      "V._SL_Timestamp_171969_Location_(121, 0, 182)_ID_S69_Actors_Human976, Human979_FullInfo_Norbert said a word about cooking with pumpkins to Krystal."
+    ]
+  },
+  "SD3x12": {
+    "cited": [
+      11
+    ],
+    "sources": [
+      "V._JOB_Timestamp_153926_Location_(121, 0, 197)_ID_J57641_Actors_Human973_FullInfo_Stumpy hauling berries x20 to Food storage."
+    ]
+  }
+}

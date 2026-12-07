@@ -1,0 +1,15 @@
+{
+  "text": "As Yoko 'Stumpy' Price continued her relentless hauling—her arms exhausted from the unending heavy lifting—Norbert Moses refueled the camp's flickering campfire. Just beyond the perimeter, local wildlife remained active; a lingering cassowary grazed peacefully near the edge of the camp, while out of sight in the wilderness, a vicious panther ambushed a monkey, swiftly tearing into the disoriented creature and biting off its finger before leaving it to crumple in defeat.",
+  "usage": {
+    "completion_tokens": 96,
+    "prompt_tokens": 1276,
+    "total_tokens": 1372,
+    "model": "gemini-3.5-flash-lite"
+  },
+  "model": "gemini-3.5-flash-lite",
+  "mode": "narrative",
+  "key": "7bb03c3bdef1023f2f11",
+  "cast_block": null,
+  "seconds": 12.9,
+  "prompt_file": "experiments/corpus_prompts/narrative_memory.txt"
+}

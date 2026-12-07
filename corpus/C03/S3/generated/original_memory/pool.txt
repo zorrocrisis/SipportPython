@@ -1,0 +1,28 @@
+Battle: the panther vs. the monkey[x1][NV]
+
+The monkey was disoriented by the attack.[x1][NV]
+
+The monkey tried to bash the panther with her left fist, but missed.[x1][NV]
+
+A scratch made the monkey crumple.[x1][NV]
+
+A(n) monkey was afflicted with (a) Bitten off (right pinky)[x1][NV]
+
+Norbert refueling campfire.[x1][V]
+
+Norbert hauling wood to wall torch lamp (building).[x1][V]
+
+Stumpy hauling berries x20 to Food storage.[x1][V]
+
+Norbert hauling steel x25 to simple research bench (blueprint).[x1][V]
+
+Norbert said a word about cooking with pumpkins to Krystal.[x1][V]
+
+### Said in the previous session ###
+- Stumpy said 'Norbert, keeping the campfire burning helps drown out the silence here.'
+  Related event this session: The monkey tried to bash the panther with her left fist, but missed.
+  Related event this session: Norbert said a word about cooking with pumpkins to Krystal.
+- Krystal said 'Norbert, I spent my time hauling wood to get those beds built.'
+  Related event this session: Norbert said a word about cooking with pumpkins to Krystal.
+  Related event this session: Norbert hauling wood to wall torch lamp (building).
+  Related event this session: Norbert hauling steel x25 to simple research bench (blueprint).

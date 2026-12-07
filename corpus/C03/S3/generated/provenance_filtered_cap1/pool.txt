@@ -1,0 +1,23 @@
+Stumpy said 'Krystal, the campfire's burning steady now so we can cook the evening meat.'[x1][V]
+
+Stumpy said 'Norbert, I spent all morning running back and forth hauling supplies for the storage.'[x1][V]
+
+Norbert said 'Stumpy, those logs were heavy, but the new wall looks sturdy enough.'[x1][V]
+
+Battle: the panther vs. the monkey[x1][NV]
+
+The monkey was disoriented by the attack.[x1][NV]
+
+A scratch made the monkey crumple.[x1][NV]
+
+A(n) monkey was afflicted with (a) Bitten off (right pinky)[x1][NV]
+
+Norbert refueling campfire.[x1][V]
+
+Stumpy hauling.[x3][V]
+
+Norbert hauling wood to wall torch lamp (building).[x1][V]
+
+Stumpy hauling berries x20 to Food storage.[x1][V]
+
+Crimson consuming packaged survival meal.[x1][V]

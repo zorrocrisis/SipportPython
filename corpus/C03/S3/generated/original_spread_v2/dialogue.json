@@ -1,0 +1,111 @@
+[
+  {
+    "colonist": "Yoko 'Stumpy' Price",
+    "line": "[N], I just finished bringing all those berries into the storage cache.",
+    "reported": "Stumpy said she just finished bringing all those berries into the storage cache.",
+    "reply": "Good, we need to keep our food secure.",
+    "sources": [
+      11
+    ]
+  },
+  {
+    "colonist": "Yoko 'Stumpy' Price",
+    "line": "[N], Krystal talked to me earlier about getting our meal inventory properly organized.",
+    "reported": "Stumpy said Krystal talked to her earlier about getting our meal inventory properly organized.",
+    "reply": "She always wants everything counted down to the last bite.",
+    "sources": [
+      2
+    ]
+  },
+  {
+    "colonist": "Yoko 'Stumpy' Price",
+    "line": "[N], did you hear anything weird out in the jungle just a moment ago?",
+    "reported": "Stumpy asked if I heard anything weird out in the jungle just a moment ago.",
+    "reply": "No, I didn't hear a thing over the wind.",
+    "sources": [
+      1
+    ]
+  },
+  {
+    "colonist": "Norbert Moses",
+    "line": "[N], I spent some time refueling the campfire to keep the damp out.",
+    "reported": "Norbert said he spent some time refueling the campfire to keep the damp out.",
+    "reply": "It's nice to have some warmth at last.",
+    "sources": [
+      10
+    ]
+  },
+  {
+    "colonist": "Norbert Moses",
+    "line": "[N], I was telling Krystal earlier about some decent recipes for cooking with pumpkins.",
+    "reported": "Norbert said he was telling Krystal earlier about some decent recipes for cooking with pumpkins.",
+    "reply": "I'm sick of eating plain paste, so that sounds good.",
+    "sources": [
+      12
+    ]
+  },
+  {
+    "colonist": "Norbert Moses",
+    "line": "[N], something heavy definitely moved out there in the brush, didn't it?",
+    "reported": "Norbert said something heavy definitely moved out there in the brush, didn't it?",
+    "reply": "Probably just a stray animal looking for trouble.",
+    "sources": [
+      1
+    ]
+  },
+  {
+    "colonist": "Krystal Iseart",
+    "line": "[N], I told Stumpy we need to sort these survival meals properly.",
+    "reported": "Krystal said she told Stumpy we need to sort these survival meals properly.",
+    "reply": "I'll help you arrange them properly later.",
+    "sources": [
+      2
+    ]
+  },
+  {
+    "colonist": "Krystal Iseart",
+    "line": "[N], I heard a dying sound out in the brush and it gave me the creeps.",
+    "reported": "Krystal said she heard a dying sound out in the brush and it gave me the creeps.",
+    "reply": "The wilderness is full of nasty surprises.",
+    "sources": [
+      1
+    ]
+  },
+  {
+    "colonist": "Krystal Iseart",
+    "line": "[N], Crimson rubbed his nose against my hand out of nowhere.",
+    "reported": "Krystal said Crimson rubbed his nose against her hand out of nowhere.",
+    "reply": "He seems to have really bonded with you.",
+    "sources": [
+      9
+    ]
+  },
+  {
+    "colonist": "Allison 'Clover' Thompson",
+    "line": "[N], I thought I heard something crying out in the bushes earlier.",
+    "reported": "Clover said she thought she heard something crying out in the bushes earlier.",
+    "reply": "Let's just stay close to the camp where it's safe.",
+    "sources": [
+      1
+    ]
+  },
+  {
+    "colonist": "Allison 'Clover' Thompson",
+    "line": "[N], Norbert was talking by the campfire about cooking pumpkins.",
+    "reported": "Clover said Norbert was talking by the campfire about cooking pumpkins.",
+    "reply": "He always finds something to talk about while working.",
+    "sources": [
+      10,
+      12
+    ]
+  },
+  {
+    "colonist": "Allison 'Clover' Thompson",
+    "line": "[N], Stumpy carried a bunch of berries into storage just now.",
+    "reported": "Clover said Stumpy carried a bunch of berries into storage just now.",
+    "reply": "At least we have a full stash for now.",
+    "sources": [
+      11
+    ]
+  }
+]

@@ -1,0 +1,14 @@
+{
+  "text": "Following the sudden shock of their crash landing, the colonists of New Arrivals quickly set to work establishing their remote outpost. Stumpy and Norbert bonded over breakfast and morning chatter, while Krystal labored to haul timber for bedding and steel to power the electrical conduits. Amidst the routine chores, Norbert maintained the campfire and hauled vital materials to the fledgling research bench, laying the groundwork for their survival. Unseen in the surrounding wilderness, a deadly struggle played out as a panther ambushed a lone monkey, tearing off its pinky before a final, fatal scratch brought the creature down.",
+  "usage": {
+    "completion_tokens": 115,
+    "prompt_tokens": 962,
+    "total_tokens": 1077,
+    "model": "gemini-3.5-flash-lite"
+  },
+  "model": "gemini-3.5-flash-lite",
+  "mode": "narrative",
+  "key": "688e0c7df576d1e02172",
+  "cast_block": null,
+  "prompt_file": "prompts/narrative.txt"
+}

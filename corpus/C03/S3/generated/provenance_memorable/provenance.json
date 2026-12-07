@@ -1,0 +1,89 @@
+{
+  "SD3x01": {
+    "cited": [
+      1,
+      4
+    ],
+    "sources": [
+      "NV._JOB_Timestamp_22626_Location_(116, 0, 188)_ID_J2912_Actors_Human976_FullInfo_Norbert hauling wood x5 to wooden wall (building)."
+    ]
+  },
+  "SD3x02": {
+    "cited": [
+      1,
+      5
+    ],
+    "sources": [
+      "NV._JOB_Timestamp_22626_Location_(116, 0, 188)_ID_J2912_Actors_Human976_FullInfo_Norbert hauling wood x5 to wooden wall (building).",
+      "V._JOB_Timestamp_84377_Location_(124, 0, 187)_ID_J29220_Actors_Human979_FullInfo_Krystal hauling wood x45 to wooden bed (building).",
+      "V._JOB_Timestamp_107536_Location_(116, 0, 188)_ID_J42996_Actors_Human976_FullInfo_Norbert hauling wood x45 to wooden bed (building)."
+    ]
+  },
+  "SD3x03": {
+    "cited": [
+      12
+    ],
+    "sources": [
+      "V._JOB_Timestamp_153926_Location_(121, 0, 197)_ID_J57641_Actors_Human973_FullInfo_Stumpy hauling berries x20 to Food storage."
+    ]
+  },
+  "SD3x04": {
+    "cited": [
+      2,
+      3
+    ],
+    "sources": [
+      "NV._JOB_Timestamp_22626_Location_(116, 0, 188)_ID_J2912_Actors_Human976_FullInfo_Norbert hauling wood x5 to wooden wall (building).",
+      "V._ARC_Timestamp_15000_Location_(0, 0, 0)_ID_L0_Actors_NoSpecifiedActor_FullInfo_The three of you awake in your cryptosleep sarcophagi to the sound of sirens and ripping metal. You barely get to the escape pods before the ship is torn apart. Some time later, you land on this unknown rimworld. As pieces of the shredded starship fall around you, you start making plans to survive.",
+      "NV._JOB_Timestamp_33409_Location_(125, 0, 193)_ID_J10160_Actors_Human976_FullInfo_Norbert hauling steel x25 to steel door (building)."
+    ]
+  },
+  "SD3x05": {
+    "cited": [
+      2,
+      5
+    ],
+    "sources": [
+      "NV._JOB_Timestamp_22626_Location_(116, 0, 188)_ID_J2912_Actors_Human976_FullInfo_Norbert hauling wood x5 to wooden wall (building).",
+      "V._JOB_Timestamp_84377_Location_(124, 0, 187)_ID_J29220_Actors_Human979_FullInfo_Krystal hauling wood x45 to wooden bed (building).",
+      "V._JOB_Timestamp_107536_Location_(116, 0, 188)_ID_J42996_Actors_Human976_FullInfo_Norbert hauling wood x45 to wooden bed (building)."
+    ]
+  },
+  "SD3x06": {
+    "cited": [
+      10
+    ],
+    "sources": [
+      "V._JOB_Timestamp_146797_Location_(130, 0, 189)_ID_J53649_Actors_Human976_FullInfo_Norbert refueling campfire."
+    ]
+  },
+  "SD3x07": {
+    "cited": [
+      3,
+      4
+    ],
+    "sources": [
+      "V._ARC_Timestamp_15000_Location_(0, 0, 0)_ID_L0_Actors_NoSpecifiedActor_FullInfo_The three of you awake in your cryptosleep sarcophagi to the sound of sirens and ripping metal. You barely get to the escape pods before the ship is torn apart. Some time later, you land on this unknown rimworld. As pieces of the shredded starship fall around you, you start making plans to survive.",
+      "NV._JOB_Timestamp_33409_Location_(125, 0, 193)_ID_J10160_Actors_Human976_FullInfo_Norbert hauling steel x25 to steel door (building).",
+      "NV._JOB_Timestamp_22626_Location_(116, 0, 188)_ID_J2912_Actors_Human976_FullInfo_Norbert hauling wood x5 to wooden wall (building)."
+    ]
+  },
+  "SD3x08": {
+    "cited": [
+      5
+    ],
+    "sources": [
+      "V._JOB_Timestamp_84377_Location_(124, 0, 187)_ID_J29220_Actors_Human979_FullInfo_Krystal hauling wood x45 to wooden bed (building).",
+      "V._JOB_Timestamp_107536_Location_(116, 0, 188)_ID_J42996_Actors_Human976_FullInfo_Norbert hauling wood x45 to wooden bed (building)."
+    ]
+  },
+  "SD3x09": {
+    "cited": [
+      3
+    ],
+    "sources": [
+      "V._ARC_Timestamp_15000_Location_(0, 0, 0)_ID_L0_Actors_NoSpecifiedActor_FullInfo_The three of you awake in your cryptosleep sarcophagi to the sound of sirens and ripping metal. You barely get to the escape pods before the ship is torn apart. Some time later, you land on this unknown rimworld. As pieces of the shredded starship fall around you, you start making plans to survive.",
+      "NV._JOB_Timestamp_33409_Location_(125, 0, 193)_ID_J10160_Actors_Human976_FullInfo_Norbert hauling steel x25 to steel door (building)."
+    ]
+  }
+}

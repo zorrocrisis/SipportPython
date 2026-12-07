@@ -1,0 +1,3 @@
+Life at the New Arrivals colony settled into a quiet routine of survival and daily chores. Stumpy busied herself hauling harvested berries to the food storage and tidying up the workshop, while Norbert managed the campfires and occasionally distracted his peers with wildlife sightings—namely, a large cassowary grazing peacefully near the treeline. 
+
+Away from the settlement's immediate view, the local ecosystem remained ruthless. Deep in the wilderness, a stalking panther ambushed an unsuspecting monkey, swiftly disorienting and dragging down its prey with a single, brutal scratch that tore away the small creature's pinky.

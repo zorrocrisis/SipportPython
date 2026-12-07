@@ -1,0 +1,13 @@
+{
+  "text": "Following a jarring explosion in the dead of night, tensions flared within the New Arrivals camp as Stumpy openly criticized Norbert's loose tongue. Amidst the morning friction, survival took precedence: Stumpy tended the campfire, fueled food stores, and bonded with Norbert over the shared grief of lost loved ones. Meanwhile, Krystal expressed misplaced sympathy for a stranded bird while assisting with construction, later slipping off into the brush to hunt a guinea pig. Deep in the wilderness, unseen by the colony, a prowling panther successfully brought down a rat, completing another quiet cycle of survival on the frontier.",
+  "usage": {
+    "completion_tokens": 119,
+    "prompt_tokens": 914,
+    "total_tokens": 1033,
+    "model": "gemini-3.5-flash-lite"
+  },
+  "model": "gemini-3.5-flash-lite",
+  "mode": "narrative",
+  "key": "47494f73421bc5bb0244",
+  "prompt_file": "prompts/narrative.txt"
+}

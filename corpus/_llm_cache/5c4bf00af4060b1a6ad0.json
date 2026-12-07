@@ -1,0 +1,14 @@
+{
+  "text": "Life at New Arrivals settled into a steady rhythm of labor. Yoko 'Stumpy' Price and Norbert Moses worked tirelessly, hauling vital timber, steel, and provisions across the camp to erect new walls, construct beds, and stock food storage. Amidst the exhausting routine of supply runs, Norbert maintained the campfire while Krystal Iseart observed their relentless efforts. Unseen in the surrounding wilderness, a silent struggle unfolded as a panther violently ambushed a disoriented monkey, leaving the small creature maimed in the brush.",
+  "usage": {
+    "completion_tokens": 105,
+    "prompt_tokens": 993,
+    "total_tokens": 1098,
+    "model": "gemini-3.5-flash-lite"
+  },
+  "model": "gemini-3.5-flash-lite",
+  "mode": "narrative",
+  "key": "5c4bf00af4060b1a6ad0",
+  "cast_block": null,
+  "prompt_file": "prompts/narrative.txt"
+}

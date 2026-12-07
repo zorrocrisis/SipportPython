@@ -1,0 +1,15 @@
+{
+  "text": "Life at the New Arrivals colony settled into a routine of heavy labor and quiet companionship. Yoko \"Stumpy\" Price and Norbert Moses worked closely to fortify their settlement, hauling wood for walls and unearthing a solid vein of steel while reminiscing about the ship alarms of their past. Amidst the physical toil, bonds deepened as Stumpy and Norbert shared quiet grief over dead loved ones, though tensions occasionally flared with Norbert making contemptuous remarks toward Stumpy. \n\nMeanwhile, Krystal Iseart labored independently on building wooden beds, and out in the wider wilderness, unseen by the colonists, a bonded panther hunted and killed a rat, quietly sustaining the untamed ecosystem beyond their camp.",
+  "usage": {
+    "completion_tokens": 141,
+    "prompt_tokens": 919,
+    "total_tokens": 1060,
+    "model": "gemini-3.5-flash-lite"
+  },
+  "model": "gemini-3.5-flash-lite",
+  "mode": "narrative",
+  "key": "c61c301925612e91c7f6",
+  "cast_block": null,
+  "seconds": 20.29,
+  "prompt_file": "prompts/narrative.txt"
+}

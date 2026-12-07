@@ -1,0 +1,6 @@
+A(n) hare consuming grass.[x4][NV]
+Aabrael hauling wood x8 to wall torch lamp (building).[x1][V]
+Tackles is on a fire starting spree. She will wander around for a while, randomly starting fires. This happened because of the trait: Pyromaniac.[x1][V]
+Critical alert (UI notification): Fire![x5][V]
+A group from Lebum are visiting the colony. They seem to have a few items to trade.[x1][NV]
+Solec extinguishing fires nearby.[x1][NV]

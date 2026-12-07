@@ -1,0 +1,6 @@
+V._ARC_Timestamp_15000_Location_(0, 0, 0)_ID_L0_Actors_NoSpecifiedActor_FullInfo_The three of you awake in your cryptosleep sarcophagi to the sound of sirens and ripping metal. You barely get to the escape pods before the ship is torn apart. Some time later, you land on this unknown rimworld. As pieces of the shredded starship fall around you, you start making plans to survive.[x1][V]
+NV._JOB_Timestamp_29082_Location_(26, 0, 38)_ID_J8180_Actors_Cassowary47120_FullInfo_A(n) cassowary consuming grass.[x3][NV]
+NV._ARC_Timestamp_33323_Location_(-1000, -1000, -1000)_ID_L0_Actors_Human47356_FullInfo_A hideaway named Clover is crashing in a transport pod nearby. If she survives the impact, she will be badly wounded. Clover is not affiliated with any faction. You can rescue her and hope she joins freely, or capture her for recruitment or slavery purposes.[x1][NV]
+NV._JOB_Timestamp_33532_Location_(125, 0, 193)_ID_J11496_Actors_Human976_FullInfo_Norbert building steel door (building).[x1][NV]
+V._JOB_Timestamp_33613_Location_(90, 0, 72)_ID_J11420_Actors_Human47356_FullInfo_Clover[x1][V]
+NV._ARC_Timestamp_33620_Location_(121, 0, 198)_ID_L5_Actors_NoSpecifiedActor_FullInfo_We have struck compacted machinery![x1][NV]

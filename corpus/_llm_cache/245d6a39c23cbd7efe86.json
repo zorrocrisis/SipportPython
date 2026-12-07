@@ -1,0 +1,14 @@
+{
+  "text": "Life at the New Arrivals colony settled into a quiet routine of survival and banter. As Norbert refueled the campfire and Stumpy hauled freshly harvested berries to food storage, the colonists conversed about their initial landing. Stumpy recounted how Krystal had immediately fixated on a bolt-action rifle, a claim Krystal readily confirmed, while Norbert praised Stumpy for her timber-hauling efforts and chuckled over Krystal's clumsy target practice against a local guinea pig. \n\nUnseen beyond the camp's perimeter, the harsh wilderness claimed its own victims; a violent struggle broke out in the underbrush, where a stalking panther swiftly mutilated and downed a disoriented monkey.",
+  "usage": {
+    "completion_tokens": 137,
+    "prompt_tokens": 1005,
+    "total_tokens": 1142,
+    "model": "gemini-3.5-flash-lite"
+  },
+  "model": "gemini-3.5-flash-lite",
+  "mode": "narrative",
+  "key": "245d6a39c23cbd7efe86",
+  "cast_block": null,
+  "prompt_file": "prompts/narrative.txt"
+}

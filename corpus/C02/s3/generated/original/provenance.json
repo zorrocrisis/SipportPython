@@ -1,0 +1,92 @@
+{
+  "SD3x01": {
+    "cited": [
+      7,
+      8,
+      9
+    ],
+    "sources": [
+      "V._ARC_Timestamp_154373_Location_(199, 0, 77)_ID_L2_Actors_Human642_FullInfo_As Toni draws near the ancient wall, a sense of foreboding overcomes her. She isn't sure why, but she feels that this dusty structure may contain great danger.",
+      "NV._CL_Timestamp_164871_Location_(184, 0, 89)_ID_b94_Actors_Mech_Pikeman16154, Human642_FullInfo_The pikeman tried to shoot at Toni with its needle gun.",
+      "V._CL_Timestamp_165748_Location_(184, 0, 89)_ID_b109_Actors_Mech_Pikeman16154, Human642_FullInfo_The pikeman's needle shot missed."
+    ]
+  },
+  "SD3x02": {
+    "cited": [
+      1,
+      6,
+      12
+    ],
+    "sources": [
+      "V._SL_Timestamp_103354_Location_(196, 0, 175)_ID_S80_Actors_Human645, Human642_FullInfo_Lucky and Toni chatted about friendly blacksmiths.",
+      "NV._JOB_Timestamp_145831_Location_(196, 0, 172)_ID_J32417_Actors_Human645_FullInfo_Lucky hauling wood x20 to torch lamp (building).",
+      "V._SL_Timestamp_173927_Location_(200, 0, 168)_ID_S227_Actors_Human645, Human642_FullInfo_Lucky made a comment about training weasels to Toni."
+    ]
+  },
+  "SD3x03": {
+    "cited": [
+      10,
+      11
+    ],
+    "sources": [
+      "V._HP_Timestamp_168179_Location_(198, 0, 79)_ID_H151_Actors_White_FullInfo_White was afflicted with (a) Shot out (fresh) (left eye)",
+      "V._CL_Timestamp_168652_Location_(212, 0, 97)_ID_b222_Actors_Human648, Mech_Pikeman16154_FullInfo_Lumi's bolt-action rifle bullet hit the limestone."
+    ]
+  },
+  "SD3x04": {
+    "cited": [
+      1,
+      6,
+      12
+    ],
+    "sources": [
+      "V._SL_Timestamp_103354_Location_(196, 0, 175)_ID_S80_Actors_Human645, Human642_FullInfo_Lucky and Toni chatted about friendly blacksmiths.",
+      "NV._JOB_Timestamp_145831_Location_(196, 0, 172)_ID_J32417_Actors_Human645_FullInfo_Lucky hauling wood x20 to torch lamp (building).",
+      "V._SL_Timestamp_173927_Location_(200, 0, 168)_ID_S227_Actors_Human645, Human642_FullInfo_Lucky made a comment about training weasels to Toni."
+    ]
+  },
+  "SD3x05": {
+    "cited": [
+      8,
+      9
+    ],
+    "sources": [
+      "NV._CL_Timestamp_164871_Location_(184, 0, 89)_ID_b94_Actors_Mech_Pikeman16154, Human642_FullInfo_The pikeman tried to shoot at Toni with its needle gun.",
+      "V._CL_Timestamp_165748_Location_(184, 0, 89)_ID_b109_Actors_Mech_Pikeman16154, Human642_FullInfo_The pikeman's needle shot missed."
+    ]
+  },
+  "SD3x06": {
+    "cited": [
+      5
+    ],
+    "sources": [
+      "V._ARC_Timestamp_139161_Location_(194, 0, 157)_ID_L15_Actors_NoSpecifiedActor_FullInfo_Pork x5 has rotted away in storage."
+    ]
+  },
+  "SD3x07": {
+    "cited": [
+      11
+    ],
+    "sources": [
+      "V._CL_Timestamp_168652_Location_(212, 0, 97)_ID_b222_Actors_Human648, Mech_Pikeman16154_FullInfo_Lumi's bolt-action rifle bullet hit the limestone."
+    ]
+  },
+  "SD3x08": {
+    "cited": [
+      10
+    ],
+    "sources": [
+      "V._HP_Timestamp_168179_Location_(198, 0, 79)_ID_H151_Actors_White_FullInfo_White was afflicted with (a) Shot out (fresh) (left eye)"
+    ]
+  },
+  "SD3x09": {
+    "cited": [
+      8,
+      9
+    ],
+    "sources": [
+      "NV._CL_Timestamp_164871_Location_(184, 0, 89)_ID_b94_Actors_Mech_Pikeman16154, Human642_FullInfo_The pikeman tried to shoot at Toni with its needle gun.",
+      "V._CL_Timestamp_165748_Location_(184, 0, 89)_ID_b109_Actors_Mech_Pikeman16154, Human642_FullInfo_The pikeman's needle shot missed."
+    ]
+  }
+}

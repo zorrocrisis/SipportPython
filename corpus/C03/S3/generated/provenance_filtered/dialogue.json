@@ -1,0 +1,129 @@
+[
+  {
+    "colonist": "Yoko 'Stumpy' Price",
+    "line": "[N], my back is killing me from hauling all those logs for the wall.",
+    "reported": "Stumpy said her back was killing her from hauling all those logs for the wall.",
+    "reply": "Here, sit by the fire and let me take over the heavy lifting for a bit.",
+    "sources": [
+      2,
+      3,
+      9
+    ]
+  },
+  {
+    "colonist": "Yoko 'Stumpy' Price",
+    "line": "[N], the campfire is burning steady now so we can cook the evening meat.",
+    "reported": "Stumpy said the campfire was burning steady now so we can cook the evening meat.",
+    "reply": "Good, I'm starving after working out near the perimeter all day.",
+    "sources": [
+      1,
+      8
+    ]
+  },
+  {
+    "colonist": "Yoko 'Stumpy' Price",
+    "line": "[N], I spent all morning running back and forth hauling supplies for the storage.",
+    "reported": "Stumpy said she spent all morning running back and forth hauling supplies for the storage.",
+    "reply": "You should rest, the berries and rations are finally all put away properly.",
+    "sources": [
+      2,
+      11
+    ]
+  },
+  {
+    "colonist": "Norbert Moses",
+    "line": "[N], those logs were heavy, but the new wall looks sturdy enough.",
+    "reported": "Norbert said those logs were heavy, but the new wall looked sturdy enough.",
+    "reply": "It'll definitely keep us safe once the sun goes down.",
+    "sources": [
+      3,
+      10
+    ]
+  },
+  {
+    "colonist": "Norbert Moses",
+    "line": "[N], I need to add some more wood to keep this campfire from dying out.",
+    "reported": "Norbert said he needed to add some more wood to keep that campfire from dying out.",
+    "reply": "Make sure you save some timber for tomorrow's repairs.",
+    "sources": [
+      8,
+      10
+    ]
+  },
+  {
+    "colonist": "Norbert Moses",
+    "line": "[N], did you hear that strange noise coming from the undergrowth earlier?",
+    "reported": "Norbert asked if I heard that strange noise coming from the undergrowth earlier.",
+    "reply": "Just predators doing what they always do out in the wilderness.",
+    "sources": [
+      4,
+      5,
+      6,
+      7
+    ]
+  },
+  {
+    "colonist": "Krystal Iseart",
+    "line": "[N], look at Crimson just sitting there quietly eating a packaged survival meal.",
+    "reported": "Krystal said to look at Crimson just sitting there quietly eating a packaged survival meal.",
+    "reply": "At least someone around here doesn't have to worry about cooking.",
+    "sources": [
+      12
+    ]
+  },
+  {
+    "colonist": "Krystal Iseart",
+    "line": "[N], stop wasting time talking and help me organize these rations.",
+    "reported": "Krystal told me to stop wasting time talking and help her organize those rations.",
+    "reply": "Alright, keep your voice down, I'm coming over now.",
+    "sources": [
+      11,
+      12
+    ]
+  },
+  {
+    "colonist": "Krystal Iseart",
+    "line": "[N], the wilderness out there is dangerous, I saw a panther take down a monkey.",
+    "reported": "Krystal said the wilderness out there was dangerous because she saw a panther take down a monkey.",
+    "reply": "That's why we stay behind these walls when it gets dark.",
+    "sources": [
+      4,
+      5,
+      6,
+      7
+    ]
+  },
+  {
+    "colonist": "Allison 'Clover' Thompson",
+    "line": "[N], my chest feels a bit tight with all this dust from hauling wood.",
+    "reported": "Allison said her chest felt a bit tight with all that dust from hauling wood.",
+    "reply": "You should go inside and rest before your cough gets worse.",
+    "sources": [
+      3,
+      9,
+      10
+    ]
+  },
+  {
+    "colonist": "Allison 'Clover' Thompson",
+    "line": "[N], I'm going to stay close to the campfire where it's warm.",
+    "reported": "Allison said she was going to stay close to the campfire where it was warm.",
+    "reply": "Good idea, the night air gets freezing out here.",
+    "sources": [
+      1,
+      8
+    ]
+  },
+  {
+    "colonist": "Allison 'Clover' Thompson",
+    "line": "[N], did something out in the woods just make that terrible sound?",
+    "reported": "Allison asked if something out in the woods just made that terrible sound.",
+    "reply": "Don't worry about it, just stay inside the perimeter.",
+    "sources": [
+      4,
+      5,
+      6,
+      7
+    ]
+  }
+]

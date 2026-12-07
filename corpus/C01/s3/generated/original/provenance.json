@@ -1,0 +1,79 @@
+{
+  "SD3x01": {
+    "cited": [
+      10
+    ],
+    "sources": [
+      "V._ARC_Timestamp_3511299_Location_(63, 0, 136)_ID_L0_Actors_Human684_FullInfo_Tackles is on a fire starting spree. She will wander around for a while, randomly starting fires. This happened because of the trait: Pyromaniac."
+    ]
+  },
+  "SD3x02": {
+    "cited": [
+      10
+    ],
+    "sources": [
+      "V._ARC_Timestamp_3511299_Location_(63, 0, 136)_ID_L0_Actors_Human684_FullInfo_Tackles is on a fire starting spree. She will wander around for a while, randomly starting fires. This happened because of the trait: Pyromaniac."
+    ]
+  },
+  "SD3x03": {
+    "cited": [
+      10
+    ],
+    "sources": [
+      "V._ARC_Timestamp_3511299_Location_(63, 0, 136)_ID_L0_Actors_Human684_FullInfo_Tackles is on a fire starting spree. She will wander around for a while, randomly starting fires. This happened because of the trait: Pyromaniac."
+    ]
+  },
+  "SD3x04": {
+    "cited": [
+      11
+    ],
+    "sources": [
+      "V._SL_Timestamp_3512294_Location_(72, 0, 136)_ID_S71_Actors_Human687, Human684_FullInfo_Aabrael slandered Tackles's hardiness."
+    ]
+  },
+  "SD3x05": {
+    "cited": [
+      11,
+      12
+    ],
+    "sources": [
+      "V._SL_Timestamp_3512294_Location_(72, 0, 136)_ID_S71_Actors_Human687, Human684_FullInfo_Aabrael slandered Tackles's hardiness.",
+      "V._JOB_Timestamp_3513158_Location_(79, 0, 122)_ID_J55201_Actors_Human687_FullInfo_Aabrael harvesting berry bush."
+    ]
+  },
+  "SD3x06": {
+    "cited": [
+      9
+    ],
+    "sources": [
+      "V._JOB_Timestamp_3499629_Location_(78, 0, 142)_ID_J47557_Actors_Human687_FullInfo_Aabrael hauling wood x8 to wall torch lamp (building)."
+    ]
+  },
+  "SD3x07": {
+    "cited": [
+      1
+    ],
+    "sources": [
+      "V._CL_Timestamp_3430763_Location_(79, 0, 141)_ID_b19_Actors_Human690, Raccoon37216, Raccoon37216_FullInfo_Solec hit the raccoon with a bolt-action rifle bullet.",
+      "V._CL_Timestamp_3430763_Location_(79, 0, 141)_ID_b20_Actors_Human690, Raccoon37216_FullInfo_Gunshot in the body caused the raccoon to die."
+    ]
+  },
+  "SD3x08": {
+    "cited": [
+      1
+    ],
+    "sources": [
+      "V._CL_Timestamp_3430763_Location_(79, 0, 141)_ID_b19_Actors_Human690, Raccoon37216, Raccoon37216_FullInfo_Solec hit the raccoon with a bolt-action rifle bullet.",
+      "V._CL_Timestamp_3430763_Location_(79, 0, 141)_ID_b20_Actors_Human690, Raccoon37216_FullInfo_Gunshot in the body caused the raccoon to die."
+    ]
+  },
+  "SD3x09": {
+    "cited": [
+      1
+    ],
+    "sources": [
+      "V._CL_Timestamp_3430763_Location_(79, 0, 141)_ID_b19_Actors_Human690, Raccoon37216, Raccoon37216_FullInfo_Solec hit the raccoon with a bolt-action rifle bullet.",
+      "V._CL_Timestamp_3430763_Location_(79, 0, 141)_ID_b20_Actors_Human690, Raccoon37216_FullInfo_Gunshot in the body caused the raccoon to die."
+    ]
+  }
+}

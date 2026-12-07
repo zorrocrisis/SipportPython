@@ -1,0 +1,3 @@
+Life at New Arrivals settled into a cautious rhythm as the colonists recovered from the psychological toll of their crash landing. While Toni still reeled from the ordeal, bonds formed amidst the tension: Lucky reflected on his romance with Lumi, and Lumi narrowly survived a close brush with a stray arrow. Out in the untamed wilderness, unseen by the colony, a cougar swiftly dispatched a rat in a brutal display of survival. 
+
+Inside the perimeter, daily routines resumed. Lumi secured critical medicine stores before joining Toni to discuss card games like poker and roulette. Meanwhile, Lucky enjoyed the faithful companionship of Baccarat, sharing stories of friendly blacksmiths with Toni as the colony found a momentary semblance of peace.

@@ -1,0 +1,98 @@
+{
+  "SD3x01": {
+    "cited": [
+      9,
+      10
+    ],
+    "sources": [
+      "V._ARC_Timestamp_3511299_Location_(63, 0, 136)_ID_L0_Actors_Human684_FullInfo_Tackles is on a fire starting spree. She will wander around for a while, randomly starting fires. This happened because of the trait: Pyromaniac.",
+      "V._SL_Timestamp_3512294_Location_(72, 0, 136)_ID_S71_Actors_Human687, Human684_FullInfo_Aabrael slandered Tackles's hardiness."
+    ]
+  },
+  "SD3x02": {
+    "cited": [
+      1,
+      2
+    ],
+    "sources": [
+      "NV._JOB_Timestamp_3377896_Location_(70, 0, 123)_ID_J5192_Actors_Human684_FullInfo_Tackles hauling.",
+      "V._JOB_Timestamp_3378023_Location_(75, 0, 133)_ID_J5555_Actors_Human687_FullInfo_Aabrael hauling wood to wooden wall (building).",
+      "V._JOB_Timestamp_3427652_Location_(71, 0, 126)_ID_J22235_Actors_Human687_FullInfo_Aabrael hauling.",
+      "V._JOB_Timestamp_3437831_Location_(75, 0, 140)_ID_J26475_Actors_Human687_FullInfo_Aabrael hauling wood x2 to wooden wall (building).",
+      "NV._JOB_Timestamp_3446341_Location_(80, 0, 124)_ID_J30270_Actors_Human687_FullInfo_Aabrael hauling wood x34 to Stockpile zone 1."
+    ]
+  },
+  "SD3x03": {
+    "cited": [
+      5,
+      10
+    ],
+    "sources": [
+      "V._JOB_Timestamp_3492602_Location_(68, 0, 137)_ID_J42524_Actors_Human684_FullInfo_Tackles digging at area.",
+      "V._SL_Timestamp_3512294_Location_(72, 0, 136)_ID_S71_Actors_Human687, Human684_FullInfo_Aabrael slandered Tackles's hardiness."
+    ]
+  },
+  "SD3x04": {
+    "cited": [
+      2,
+      4
+    ],
+    "sources": [
+      "V._JOB_Timestamp_3427652_Location_(71, 0, 126)_ID_J22235_Actors_Human687_FullInfo_Aabrael hauling.",
+      "V._JOB_Timestamp_3437831_Location_(75, 0, 140)_ID_J26475_Actors_Human687_FullInfo_Aabrael hauling wood x2 to wooden wall (building).",
+      "NV._JOB_Timestamp_3446341_Location_(80, 0, 124)_ID_J30270_Actors_Human687_FullInfo_Aabrael hauling wood x34 to Stockpile zone 1.",
+      "NV._JOB_Timestamp_3487581_Location_(73, 0, 124)_ID_J42073_Actors_Human687_FullInfo_Aabrael hauling."
+    ]
+  },
+  "SD3x05": {
+    "cited": [
+      9,
+      10
+    ],
+    "sources": [
+      "V._ARC_Timestamp_3511299_Location_(63, 0, 136)_ID_L0_Actors_Human684_FullInfo_Tackles is on a fire starting spree. She will wander around for a while, randomly starting fires. This happened because of the trait: Pyromaniac.",
+      "V._SL_Timestamp_3512294_Location_(72, 0, 136)_ID_S71_Actors_Human687, Human684_FullInfo_Aabrael slandered Tackles's hardiness."
+    ]
+  },
+  "SD3x06": {
+    "cited": [
+      9,
+      11,
+      12
+    ],
+    "sources": [
+      "V._ARC_Timestamp_3511299_Location_(63, 0, 136)_ID_L0_Actors_Human684_FullInfo_Tackles is on a fire starting spree. She will wander around for a while, randomly starting fires. This happened because of the trait: Pyromaniac.",
+      "V._JOB_Timestamp_3513158_Location_(79, 0, 122)_ID_J55201_Actors_Human687_FullInfo_Aabrael harvesting berry bush.",
+      "V._JOB_Timestamp_3514409_Location_(70, 0, 136)_ID_J56955_Actors_Human687_FullInfo_Aabrael repairing wooden door."
+    ]
+  },
+  "SD3x07": {
+    "cited": [
+      3,
+      9
+    ],
+    "sources": [
+      "V._JOB_Timestamp_3387877_Location_(73, 0, 136)_ID_J10357_Actors_Human690_FullInfo_Solec digging at granite.",
+      "V._JOB_Timestamp_3434824_Location_(72, 0, 136)_ID_J23108_Actors_Human690_FullInfo_Solec digging at area.",
+      "V._ARC_Timestamp_3511299_Location_(63, 0, 136)_ID_L0_Actors_Human684_FullInfo_Tackles is on a fire starting spree. She will wander around for a while, randomly starting fires. This happened because of the trait: Pyromaniac."
+    ]
+  },
+  "SD3x08": {
+    "cited": [
+      7
+    ],
+    "sources": [
+      "NV._CL_Timestamp_3497172_Location_(47, 0, 108)_ID_b51_Actors_Human690, Raccoon37224_FullInfo_Solec fired at the raccoon."
+    ]
+  },
+  "SD3x09": {
+    "cited": [
+      9,
+      10
+    ],
+    "sources": [
+      "V._ARC_Timestamp_3511299_Location_(63, 0, 136)_ID_L0_Actors_Human684_FullInfo_Tackles is on a fire starting spree. She will wander around for a while, randomly starting fires. This happened because of the trait: Pyromaniac.",
+      "V._SL_Timestamp_3512294_Location_(72, 0, 136)_ID_S71_Actors_Human687, Human684_FullInfo_Aabrael slandered Tackles's hardiness."
+    ]
+  }
+}

@@ -1,0 +1,23 @@
+Tackles said 'Aabrael, I've been hauling everything we salvaged.'[x1][V]
+
+Aabrael said 'Tackles, hauling those heavy logs for the walls nearly broke my back.'[x1][V]
+
+Solec said 'Tackles, breaking through this hard granite is going to take forever.'[x1][V]
+
+Aabrael hauling.[x5][V]
+
+Solec hit the raccoon with a bolt-action rifle bullet.[x1][V]
+
+Gunshot in the body caused the raccoon to die.[x1][V]
+
+Tackles wearing flak pants (normal 100%).[x1][NV]
+
+Solec digging at area.[x3][V]
+
+Aabrael hauling wood x2 to wooden wall (building).[x1][V]
+
+We have struck compacted machinery![x1][V]
+
+Aabrael hauling wood x34 to Stockpile zone 1.[x1][NV]
+
+Battle: Solec's report[x1][V]

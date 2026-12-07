@@ -1,0 +1,84 @@
+[
+  {
+    "colonist": "Yoko 'Stumpy' Price",
+    "line": "[N], that fire took all my attention today.",
+    "reported": "Stumpy said that fire took all her attention today.",
+    "reply": "At least the rations are secured now.",
+    "sources": [
+      1
+    ]
+  },
+  {
+    "colonist": "Yoko 'Stumpy' Price",
+    "line": "[N], I moved those rations to storage.",
+    "reported": "Stumpy said she moved those rations to storage.",
+    "reply": "Good, we need to keep our food safe.",
+    "sources": [
+      5
+    ]
+  },
+  {
+    "colonist": "Yoko 'Stumpy' Price",
+    "line": "[N], my arms are exhausted from all that hauling.",
+    "reported": "Stumpy said her arms were exhausted from all that hauling.",
+    "reply": "We are all feeling the strain of the heavy work.",
+    "sources": [
+      9
+    ]
+  },
+  {
+    "colonist": "Norbert Moses",
+    "line": "[N], I spent the afternoon lugging steel for the stool.",
+    "reported": "Norbert said he spent the afternoon lugging steel for the stool.",
+    "reply": "Every piece of furniture makes this place more like a home.",
+    "sources": [
+      10
+    ]
+  },
+  {
+    "colonist": "Norbert Moses",
+    "line": "[N], that big bird is still grazing right outside our camp.",
+    "reported": "Norbert said that big bird was still grazing right outside our camp.",
+    "reply": "Let's just keep our distance and leave it alone.",
+    "sources": [
+      2
+    ]
+  },
+  {
+    "colonist": "Norbert Moses",
+    "line": "[N], did you hear something rustling in the brush earlier?",
+    "reported": "Norbert asked if I heard something rustling in the brush earlier.",
+    "reply": "Probably just the wildlife keeping to itself.",
+    "sources": [
+      6,
+      7
+    ]
+  },
+  {
+    "colonist": "Krystal Iseart",
+    "line": "[N], hauling all this timber for the beds nearly broke my back.",
+    "reported": "Krystal said hauling all that timber for the beds nearly broke her back.",
+    "reply": "Rest your back, you've done enough for today.",
+    "sources": [
+      8
+    ]
+  },
+  {
+    "colonist": "Krystal Iseart",
+    "line": "[N], that large bird is eating the grass near the edge of camp.",
+    "reported": "Krystal said that large bird was eating the grass near the edge of camp.",
+    "reply": "It hasn't bothered us yet, so let it graze.",
+    "sources": [
+      3
+    ]
+  },
+  {
+    "colonist": "Krystal Iseart",
+    "line": "[N], something caught a rat in the undergrowth just now.",
+    "reported": "Krystal said something caught a rat in the undergrowth just now.",
+    "reply": "At least our hunter is doing her job.",
+    "sources": [
+      6
+    ]
+  }
+]

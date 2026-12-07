@@ -1,0 +1,87 @@
+[
+  {
+    "colonist": "Yoko 'Stumpy' Price",
+    "line": "[N], that loud crash in the middle of the night really scared me awake.",
+    "reported": "Stumpy said that loud crash in the middle of the night really scared her awake.",
+    "reply": "It woke me up too, right before I started up the campfire.",
+    "sources": [
+      1
+    ]
+  },
+  {
+    "colonist": "Yoko 'Stumpy' Price",
+    "line": "[N], I made sure the food packs were safely stored away after keeping the fire going.",
+    "reported": "Stumpy said she made sure the food packs were safely stored away after keeping the fire going.",
+    "reply": "Good, we need to keep those meager supplies protected out here.",
+    "sources": [
+      3,
+      4,
+      10
+    ]
+  },
+  {
+    "colonist": "Yoko 'Stumpy' Price",
+    "line": "[N], talking with Norbert about our lost ones made the grief feel a bit lighter.",
+    "reported": "Stumpy said talking with Norbert about their lost ones made the grief feel a bit lighter.",
+    "reply": "It helps to share that kind of heavy weight with someone who understands.",
+    "sources": [
+      8
+    ]
+  },
+  {
+    "colonist": "Norbert Moses",
+    "line": "[N], Stumpy and I really connected while talking about the people we've lost.",
+    "reported": "Norbert said Stumpy and he really connected while talking about the people they've lost.",
+    "reply": "We all carry those losses around, especially in a place like this.",
+    "sources": [
+      8
+    ]
+  },
+  {
+    "colonist": "Norbert Moses",
+    "line": "[N], Krystal came over to talk about how much nicer a proper bed would feel.",
+    "reported": "Norbert said Krystal came over to talk about how much nicer a proper bed would feel.",
+    "reply": "A comfortable place to sleep would make a huge difference for everyone.",
+    "sources": [
+      12
+    ]
+  },
+  {
+    "colonist": "Norbert Moses",
+    "line": "[N], I heard that gunshot when Krystal tried hunting out in the brush.",
+    "reported": "Norbert said he heard that gunshot when Krystal tried hunting out in the brush.",
+    "reply": "She missed the target completely, but at least she's trying to help.",
+    "sources": [
+      9,
+      11
+    ]
+  },
+  {
+    "colonist": "Krystal Iseart",
+    "line": "[N], I hauled all that wood so we could finally sleep on proper wooden beds.",
+    "reported": "Krystal said she hauled all that wood so they could finally sleep on proper wooden beds.",
+    "reply": "Thanks for getting those materials together, my back is killing me.",
+    "sources": [
+      7
+    ]
+  },
+  {
+    "colonist": "Krystal Iseart",
+    "line": "[N], I missed that guinea pig entirely with my rifle shot.",
+    "reported": "Krystal said she missed that guinea pig entirely with her rifle shot.",
+    "reply": "Small game is awfully fast, don't feel too bad about missing.",
+    "sources": [
+      9,
+      11
+    ]
+  },
+  {
+    "colonist": "Krystal Iseart",
+    "line": "[N], I talked with Norbert about what makes a home actually comfortable.",
+    "reported": "Krystal said she talked with Norbert about what makes a home actually comfortable.",
+    "reply": "It's nice to dream about comfort when we're roughing it this way.",
+    "sources": [
+      12
+    ]
+  }
+]

@@ -1,0 +1,15 @@
+{
+  "text": "As Norbert remarked to Stumpy about his morning spent hauling timber and steel to secure their shelter, construction and organization continued across the New Arrivals camp. Krystal hauled wood to finish the wooden beds, while Norbert stored the remaining steel at a newly built stool. True to Norbert's earlier observation about the large bird wandering near the edge of the camp, a cassowary grazed quietly on the local bushes and grass out in the brush. Meanwhile, unseen in the wilderness, a panther stalked and swiftly dispatched a rat. Back at the heart of the settlement, Stumpy refueled the campfire and tended to the food storage, hauling in packaged survival meals as daily routine took hold.",
+  "usage": {
+    "completion_tokens": 137,
+    "prompt_tokens": 1149,
+    "total_tokens": 1286,
+    "model": "gemini-3.5-flash-lite"
+  },
+  "model": "gemini-3.5-flash-lite",
+  "mode": "narrative",
+  "key": "bb117f9a8b99a2b74ffe",
+  "cast_block": null,
+  "seconds": 1.85,
+  "prompt_file": "experiments/corpus_prompts/narrative_memory.txt"
+}

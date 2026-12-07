@@ -1,0 +1,13 @@
+{
+  "text": "Life at New Arrivals settled into a steady rhythm of construction and survival. Norbert Moses spent the morning hauling heavy logs to raise new defensive walls, coordinating with Yoko 'Stumpy' Price and Krystal Iseart as the timber fortifications came together. Stumpy focused on securing the settlement's provisions, carrying freshly gathered berries into storage, while Norbert tended to the campfire and finished reinforcing the wooden doors with vital steel. Beyond the fledgling settlement's perimeter, the untamed wilderness remained indifferent; hidden from the colonists' view, a stalking panther violently ambushed and brought down a lone monkey, a grim reminder of the dangers lurking just outside their newly built walls.",
+  "usage": {
+    "completion_tokens": 133,
+    "prompt_tokens": 1003,
+    "total_tokens": 1136,
+    "model": "gemini-3.5-flash-lite"
+  },
+  "model": "gemini-3.5-flash-lite",
+  "mode": "narrative",
+  "key": "8890a3e94e8bebb705f5",
+  "prompt_file": "prompts/narrative.txt"
+}

@@ -1,0 +1,82 @@
+{
+  "SD3x01": {
+    "cited": [
+      1
+    ],
+    "sources": [
+      "V._JOB_Timestamp_34542_Location_(202, 0, 175)_ID_J4333_Actors_Human642_FullInfo_Toni hauling wood x7 to wall (blueprint).",
+      "V._JOB_Timestamp_80677_Location_(202, 0, 176)_ID_J14402_Actors_Human642_FullInfo_Toni hauling steel x5 to steel wall (building)."
+    ]
+  },
+  "SD3x02": {
+    "cited": [
+      2
+    ],
+    "sources": [
+      "V._JOB_Timestamp_34542_Location_(202, 0, 175)_ID_J4333_Actors_Human642_FullInfo_Toni hauling wood x7 to wall (blueprint).",
+      "V._JOB_Timestamp_77873_Location_(186, 0, 178)_ID_J14339_Actors_Human642_FullInfo_Toni hauling wood x25 to wooden fence gate (building)."
+    ]
+  },
+  "SD3x03": {
+    "cited": [
+      10
+    ],
+    "sources": [
+      "V._ARC_Timestamp_154373_Location_(199, 0, 77)_ID_L2_Actors_Human642_FullInfo_As Toni draws near the ancient wall, a sense of foreboding overcomes her. She isn't sure why, but she feels that this dusty structure may contain great danger."
+    ]
+  },
+  "SD3x04": {
+    "cited": [
+      5,
+      6
+    ],
+    "sources": [
+      "NV._CL_Timestamp_138593_Location_(237, 0, 211)_ID_b84_Actors_Cougar21888, Hare21896_FullInfo_The cougar nipped the hare.",
+      "NV._CL_Timestamp_138593_Location_(237, 0, 211)_ID_b85_Actors_Cougar21888, Hare21896_FullInfo_The hare expired."
+    ]
+  },
+  "SD3x05": {
+    "cited": [
+      7
+    ],
+    "sources": [
+      "V._ARC_Timestamp_139161_Location_(194, 0, 157)_ID_L15_Actors_NoSpecifiedActor_FullInfo_Pork x5 has rotted away in storage."
+    ]
+  },
+  "SD3x06": {
+    "cited": [
+      11,
+      12
+    ],
+    "sources": [
+      "V._CL_Timestamp_165748_Location_(184, 0, 89)_ID_b109_Actors_Mech_Pikeman16154, Human642_FullInfo_The pikeman's needle shot missed.",
+      "NV._CL_Timestamp_166763_Location_(199, 0, 78)_ID_B6_Actors__FullInfo_Battle: Free-for-all"
+    ]
+  },
+  "SD3x07": {
+    "cited": [
+      3
+    ],
+    "sources": [
+      "NV._JOB_Timestamp_81444_Location_(199, 0, 158)_ID_J14332_Actors_Human648_FullInfo_Lumi hauling medicine x5 to Stockpile zone 1."
+    ]
+  },
+  "SD3x08": {
+    "cited": [
+      11,
+      12
+    ],
+    "sources": [
+      "V._CL_Timestamp_165748_Location_(184, 0, 89)_ID_b109_Actors_Mech_Pikeman16154, Human642_FullInfo_The pikeman's needle shot missed.",
+      "NV._CL_Timestamp_166763_Location_(199, 0, 78)_ID_B6_Actors__FullInfo_Battle: Free-for-all"
+    ]
+  },
+  "SD3x09": {
+    "cited": [
+      10
+    ],
+    "sources": [
+      "V._ARC_Timestamp_154373_Location_(199, 0, 77)_ID_L2_Actors_Human642_FullInfo_As Toni draws near the ancient wall, a sense of foreboding overcomes her. She isn't sure why, but she feels that this dusty structure may contain great danger."
+    ]
+  }
+}

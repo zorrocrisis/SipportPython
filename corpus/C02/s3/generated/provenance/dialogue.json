@@ -1,0 +1,86 @@
+[
+  {
+    "colonist": "Antonino 'Toni' Cefalu",
+    "line": "[N], hauling all that steel and wood for the new walls nearly broke my back.",
+    "reported": "Toni said hauling all that steel and wood for the new walls nearly broke her back.",
+    "reply": "You should take a break before you actually get hurt.",
+    "sources": [
+      1,
+      4
+    ]
+  },
+  {
+    "colonist": "Antonino 'Toni' Cefalu",
+    "line": "[N], something near those old ruins just gave me the worst chill.",
+    "reported": "Toni said something near those old ruins just gave her the worst chill.",
+    "reply": "Must be ghosts in the dust, let's keep clear of it.",
+    "sources": [
+      11
+    ]
+  },
+  {
+    "colonist": "Antonino 'Toni' Cefalu",
+    "line": "[N], did you hear that needle snap past just now?",
+    "reported": "Toni said she heard that needle snap past just now.",
+    "reply": "Yeah, whoever fired it needs to work on their aim.",
+    "sources": [
+      12
+    ]
+  },
+  {
+    "colonist": "Marnon 'Lucky' Navarro",
+    "line": "[N], I swear I saw a cougar take down a hare in the brush today.",
+    "reported": "Lucky said he swore he saw a cougar take down a hare in the brush today.",
+    "reply": "Nature doesn't waste any time around here, does it?",
+    "sources": [
+      5,
+      6,
+      7
+    ]
+  },
+  {
+    "colonist": "Marnon 'Lucky' Navarro",
+    "line": "[N], some of that pork in storage went bad and rotted away.",
+    "reported": "Lucky said some of that pork in storage went bad and rotted away.",
+    "reply": "That's a waste, we need to check the inventory more often.",
+    "sources": [
+      8
+    ]
+  },
+  {
+    "colonist": "Marnon 'Lucky' Navarro",
+    "line": "[N], we barely dodged that metal bastard's shot by the perimeter.",
+    "reported": "Lucky said they barely dodged that metal bastard's shot by the perimeter.",
+    "reply": "We need to deal with that thing before it tries again.",
+    "sources": [
+      12
+    ]
+  },
+  {
+    "colonist": "Lumine 'Lumi' LeBlanc",
+    "line": "[N], all the medicine is safely stored away in the stockpile now.",
+    "reported": "Lumi said all the medicine was safely stored away in the stockpile now.",
+    "reply": "Good, at least that's one thing we don't have to worry about.",
+    "sources": [
+      3
+    ]
+  },
+  {
+    "colonist": "Lumine 'Lumi' LeBlanc",
+    "line": "[N], I spent the afternoon hauling wood to finish up that pile.",
+    "reported": "Lumi said she spent the afternoon hauling wood to finish up that pile.",
+    "reply": "Thanks for getting it done, the walls look much sturdier now.",
+    "sources": [
+      9
+    ]
+  },
+  {
+    "colonist": "Lumine 'Lumi' LeBlanc",
+    "line": "[N], that mechanical shooter missed us by inches out there.",
+    "reported": "Lumi said that mechanical shooter missed them by inches out there.",
+    "reply": "Too close for comfort, we need to stay inside the walls.",
+    "sources": [
+      12
+    ]
+  }
+]

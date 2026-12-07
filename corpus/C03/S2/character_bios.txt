@@ -1,0 +1,26 @@
+Player's colony name: New Arrivals
+
+Name: Yoko 'Stumpy' Price
+Gender: female
+Age: 28
+Backstories: caveworld tender, inventor
+Incapable of: none
+Traits: undergrounder
+Relations: Barry Vicente (lover), Charles 'Charlzie' Zillioner (ex-husband), Freya 'Tail' Fairwing (mother), Krystal Iseart (friend)
+
+Name: Norbert Moses
+Gender: male
+Age: 41
+Backstories: industrial orphan, drifter
+Incapable of: none
+Traits: industrious
+Relations: Freya 'Tail' Fairwing (lover), Krystal Iseart (friend), Krystal Iseart (mother)
+
+Name: Krystal Iseart
+Gender: female
+Age: 61
+Backstories: medieval slave, human computer
+Incapable of: art
+Traits: abrasive
+Relations: Crimson (bond), Norbert Moses (friend), Yoko 'Stumpy' Price (friend)
+

@@ -1,0 +1,83 @@
+[
+  {
+    "colonist": "Antonino 'Toni' Cefalu",
+    "line": "[N], that old ruin gave me the absolute creeps when I walked past it.",
+    "reported": "Toni said That old ruin gave her the absolute creeps when she walked past it.",
+    "reply": "You always get weird feelings about places like that.",
+    "sources": [
+      7
+    ]
+  },
+  {
+    "colonist": "Antonino 'Toni' Cefalu",
+    "line": "[N], Lumi was shaking after that arrow nearly got her.",
+    "reported": "Toni said Lumi was shaking after that arrow nearly got her.",
+    "reply": "It was way too close for comfort.",
+    "sources": [
+      2
+    ]
+  },
+  {
+    "colonist": "Antonino 'Toni' Cefalu",
+    "line": "[N], Lucky actually talked about training weasels of all things.",
+    "reported": "Toni said Lucky actually talked about training weasels of all things.",
+    "reply": "He must be losing his mind out here.",
+    "sources": [
+      12
+    ]
+  },
+  {
+    "colonist": "Marnon 'Lucky' Navarro",
+    "line": "[N], Baccarat isn't leaving my side no matter what comes at us.",
+    "reported": "Lucky said Baccarat isn't leaving his side no matter what comes at us.",
+    "reply": "That hound is smarter than half the people here anyway.",
+    "sources": [
+      1
+    ]
+  },
+  {
+    "colonist": "Marnon 'Lucky' Navarro",
+    "line": "[N], those mechanoid blasts left a huge scorch mark on the wall.",
+    "reported": "Lucky said Those mechanoid blasts left a huge scorch mark on the wall.",
+    "reply": "We are lucky the walls held up against that fire.",
+    "sources": [
+      9
+    ]
+  },
+  {
+    "colonist": "Marnon 'Lucky' Navarro",
+    "line": "[N], we lost all that stored pork to the heat.",
+    "reported": "Lucky said We lost all that stored pork to the heat.",
+    "reply": "We need to check the rest of the supplies before it all goes bad.",
+    "sources": [
+      5
+    ]
+  },
+  {
+    "colonist": "Lumine 'Lumi' LeBlanc",
+    "line": "[N], that arrow missed me by a hair's breadth.",
+    "reported": "Lumi said That arrow missed her by a hair's breadth.",
+    "reply": "I heard the wind off it from clear across the yard.",
+    "sources": [
+      2
+    ]
+  },
+  {
+    "colonist": "Lumine 'Lumi' LeBlanc",
+    "line": "[N], those machines tore up the compound walls with plasma fire.",
+    "reported": "Lumi said Those machines tore up the compound walls with plasma fire.",
+    "reply": "At least we managed to push them back.",
+    "sources": [
+      9
+    ]
+  },
+  {
+    "colonist": "Lumine 'Lumi' LeBlanc",
+    "line": "[N], Toni looked totally spooked by the ancient wall.",
+    "reported": "Lumi said Toni looked totally spooked by the ancient wall.",
+    "reply": "Something in there is definitely setting her off.",
+    "sources": [
+      7
+    ]
+  }
+]

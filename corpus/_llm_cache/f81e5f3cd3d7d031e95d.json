@@ -1,0 +1,14 @@
+{
+  "text": "Life at the New Arrivals colony settled into a steady rhythm of survival and care. While an unseen panther hunted a monkey in the surrounding wilderness, the colonists tended to daily chores. Norbert kept the campfire burning, and Yoko \"Stumpy\" Price hauled harvested berries and secured a stray revolver, balancing her labor with comforting the sickly young Allison. Krystal donned protective plasteel headgear, casting an abrasive yet watchful eye over the compound. Amidst these routines, a traveling veterinarian named Horaxius Octavian arrived from Verevebium to trade, bringing a brief moment of commerce to the isolated settlement.",
+  "usage": {
+    "completion_tokens": 122,
+    "prompt_tokens": 970,
+    "total_tokens": 1092,
+    "model": "gemini-3.5-flash-lite"
+  },
+  "model": "gemini-3.5-flash-lite",
+  "mode": "narrative",
+  "key": "f81e5f3cd3d7d031e95d",
+  "cast_block": null,
+  "prompt_file": "prompts/narrative.txt"
+}

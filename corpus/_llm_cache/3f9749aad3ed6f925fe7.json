@@ -1,0 +1,14 @@
+{
+  "text": "Life at the New Arrivals colony settled into a rustic routine. Norbert smoothed over a tense moment with Krystal, apologizing for an ill-advised joke regarding facial hair. Meanwhile, tensions of a different sort filled the wilderness: unseen by the settlement, a bonded panther hunted silently, swiftly dispatching a rat in the undergrowth. \n\nBack in camp, Yoko \"Stumpy\" Price tended the flickering campfire and secured survival rations, her ever-present bolt-action rifle slung across her shoulder—a comforting sight to Krystal. Krystal later tried her hand at hunting a darting guinea pig, though her shot sailed harmlessly wide. As day faded, Krystal and Norbert shared lighthearted chatter over comfortable furniture and evening gowns, finding brief moments of normalcy amid the frontier wild.",
+  "usage": {
+    "completion_tokens": 159,
+    "prompt_tokens": 926,
+    "total_tokens": 1085,
+    "model": "gemini-3.5-flash-lite"
+  },
+  "model": "gemini-3.5-flash-lite",
+  "mode": "narrative",
+  "key": "3f9749aad3ed6f925fe7",
+  "cast_block": null,
+  "prompt_file": "prompts/narrative.txt"
+}

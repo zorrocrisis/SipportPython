@@ -1,0 +1,172 @@
+{
+  "colony": "C03",
+  "session": "S2",
+  "condition": "original_filtered",
+  "params": {
+    "share": 0.5,
+    "total": 12,
+    "ac_seed": 42,
+    "cc_variant": "nearest",
+    "cc_candidates": "filtered",
+    "similarity": "ncd",
+    "cast_block": null
+  },
+  "reference_sessions": [
+    "S1"
+  ],
+  "reference_lines": 9,
+  "model": "gemini-3.5-flash-lite",
+  "narrative_prompt": "prompts/narrative.txt",
+  "dialogue_prompt": "experiments/corpus_prompts/dialogue_from_narrative_sources_round1.txt",
+  "llm_cache_keys": {
+    "narrative": "8745591919ef49777f27",
+    "dialogue": "dfe18fc27c51cc6728cf"
+  },
+  "pool": [
+    {
+      "n": 1,
+      "channel": "RC dialogue",
+      "label": "Stumpy said 'Norbert, that crash woke me up real quick.'[x1][V]",
+      "id": "SD1x01"
+    },
+    {
+      "n": 2,
+      "channel": "RC dialogue",
+      "label": "Norbert said 'Stumpy, we need every bit of steel we can get for that door.'[x1][V]",
+      "id": "SD1x06"
+    },
+    {
+      "n": 3,
+      "channel": "RC dialogue",
+      "label": "Krystal said 'Norbert, that poor bird was left out there to die.'[x1][V]",
+      "id": "SD1x08"
+    },
+    {
+      "n": 4,
+      "channel": "AC",
+      "label": "Stumpy refueling campfire.[x1][V]",
+      "id": "J25665"
+    },
+    {
+      "n": 5,
+      "channel": "AC",
+      "label": "Stumpy hauling packaged survival meal x3 to Food storage.[x1][V]",
+      "id": "J25943"
+    },
+    {
+      "n": 6,
+      "channel": "AC",
+      "label": "The panther tore the rat with her left claw.[x1][NV]",
+      "id": "b14"
+    },
+    {
+      "n": 7,
+      "channel": "AC",
+      "label": "Scratch in the body caused the rat to die.[x1][NV]",
+      "id": "b15"
+    },
+    {
+      "n": 8,
+      "channel": "AC",
+      "label": "Krystal hauling wood x45 to wooden bed (building).[x1][V]",
+      "id": "J29220"
+    },
+    {
+      "n": 9,
+      "channel": "RC event",
+      "label": "Krystal slowly shot her bolt-action rifle at the guinea pig.[x1][NV]",
+      "id": "b16"
+    },
+    {
+      "n": 10,
+      "channel": "RC event",
+      "label": "Stumpy connected on the topic of dead loved ones with Norbert.[x1][V]",
+      "id": "S22"
+    },
+    {
+      "n": 11,
+      "channel": "RC event",
+      "label": "Norbert chatted about horseshoes with Stumpy.[x1][V]",
+      "id": "S25"
+    },
+    {
+      "n": 12,
+      "channel": "AC",
+      "label": "Stumpy hauling.[x1][V]",
+      "id": "J31671"
+    }
+  ],
+  "rc_pairs": [
+    {
+      "dialogue_id": "SD1x01",
+      "event": "Stumpy connected on the topic of dead loved ones with Norbert.",
+      "distance": 0.5373
+    },
+    {
+      "dialogue_id": "SD1x06",
+      "event": "Stumpy connected on the topic of dead loved ones with Norbert.",
+      "distance": 0.5526
+    },
+    {
+      "dialogue_id": "SD1x01",
+      "event": "Norbert chatted about horseshoes with Stumpy.",
+      "distance": 0.5625
+    },
+    {
+      "dialogue_id": "SD1x08",
+      "event": "Krystal slowly shot her bolt-action rifle at the guinea pig.",
+      "distance": 0.5652
+    },
+    {
+      "dialogue_id": "SD1x02",
+      "event": "Krystal and Stumpy had a heartfelt conversation about primitivism.",
+      "distance": 0.5714
+    },
+    {
+      "dialogue_id": "SD1x02",
+      "event": "Stumpy connected on the topic of dead loved ones with Norbert.",
+      "distance": 0.5714
+    },
+    {
+      "dialogue_id": "SD1x03",
+      "event": "Stumpy connected on the topic of dead loved ones with Norbert.",
+      "distance": 0.5714
+    },
+    {
+      "dialogue_id": "SD1x07",
+      "event": "Krystal and Stumpy had a heartfelt conversation about primitivism.",
+      "distance": 0.5789
+    },
+    {
+      "dialogue_id": "SD1x06",
+      "event": "Norbert made a contemptuous remark about Stumpy's broad-mindedness.",
+      "distance": 0.5789
+    },
+    {
+      "dialogue_id": "SD1x08",
+      "event": "Krystal chatted about making evening gowns with Norbert.",
+      "distance": 0.5797
+    },
+    {
+      "dialogue_id": "SD1x01",
+      "event": "Norbert made a contemptuous remark about Stumpy's broad-mindedness.",
+      "distance": 0.5797
+    },
+    {
+      "dialogue_id": "SD1x08",
+      "event": "Stumpy connected on the topic of dead loved ones with Norbert.",
+      "distance": 0.5797
+    },
+    {
+      "dialogue_id": "SD1x04",
+      "event": "Stumpy connected on the topic of dead loved ones with Norbert.",
+      "distance": 0.5875
+    },
+    {
+      "dialogue_id": "SD1x07",
+      "event": "Krystal slowly shot her bolt-action rifle at the guinea pig.",
+      "distance": 0.5921
+    }
+  ],
+  "problems": []
+}

@@ -1,0 +1,15 @@
+{
+  "text": "Life at the colony settled into a routine of survival and simmering tension. While Stumpy refueled the campfire and hauled vital supplies, personal friction marked the days: a shared moment of grief between Stumpy and Norbert quickly gave way to a contemptuous remark from Norbert regarding Stumpy's broad-mindedness, even as lighter chats and heartfelt discussions about primitivism passed between them and Krystal. Meanwhile, Krystal focused on her labor, hauling wood to construct beds as the colony's makeshift infrastructure slowly took shape. Out in the wider wilderness, unseen by the settlers, a panther hunted down and killed a rat.",
+  "usage": {
+    "completion_tokens": 125,
+    "prompt_tokens": 1288,
+    "total_tokens": 1413,
+    "model": "gemini-3.5-flash-lite"
+  },
+  "model": "gemini-3.5-flash-lite",
+  "mode": "narrative",
+  "key": "c0c47042266668181f1c",
+  "cast_block": null,
+  "seconds": 8.94,
+  "prompt_file": "experiments/corpus_prompts/narrative_memory.txt"
+}

@@ -1,0 +1,110 @@
+[
+  {
+    "colonist": "Yoko 'Stumpy' Price",
+    "line": "[N], my arms are aching from hauling all those berries to storage today.",
+    "reported": "Stumpy said her arms were aching from hauling all those berries to storage today.",
+    "reply": "Here, let me take some of those baskets off your hands.",
+    "sources": [
+      8
+    ]
+  },
+  {
+    "colonist": "Yoko 'Stumpy' Price",
+    "line": "[N], that trader brought some interesting gear right to our perimeter.",
+    "reported": "Stumpy said that trader brought some interesting gear right to our perimeter.",
+    "reply": "I just hope he has something actually useful for us.",
+    "sources": [
+      11
+    ]
+  },
+  {
+    "colonist": "Yoko 'Stumpy' Price",
+    "line": "[N], it's nice to have a quiet day down here for once.",
+    "reported": "Stumpy said it was nice to have a quiet day down here for once.",
+    "reply": "Quiet is good until the next raid starts.",
+    "sources": [
+      1,
+      7
+    ]
+  },
+  {
+    "colonist": "Norbert Moses",
+    "line": "[N], I spent half the morning keeping that campfire fed and burning.",
+    "reported": "Norbert said he spent half the morning keeping that campfire fed and burning.",
+    "reply": "At least we have a warm place to sit now.",
+    "sources": [
+      7
+    ]
+  },
+  {
+    "colonist": "Norbert Moses",
+    "line": "[N], I gave Krystal a few pointers on how to cook pumpkins properly.",
+    "reported": "Norbert said he gave Krystal a few pointers on how to cook pumpkins properly.",
+    "reply": "Like she would ever listen to cooking advice.",
+    "sources": [
+      12
+    ]
+  },
+  {
+    "colonist": "Norbert Moses",
+    "line": "[N], we need to check out what supplies that visitor is selling.",
+    "reported": "Norbert said they needed to check out what supplies that visitor was selling.",
+    "reply": "Let's go take a look before he leaves.",
+    "sources": [
+      11
+    ]
+  },
+  {
+    "colonist": "Krystal Iseart",
+    "line": "[N], my shot at that guinea pig missed by a mile.",
+    "reported": "Krystal said her shot at that guinea pig missed by a mile.",
+    "reply": "You really need to practice your aim more often.",
+    "sources": [
+      1
+    ]
+  },
+  {
+    "colonist": "Krystal Iseart",
+    "line": "[N], Crimson nudged my hand so gently while I was wearing my plasteel helmet.",
+    "reported": "Krystal said Crimson nudged her hand so gently while she was wearing her plasteel helmet.",
+    "reply": "That beast always knows how to calm you down.",
+    "sources": [
+      6,
+      10
+    ]
+  },
+  {
+    "colonist": "Krystal Iseart",
+    "line": "[N], Norbert kept talking about pumpkins while I was out on watch.",
+    "reported": "Krystal said Norbert kept talking about pumpkins while she was out on watch.",
+    "reply": "He talks about food way too much.",
+    "sources": [
+      12
+    ]
+  },
+  {
+    "colonist": "Allison 'Clover' Thompson",
+    "line": "[N], I felt too sickly to do much heavy work today.",
+    "reported": "Clover said she felt too sickly to do much heavy work today.",
+    "reply": "Just rest in bed and let the others handle the chores.",
+    "sources": []
+  },
+  {
+    "colonist": "Allison 'Clover' Thompson",
+    "line": "[N], did you see that veterinarian walk right into our camp?",
+    "reported": "Clover asked if I saw that veterinarian walk right into our camp.",
+    "reply": "I saw him at the edge, wondering what he wants.",
+    "sources": [
+      11
+    ]
+  },
+  {
+    "colonist": "Allison 'Clover' Thompson",
+    "line": "[N], it sounds dangerous out there in the wilderness with panthers roaming around.",
+    "reported": "Clover said it sounded dangerous out there in the wilderness with panthers roaming around.",
+    "reply": "That is exactly why we stay inside the walls.",
+    "sources": [
+      2
+    ]
+  }
+]

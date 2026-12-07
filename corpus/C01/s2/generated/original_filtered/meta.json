@@ -1,0 +1,172 @@
+{
+  "colony": "C01",
+  "session": "s2",
+  "condition": "original_filtered",
+  "params": {
+    "share": 0.5,
+    "total": 12,
+    "ac_seed": 42,
+    "cc_variant": "nearest",
+    "cc_candidates": "filtered",
+    "similarity": "ncd",
+    "cast_block": null
+  },
+  "reference_sessions": [
+    "s1"
+  ],
+  "reference_lines": 9,
+  "model": "gemini-3.5-flash-lite",
+  "narrative_prompt": "prompts/narrative.txt",
+  "dialogue_prompt": "experiments/corpus_prompts/dialogue_from_narrative_sources_round1.txt",
+  "llm_cache_keys": {
+    "narrative": "e426a2c1673ebdda8c74",
+    "dialogue": "7ce07f59ffafc6a71aaa"
+  },
+  "pool": [
+    {
+      "n": 1,
+      "channel": "RC dialogue",
+      "label": "Tackles said 'Aabrael, I've been hauling everything we salvaged.'[x1][V]",
+      "id": "SD1x03"
+    },
+    {
+      "n": 2,
+      "channel": "RC dialogue",
+      "label": "Aabrael said 'Tackles, hauling those heavy logs for the walls nearly broke my back.'[x1][V]",
+      "id": "SD1x04"
+    },
+    {
+      "n": 3,
+      "channel": "RC dialogue",
+      "label": "Aabrael said 'Tackles, waking up to those blaring sirens gave me a heart attack.'[x1][V]",
+      "id": "SD1x06"
+    },
+    {
+      "n": 4,
+      "channel": "RC dialogue",
+      "label": "Solec said 'Aabrael, putting on this flak helmet makes me feel slightly safer.'[x1][V]",
+      "id": "SD1x08"
+    },
+    {
+      "n": 5,
+      "channel": "AC",
+      "label": "Solec hit the raccoon with a bolt-action rifle bullet.[x1][V]",
+      "id": "b19"
+    },
+    {
+      "n": 6,
+      "channel": "AC",
+      "label": "Gunshot in the body caused the raccoon to die.[x1][V]",
+      "id": "b20"
+    },
+    {
+      "n": 7,
+      "channel": "AC",
+      "label": "Tackles wearing flak pants (normal 100%).[x1][NV]",
+      "id": "J23022"
+    },
+    {
+      "n": 8,
+      "channel": "AC",
+      "label": "Aabrael hauling wood x2 to wooden wall (building).[x1][V]",
+      "id": "J26475"
+    },
+    {
+      "n": 9,
+      "channel": "RC event",
+      "label": "Aabrael and Tackles joked about making baseball caps.[x1][V]",
+      "id": "S21"
+    },
+    {
+      "n": 10,
+      "channel": "AC",
+      "label": "We have struck compacted machinery![x1][V]",
+      "id": "L9"
+    },
+    {
+      "n": 11,
+      "channel": "AC",
+      "label": "Aabrael hauling wood x34 to Stockpile zone 1.[x1][NV]",
+      "id": "J30270"
+    },
+    {
+      "n": 12,
+      "channel": "RC event",
+      "label": "Aabrael and Solec had a heartfelt conversation about primitivism.[x1][V]",
+      "id": "S36"
+    }
+  ],
+  "rc_pairs": [
+    {
+      "dialogue_id": "SD1x06",
+      "event": "Aabrael and Tackles joked about making baseball caps.",
+      "distance": 0.5696
+    },
+    {
+      "dialogue_id": "SD1x03",
+      "event": "Aabrael and Tackles joked about making baseball caps.",
+      "distance": 0.5942
+    },
+    {
+      "dialogue_id": "SD1x04",
+      "event": "Aabrael and Tackles joked about making baseball caps.",
+      "distance": 0.6071
+    },
+    {
+      "dialogue_id": "SD1x08",
+      "event": "Aabrael and Solec had a heartfelt conversation about primitivism.",
+      "distance": 0.6125
+    },
+    {
+      "dialogue_id": "SD1x01",
+      "event": "Aabrael and Tackles joked about making baseball caps.",
+      "distance": 0.619
+    },
+    {
+      "dialogue_id": "SD1x06",
+      "event": "Aabrael and Solec had a heartfelt conversation about primitivism.",
+      "distance": 0.6203
+    },
+    {
+      "dialogue_id": "SD1x07",
+      "event": "Aabrael and Tackles joked about making baseball caps.",
+      "distance": 0.6203
+    },
+    {
+      "dialogue_id": "SD1x07",
+      "event": "Tackles and Solec shared a word about facial hair.",
+      "distance": 0.6203
+    },
+    {
+      "dialogue_id": "SD1x08",
+      "event": "Aabrael communicated thoughts about life with Solec.",
+      "distance": 0.625
+    },
+    {
+      "dialogue_id": "SD1x08",
+      "event": "Aabrael and Tackles joked about making baseball caps.",
+      "distance": 0.625
+    },
+    {
+      "dialogue_id": "SD1x02",
+      "event": "Tackles and Solec shared a word about facial hair.",
+      "distance": 0.6329
+    },
+    {
+      "dialogue_id": "SD1x02",
+      "event": "Aabrael and Tackles joked about making baseball caps.",
+      "distance": 0.6329
+    },
+    {
+      "dialogue_id": "SD1x07",
+      "event": "Solec hit the raccoon with a bolt-action rifle bullet.",
+      "distance": 0.6329
+    },
+    {
+      "dialogue_id": "SD1x09",
+      "event": "Tackles and Solec shared a word about facial hair.",
+      "distance": 0.6364
+    }
+  ],
+  "problems": []
+}

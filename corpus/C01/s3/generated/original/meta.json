@@ -1,0 +1,174 @@
+{
+  "colony": "C01",
+  "session": "s3",
+  "condition": "original",
+  "params": {
+    "share": 0.5,
+    "total": 12,
+    "ac_seed": 42,
+    "cc_variant": "nearest",
+    "cc_candidates": "all",
+    "similarity": "ncd",
+    "cast_block": null
+  },
+  "reference_sessions": [
+    "s2"
+  ],
+  "reference_lines": 9,
+  "model": "gemini-3.5-flash-lite",
+  "narrative_prompt": "prompts/narrative.txt",
+  "dialogue_prompt": "experiments/corpus_prompts/dialogue_from_narrative_sources.txt",
+  "llm_cache_keys": {
+    "narrative": "fd6839d8aabc37f5c2e4",
+    "dialogue": "d7c731e02ad69a991572"
+  },
+  "pool": [
+    {
+      "n": 1,
+      "channel": "RC dialogue",
+      "label": "Solec said 'Aabrael, I dropped that rogue raccoon with a single rifle shot.'[x1][V]",
+      "id": "SD2x08"
+    },
+    {
+      "n": 2,
+      "channel": "RC event",
+      "label": "Solec fired at the raccoon with his bolt-action rifle.[x1][V]",
+      "id": "b41"
+    },
+    {
+      "n": 3,
+      "channel": "RC event",
+      "label": "Solec took a shot at the raccoon with his bolt-action rifle.[x1][NV]",
+      "id": "b45"
+    },
+    {
+      "n": 4,
+      "channel": "AC",
+      "label": "Aabrael hauling wood x29 to Stockpile zone 1.[x1][NV]",
+      "id": "J46048"
+    },
+    {
+      "n": 5,
+      "channel": "RC event",
+      "label": "Solec shot his bolt-action rifle at the raccoon.[x1][NV]",
+      "id": "b47"
+    },
+    {
+      "n": 6,
+      "channel": "AC",
+      "label": "Solec fired at the raccoon.[x1][NV]",
+      "id": "b51"
+    },
+    {
+      "n": 7,
+      "channel": "RC event",
+      "label": "Solec skillfully shot his bolt-action rifle at the raccoon.[x1][NV]",
+      "id": "b59"
+    },
+    {
+      "n": 8,
+      "channel": "RC event",
+      "label": "Solec's bolt-action rifle bullet narrowly missed the raccoon and hit the oak tree.[x1][NV]",
+      "id": "b60"
+    },
+    {
+      "n": 9,
+      "channel": "AC",
+      "label": "Aabrael hauling wood x8 to wall torch lamp (building).[x1][V]",
+      "id": "J47557"
+    },
+    {
+      "n": 10,
+      "channel": "AC",
+      "label": "Tackles is on a fire starting spree. She will wander around for a while, randomly starting fires. This happened because of the trait: Pyromaniac.[x1][V]",
+      "id": "L0"
+    },
+    {
+      "n": 11,
+      "channel": "AC",
+      "label": "Aabrael slandered Tackles's hardiness.[x1][V]",
+      "id": "S71"
+    },
+    {
+      "n": 12,
+      "channel": "AC",
+      "label": "Aabrael harvesting berry bush.[x1][V]",
+      "id": "J55201"
+    }
+  ],
+  "rc_pairs": [
+    {
+      "dialogue_id": "SD2x08",
+      "event": "Solec fired at the raccoon with his bolt-action rifle.",
+      "distance": 0.5513
+    },
+    {
+      "dialogue_id": "SD2x08",
+      "event": "Solec's bolt-action rifle bullet narrowly missed the raccoon and hit the oak tree.",
+      "distance": 0.5641
+    },
+    {
+      "dialogue_id": "SD2x08",
+      "event": "Solec took a shot at the raccoon with his bolt-action rifle.",
+      "distance": 0.5641
+    },
+    {
+      "dialogue_id": "SD2x08",
+      "event": "Solec skillfully shot his bolt-action rifle at the raccoon.",
+      "distance": 0.5769
+    },
+    {
+      "dialogue_id": "SD2x02",
+      "event": "Tackles chatted about baseball caps with Solec.",
+      "distance": 0.5882
+    },
+    {
+      "dialogue_id": "SD2x08",
+      "event": "Solec shot his bolt-action rifle at the raccoon.",
+      "distance": 0.5897
+    },
+    {
+      "dialogue_id": "SD2x08",
+      "event": "Solec precisely shot his bolt-action rifle at the raccoon.",
+      "distance": 0.5897
+    },
+    {
+      "dialogue_id": "SD2x05",
+      "event": "Aabrael hauling packaged survival meal x10 to Stockpile zone 2.",
+      "distance": 0.5904
+    },
+    {
+      "dialogue_id": "SD2x06",
+      "event": "Solec said a word about learning roulette to Tackles.",
+      "distance": 0.6024
+    },
+    {
+      "dialogue_id": "SD2x08",
+      "event": "Aabrael and Solec communicated thoughts about success.",
+      "distance": 0.6026
+    },
+    {
+      "dialogue_id": "SD2x08",
+      "event": "Solec discharged his bolt-action rifle at the raccoon.",
+      "distance": 0.6026
+    },
+    {
+      "dialogue_id": "SD2x08",
+      "event": "Solec's bolt-action rifle bullet hit the raccoon.",
+      "distance": 0.6026
+    },
+    {
+      "dialogue_id": "SD2x07",
+      "event": "Solec said a word about learning roulette to Tackles.",
+      "distance": 0.6053
+    },
+    {
+      "dialogue_id": "SD2x08",
+      "event": "Solec's bolt-action rifle bullet narrowly missed the raccoon and hit the limestone chunk.",
+      "distance": 0.6098
+    }
+  ],
+  "problems": [
+    "the dialogue reply was not valid JSON (`- field:` instead of `\"field\":`); repaired"
+  ]
+}

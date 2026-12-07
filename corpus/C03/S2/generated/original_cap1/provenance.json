@@ -1,0 +1,77 @@
+{
+  "SD2x01": {
+    "cited": [
+      1
+    ],
+    "sources": [
+      "V._ARC_Timestamp_15000_Location_(0, 0, 0)_ID_L0_Actors_NoSpecifiedActor_FullInfo_The three of you awake in your cryptosleep sarcophagi to the sound of sirens and ripping metal. You barely get to the escape pods before the ship is torn apart. Some time later, you land on this unknown rimworld. As pieces of the shredded starship fall around you, you start making plans to survive."
+    ]
+  },
+  "SD2x02": {
+    "cited": [
+      9
+    ],
+    "sources": [
+      "V._SL_Timestamp_87790_Location_(122, 0, 184)_ID_S22_Actors_Human973, Human976_FullInfo_Stumpy connected on the topic of dead loved ones with Norbert."
+    ]
+  },
+  "SD2x03": {
+    "cited": [
+      4,
+      5
+    ],
+    "sources": [
+      "V._JOB_Timestamp_75617_Location_(130, 0, 189)_ID_J25665_Actors_Human973_FullInfo_Stumpy refueling campfire.",
+      "V._JOB_Timestamp_78699_Location_(128, 0, 191)_ID_J25943_Actors_Human973_FullInfo_Stumpy hauling packaged survival meal x3 to Food storage."
+    ]
+  },
+  "SD2x04": {
+    "cited": [
+      1
+    ],
+    "sources": [
+      "V._ARC_Timestamp_15000_Location_(0, 0, 0)_ID_L0_Actors_NoSpecifiedActor_FullInfo_The three of you awake in your cryptosleep sarcophagi to the sound of sirens and ripping metal. You barely get to the escape pods before the ship is torn apart. Some time later, you land on this unknown rimworld. As pieces of the shredded starship fall around you, you start making plans to survive."
+    ]
+  },
+  "SD2x05": {
+    "cited": [
+      9
+    ],
+    "sources": [
+      "V._SL_Timestamp_87790_Location_(122, 0, 184)_ID_S22_Actors_Human973, Human976_FullInfo_Stumpy connected on the topic of dead loved ones with Norbert."
+    ]
+  },
+  "SD2x06": {
+    "cited": [
+      12
+    ],
+    "sources": [
+      "V._SL_Timestamp_102907_Location_(138, 0, 193)_ID_S37_Actors_Human979, Human976_FullInfo_Krystal chatted about comfortable furniture with Norbert."
+    ]
+  },
+  "SD2x07": {
+    "cited": [
+      3
+    ],
+    "sources": [
+      "NV._JOB_Timestamp_36114_Location_(90, 0, 72)_ID_J11606_Actors_Human47356_FullInfo_Clover downed.",
+      "V._JOB_Timestamp_46562_Location_(117, 0, 188)_ID_J14812_Actors_Human979_FullInfo_Krystal rescuing Clover."
+    ]
+  },
+  "SD2x08": {
+    "cited": [
+      8
+    ],
+    "sources": [
+      "V._JOB_Timestamp_84377_Location_(124, 0, 187)_ID_J29220_Actors_Human979_FullInfo_Krystal hauling wood x45 to wooden bed (building)."
+    ]
+  },
+  "SD2x09": {
+    "cited": [
+      11
+    ],
+    "sources": [
+      "V._SL_Timestamp_99999_Location_(124, 0, 197)_ID_S36_Actors_Human979, Human973_FullInfo_Krystal and Stumpy had a heartfelt conversation about primitivism."
+    ]
+  }
+}

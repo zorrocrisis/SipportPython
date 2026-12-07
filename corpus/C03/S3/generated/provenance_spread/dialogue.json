@@ -1,0 +1,155 @@
+[
+  {
+    "line": "[N], my feet are killing me after carrying those berries down to food storage.",
+    "reported": "Stumpy said her feet were killing her after carrying those berries down to food storage.",
+    "reply": "You should sit down for a minute and rest your legs.",
+    "sources": [
+      [
+        1
+      ],
+      [
+        12
+      ]
+    ],
+    "colonist": "Yoko 'Stumpy' Price"
+  },
+  {
+    "line": "[N], did you hear that weird noise coming from the trees out there earlier?",
+    "reported": "Stumpy said she wondered if anyone else heard that weird noise coming from the trees earlier.",
+    "reply": "I heard something rustling, but I didn't think much of it.",
+    "sources": [
+      [
+        5
+      ]
+    ],
+    "colonist": "Yoko 'Stumpy' Price"
+  },
+  {
+    "line": "[N], I think we finally have enough materials stored away to feel safe.",
+    "reported": "Stumpy said she thought they finally had enough materials stored away to feel safe.",
+    "reply": "It took all day, but at least the storage looks full.",
+    "sources": [
+      [
+        1
+      ],
+      [
+        10
+      ]
+    ],
+    "colonist": "Yoko 'Stumpy' Price"
+  },
+  {
+    "line": "[N], I've been lugging timber across the whole camp just to get those new walls up.",
+    "reported": "Norbert said he had been lugging timber across the whole camp just to get those new walls up.",
+    "reply": "Your hard work definitely made a difference out there.",
+    "sources": [
+      [
+        2
+      ],
+      [
+        11
+      ]
+    ],
+    "colonist": "Norbert Moses"
+  },
+  {
+    "line": "[N], I made sure to pile up extra wood so we can get these beds finished.",
+    "reported": "Norbert said he made sure to pile up extra wood so they could get the beds finished.",
+    "reply": "Good, everyone's been complaining about sleeping on the ground.",
+    "sources": [
+      [
+        3
+      ]
+    ],
+    "colonist": "Norbert Moses"
+  },
+  {
+    "line": "[N], I kept the campfire burning while everyone else was busy running supplies.",
+    "reported": "Norbert said he kept the campfire burning while everyone else was busy running supplies.",
+    "reply": "It's nice to have a warm fire to sit by after a long shift.",
+    "sources": [
+      [
+        9
+      ]
+    ],
+    "colonist": "Norbert Moses"
+  },
+  {
+    "line": "[N], Norbert didn't take a single break from hauling steel and timber all morning.",
+    "reported": "Krystal said Norbert didn't take a single break from hauling steel and timber all morning.",
+    "reply": "He's been non-stop since dawn, that's for sure.",
+    "sources": [
+      [
+        4
+      ]
+    ],
+    "colonist": "Krystal Iseart"
+  },
+  {
+    "line": "[N], something violent just happened out in the brush, I can feel it.",
+    "reported": "Krystal said something violent had just happened out in the brush.",
+    "reply": "Let's just stay close to the camp walls.",
+    "sources": [
+      [
+        5
+      ],
+      [
+        7
+      ]
+    ],
+    "colonist": "Krystal Iseart"
+  },
+  {
+    "line": "[N], that poor animal didn't stand a chance against whatever ambushed it.",
+    "reported": "Krystal said that poor animal didn't stand a chance against whatever ambushed it.",
+    "reply": "Nature out here is brutal.",
+    "sources": [
+      [
+        5
+      ],
+      [
+        8
+      ]
+    ],
+    "colonist": "Krystal Iseart"
+  },
+  {
+    "line": "[N], my chest is getting tight from just watching everyone haul all those heavy supplies.",
+    "reported": "Clover said her chest was getting tight from just watching everyone haul all those heavy supplies.",
+    "reply": "You don't need to push yourself, just take it slow.",
+    "sources": [
+      [
+        1
+      ],
+      [
+        10
+      ]
+    ],
+    "colonist": "Allison 'Clover' Thompson"
+  },
+  {
+    "line": "[N], I caught a glimpse of something moving too fast out in the trees.",
+    "reported": "Clover said she caught a glimpse of something moving too fast out in the trees.",
+    "reply": "Probably just a stray beast, nothing to panic over.",
+    "sources": [
+      [
+        5
+      ],
+      [
+        6
+      ]
+    ],
+    "colonist": "Allison 'Clover' Thompson"
+  },
+  {
+    "line": "[N], I'll sit by the fire Norbert lit to warm up a bit.",
+    "reported": "Clover said she would sit by the fire Norbert lit to warm up a bit.",
+    "reply": "Pull up a log, it's nice and cozy.",
+    "sources": [
+      [
+        9
+      ]
+    ],
+    "colonist": "Allison 'Clover' Thompson"
+  }
+]

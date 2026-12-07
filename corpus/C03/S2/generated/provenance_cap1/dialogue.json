@@ -1,0 +1,85 @@
+[
+  {
+    "colonist": "Yoko 'Stumpy' Price",
+    "line": "[N], I spent all morning hauling logs and refueling the campfire.",
+    "reported": "Stumpy said she spent all morning hauling logs and refueling the campfire.",
+    "reply": "At least the meals made it into storage safe and sound.",
+    "sources": [
+      4,
+      5,
+      10
+    ]
+  },
+  {
+    "colonist": "Yoko 'Stumpy' Price",
+    "line": "[N], Norbert told me we need every bit of steel for that door.",
+    "reported": "Stumpy said Norbert told her they needed every bit of steel for that door.",
+    "reply": "I've already brought some over for the stools he's building.",
+    "sources": [
+      2
+    ]
+  },
+  {
+    "colonist": "Yoko 'Stumpy' Price",
+    "line": "[N], Krystal's keeping her bolt-action rifle close at hand out there.",
+    "reported": "Stumpy said Krystal was keeping her bolt-action rifle close at hand out there.",
+    "reply": "It paid off when she went out hunting the local fauna.",
+    "sources": [
+      3
+    ]
+  },
+  {
+    "colonist": "Norbert Moses",
+    "line": "[N], I hauled logs all morning just to put up these wooden walls.",
+    "reported": "Norbert said he hauled logs all morning just to put up those wooden walls.",
+    "reply": "They're holding up well, but we still need that steel reinforcement.",
+    "sources": [
+      1
+    ]
+  },
+  {
+    "colonist": "Norbert Moses",
+    "line": "[N], we need every bit of steel we can get for that door.",
+    "reported": "Norbert said they needed every bit of steel they could get for that door.",
+    "reply": "I'll help forge the stools once the walls are fully secured.",
+    "sources": [
+      2
+    ]
+  },
+  {
+    "colonist": "Norbert Moses",
+    "line": "[N], I spent the afternoon hauling wood and building those new beds.",
+    "reported": "Norbert said he spent the afternoon hauling wood and building those new beds.",
+    "reply": "The furniture makes this place feel a little more permanent.",
+    "sources": [
+      12
+    ]
+  },
+  {
+    "colonist": "Krystal Iseart",
+    "line": "[N], I'm keeping this rifle close at hand from now on.",
+    "reported": "Krystal said she was keeping that rifle close at hand from then on.",
+    "reply": "Smart choice with all that dangerous wildlife lurking around the wilderness.",
+    "sources": [
+      3
+    ]
+  },
+  {
+    "colonist": "Krystal Iseart",
+    "line": "[N], I carried all that wood over to help finish the wooden beds.",
+    "reported": "Krystal said she carried all that wood over to help finish the wooden beds.",
+    "reply": "Your hard work definitely paid off when we finally got to sleep.",
+    "sources": [
+      8
+    ]
+  },
+  {
+    "colonist": "Krystal Iseart",
+    "line": "[N], I took a shot with my rifle out in the wilderness today.",
+    "reported": "Krystal said she took a shot with her rifle out in the wilderness that day.",
+    "reply": "Did you manage to bag anything useful for our rations?",
+    "sources": [
+      9
+    ]
+  }
+]

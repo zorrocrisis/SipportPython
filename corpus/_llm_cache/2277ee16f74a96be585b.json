@@ -1,0 +1,14 @@
+{
+  "text": "Life at the New Arrivals colony settled into a quiet routine. While Krystal bantered with Norbert about a missed shot at a rogue guinea pig and discussed pumpkin cooking methods, off-screen wildlife struggled in the wilderness, where a panther violently ambushed a monkey. Amidst the daily chores of refueling campfires, hauling berries, and donning plasteel gear, Krystal found quiet comfort when her bonded animal, Crimson, gently nuzzled her hand. Meanwhile, unannounced trade arrived at the perimeter as Horaxius \"Wolf\" Octavian, a veterinarian from Verevebium, stepped into the colony bearing goods, bridging the isolated settlement with the wider world.",
+  "usage": {
+    "completion_tokens": 134,
+    "prompt_tokens": 988,
+    "total_tokens": 1122,
+    "model": "gemini-3.5-flash-lite"
+  },
+  "model": "gemini-3.5-flash-lite",
+  "mode": "narrative",
+  "key": "2277ee16f74a96be585b",
+  "cast_block": null,
+  "prompt_file": "prompts/narrative.txt"
+}

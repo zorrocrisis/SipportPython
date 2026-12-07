@@ -1,0 +1,3 @@
+Life at the New Arrivals colony settled into a steady rhythm of survival and construction. Norbert Moses coordinated material logistics, urging Yoko 'Stumpy' Price to secure every scrap of steel for defensive doors while hauling supplies to the coolers. Stumpy tended to the campfire and managed food stores, balancing her duties between maintenance and heavy lifting. 
+
+Meanwhile, Krystal Iseart outfitted herself in durable flak pants and gathered lumber for bedding, though her focus waned during a brief, unsuccessful hunt for a local guinea pig. Unseen beyond the perimeter, nature ran its course as a panther swiftly dispatched a rat, highlighting the constant, silent hazards of the surrounding wilderness.

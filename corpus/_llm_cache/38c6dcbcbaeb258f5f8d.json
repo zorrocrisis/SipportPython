@@ -1,0 +1,14 @@
+{
+  "text": "As the colony of New Arrivals took its first breath, tireless efforts from Norbert Moses brought the initial timber walls and steel-framed entranceway into structural reality. With shelter rising, Yoko 'Stumpy' Price tended the campfire and secured the colony's meager food stores, while Krystal Iseart assisted in furnishing their rudimentary quarters. \n\nBeyond the nascent perimeter, the untamed wilderness remained indifferent to human toil; out of sight in the brush, a bonded panther effortlessly dispatched a rat, sealing its fate with a single swipe of a claw. Back inside, the colonists pressed on, organizing steel and wood into the amenities needed to endure the frontier night.",
+  "usage": {
+    "completion_tokens": 133,
+    "prompt_tokens": 917,
+    "total_tokens": 1050,
+    "model": "gemini-3.5-flash-lite"
+  },
+  "model": "gemini-3.5-flash-lite",
+  "mode": "narrative",
+  "key": "38c6dcbcbaeb258f5f8d",
+  "cast_block": null,
+  "prompt_file": "prompts/narrative.txt"
+}

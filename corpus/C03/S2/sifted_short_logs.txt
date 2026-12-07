@@ -1,0 +1,6 @@
+Stumpy refueling campfire.[x1][V]
+A(n) cassowary consuming grass.[x2][NV]
+Scratch in the body caused the rat to die.[x1][NV]
+Stumpy hauling steel x32 to Stockpile zone 1.[x1][V]
+Krystal wearing flak pants (normal 96%).[x1][V]
+Clover is thankful that you rescued her. She has decided that she would rather stay than leave, and is joining your colony.[x1][V]

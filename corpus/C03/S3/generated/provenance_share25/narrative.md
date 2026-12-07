@@ -1,0 +1,3 @@
+Life at the New Arrivals colony settled into a steady rhythm of survival and routine. Yoko 'Stumpy' Price spent her morning hauling steel and gathered berries for storage, occasionally taking time to cheer up the sickly young colonist, Allison 'Clover' Thompson. Meanwhile, Norbert Moses tended to the campfires, keeping the hearth warm. 
+
+Beyond the perimeter, the untamed wilderness showed its teeth when a panther violently ambushed a wandering monkey, leaving the creature maimed. Back in camp, Krystal Iseart secured a plasteel flak helmet, while the animal bonded to her, Crimson, quietly consumed a survival meal. The colony also received a brief, uneventful visit from Horaxius 'Wolf' Octavian, a traveling veterinarian from Verevebium.

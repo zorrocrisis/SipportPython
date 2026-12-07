@@ -1,0 +1,23 @@
+Stumpy said 'Norbert, my arms are dead from hauling crates back and forth across the compound.'[x1][V]
+
+Norbert said 'Stumpy, those perimeter walls are finally solid enough to keep out whatever's prowling out there.'[x1][V]
+
+Krystal said 'Stumpy, I dragged enough timber over for us to finally finish building those beds.'[x1][V]
+
+Battle: the panther vs. the monkey[x1][NV]
+
+The monkey was disoriented by the attack.[x1][NV]
+
+A scratch made the monkey crumple.[x1][NV]
+
+A(n) monkey was afflicted with (a) Bitten off (right pinky)[x1][NV]
+
+Norbert refueling campfire.[x1][V]
+
+Stumpy hauling.[x3][V]
+
+Norbert hauling wood x25 to wooden door (building).[x1][V]
+
+Norbert hauling wood to wall torch lamp (building).[x1][V]
+
+Stumpy hauling berries x20 to Food storage.[x1][V]

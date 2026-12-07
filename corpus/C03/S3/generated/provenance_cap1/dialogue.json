@@ -1,0 +1,125 @@
+[
+  {
+    "colonist": "Yoko 'Stumpy' Price",
+    "line": "[N], my arms are aching from hauling all those logs and berries today.",
+    "reported": "Stumpy said Her arms are aching from hauling all those logs and berries today.",
+    "reply": "You should rest a bit, we got plenty stored away now.",
+    "sources": [
+      1,
+      9,
+      12
+    ]
+  },
+  {
+    "colonist": "Yoko 'Stumpy' Price",
+    "line": "[N], did you hear that terrible noise from the big cat out in the brush?",
+    "reported": "Stumpy said Did you hear that terrible noise from the big cat out in the brush?",
+    "reply": "Yeah, sounded brutal. We need to stay inside the walls.",
+    "sources": [
+      4
+    ]
+  },
+  {
+    "colonist": "Yoko 'Stumpy' Price",
+    "line": "[N], I spent all morning keeping the campfire stoked while you built.",
+    "reported": "Stumpy said She spent all morning keeping the campfire stoked while you built.",
+    "reply": "It keeps the chill off while we work on the infrastructure.",
+    "sources": [
+      1,
+      8
+    ]
+  },
+  {
+    "colonist": "Norbert Moses",
+    "line": "[N], my back is killing me after putting up those wooden walls.",
+    "reported": "Norbert said His back is killing me after putting up those wooden walls.",
+    "reply": "At least we finally have some proper shelter around here.",
+    "sources": [
+      2,
+      10,
+      11
+    ]
+  },
+  {
+    "colonist": "Norbert Moses",
+    "line": "[N], those new beds I built are going to feel amazing tonight.",
+    "reported": "Norbert said Those new beds he built are going to feel amazing tonight.",
+    "reply": "Thank goodness, sleeping on the ground was getting old fast.",
+    "sources": [
+      3
+    ]
+  },
+  {
+    "colonist": "Norbert Moses",
+    "line": "[N], that panther out there tore up a poor monkey in seconds.",
+    "reported": "Norbert said That panther out there tore up a poor monkey in seconds.",
+    "reply": "Keep your weapon handy, we don't want it sniffing around our camp.",
+    "sources": [
+      4,
+      6,
+      7
+    ]
+  },
+  {
+    "colonist": "Krystal Iseart",
+    "line": "[N], stop complaining about hauling wood and just get back to work.",
+    "reported": "Krystal said Stop complaining about hauling wood and just get back to work.",
+    "reply": "Easy for you to say when you aren't the one lifting timber.",
+    "sources": [
+      1,
+      2,
+      3
+    ]
+  },
+  {
+    "colonist": "Krystal Iseart",
+    "line": "[N], something got mangled out in the brush by a predator.",
+    "reported": "Krystal said Something got mangled out in the brush by a predator.",
+    "reply": "Serves us right for settling out here in the wild.",
+    "sources": [
+      4,
+      6,
+      7
+    ]
+  },
+  {
+    "colonist": "Krystal Iseart",
+    "line": "[N], make sure those berries are actually stored properly before they rot.",
+    "reported": "Krystal said Make sure those berries are actually stored properly before they rot.",
+    "reply": "I just put them away, stop micromanaging every little thing.",
+    "sources": [
+      12
+    ]
+  },
+  {
+    "colonist": "Allison 'Clover' Thompson",
+    "line": "[N], I heard something screaming out in the woods earlier.",
+    "reported": "Allison said She heard something screaming out in the woods earlier.",
+    "reply": "Just a wild animal hunt, nothing for you to worry about.",
+    "sources": [
+      4,
+      5
+    ]
+  },
+  {
+    "colonist": "Allison 'Clover' Thompson",
+    "line": "[N], my chest hurts just watching everyone haul heavy timber around.",
+    "reported": "Allison said Her chest hurts just watching everyone haul heavy timber around.",
+    "reply": "Then stay inside by the fire and take it easy.",
+    "sources": [
+      1,
+      2,
+      3
+    ]
+  },
+  {
+    "colonist": "Allison 'Clover' Thompson",
+    "line": "[N], are the new walls strong enough to keep predators out?",
+    "reported": "Allison said Are the new walls strong enough to keep predators out?",
+    "reply": "They should hold up against anything wandering past the perimeter.",
+    "sources": [
+      2,
+      10
+    ]
+  }
+]

@@ -1,0 +1,13 @@
+{
+  "text": "Life at the New Arrivals colony settled into a precarious routine. While Lucky spent his nights hauling timber and casually chatting with Toni about weasels and old blacksmiths, the wilderness offered a stark contrast. In the untamed brush, a cougar hunted down a hare, mirroring the tension closing in on the settlement. \n\nAs Toni approached an ancient, dust-laden wall, a wave of profound foreboding warned her of hidden dangers. That intuition proved lifesaving moments later when an automated pikeman ambushed her with a needle gun. The projectile missed its mark, though collateral damage claimed a victim named White, whose left eye was shot out in the ensuing chaos. Amidst the gunfire, Lumi’s bolt-action rifle cracked, her bullet ricocheting harmlessly off the limestone as the colonists fought to secure their perimeter.",
+  "usage": {
+    "completion_tokens": 168,
+    "prompt_tokens": 981,
+    "total_tokens": 1149,
+    "model": "gemini-3.5-flash-lite"
+  },
+  "model": "gemini-3.5-flash-lite",
+  "mode": "narrative",
+  "key": "077cc5e4b93ff989243d",
+  "prompt_file": "prompts/narrative.txt"
+}

@@ -1,0 +1,88 @@
+[
+  {
+    "colonist": "Yoko 'Stumpy' Price",
+    "line": "[N], Norbert felt bad about that silly joke he made regarding Krystal's face.",
+    "reported": "Stumpy said Norbert felt bad about that silly joke he made regarding Krystal's face.",
+    "reply": "At least he realized it was out of line and cleared the air.",
+    "sources": [
+      1,
+      3,
+      11
+    ]
+  },
+  {
+    "colonist": "Yoko 'Stumpy' Price",
+    "line": "[N], remember when Norbert apologized to me about his clumsy remark?",
+    "reported": "Stumpy said remember when Norbert apologized to her about his clumsy remark?",
+    "reply": "He made sure to fix his mistake before things got too awkward.",
+    "sources": [
+      1,
+      3
+    ]
+  },
+  {
+    "colonist": "Yoko 'Stumpy' Price",
+    "line": "[N], hauling all those berries to storage took forever yesterday.",
+    "reported": "Stumpy said hauling all those berries to storage took forever yesterday.",
+    "reply": "The harvest was bigger than usual, so it's good to have the pantry stocked.",
+    "sources": [
+      10
+    ]
+  },
+  {
+    "colonist": "Norbert Moses",
+    "line": "[N], I felt terrible about joking over Krystal's facial hair.",
+    "reported": "Norbert said he felt terrible about joking over Krystal's facial hair.",
+    "reply": "It was a rough thing to say, but apologizing was the right call.",
+    "sources": [
+      1,
+      3
+    ]
+  },
+  {
+    "colonist": "Norbert Moses",
+    "line": "[N], Krystal and I ended up having a pleasant chat about furniture and evening gowns.",
+    "reported": "Norbert said Krystal and he ended up having a pleasant chat about furniture and evening gowns.",
+    "reply": "It's nice that you two managed to find some common ground to talk about.",
+    "sources": [
+      2
+    ]
+  },
+  {
+    "colonist": "Norbert Moses",
+    "line": "[N], keeping that campfire refueled is a constant job.",
+    "reported": "Norbert said keeping that campfire refueled is a constant job.",
+    "reply": "We need the warmth, so keeping the hearth going matters.",
+    "sources": [
+      9
+    ]
+  },
+  {
+    "colonist": "Krystal Iseart",
+    "line": "[N], Norbert actually came clean and apologized to me about his clumsy remark.",
+    "reported": "Krystal said Norbert actually came clean and apologized to her about his clumsy remark.",
+    "reply": "He knew he crossed a line and wanted to make it right.",
+    "sources": [
+      3
+    ]
+  },
+  {
+    "colonist": "Krystal Iseart",
+    "line": "[N], we spent a good part of the evening talking about formal gowns and furniture.",
+    "reported": "Krystal said they spent a good part of the evening talking about formal gowns and furniture.",
+    "reply": "That sounded like a surprisingly calm and civilized chat for once.",
+    "sources": [
+      2,
+      4
+    ]
+  },
+  {
+    "colonist": "Krystal Iseart",
+    "line": "[N], Norbert even shared some ideas with me about cooking with pumpkins.",
+    "reported": "Krystal said Norbert even shared some ideas with her about cooking with pumpkins.",
+    "reply": "Let me know if those recipes turn out to be worth making.",
+    "sources": [
+      12
+    ]
+  }
+]

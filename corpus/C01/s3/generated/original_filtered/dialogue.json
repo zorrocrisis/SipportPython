@@ -1,0 +1,89 @@
+[
+  {
+    "colonist": "Carrie 'Tackles' Patterson",
+    "line": "[N], everything just needed to burn after what he said to me.",
+    "reported": "Tackles said everything just needed to burn after what he said to her.",
+    "reply": "You didn't have to burn half the compound down over a few harsh words.",
+    "sources": [
+      8,
+      9
+    ]
+  },
+  {
+    "colonist": "Carrie 'Tackles' Patterson",
+    "line": "[N], these flak pants are the only sensible thing I wear.",
+    "reported": "Tackles said those flak pants are the only sensible thing she wears.",
+    "reply": "At least you managed to keep those from catching fire.",
+    "sources": [
+      1
+    ]
+  },
+  {
+    "colonist": "Carrie 'Tackles' Patterson",
+    "line": "[N], watching those traders arrive while everything was on fire was surreal.",
+    "reported": "Tackles said watching those traders arrive while everything was on fire was surreal.",
+    "reply": "They probably thought we were completely out of our minds.",
+    "sources": [
+      8,
+      11
+    ]
+  },
+  {
+    "colonist": "Andrzej 'Aabrael' Zadlo",
+    "line": "[N], hauling those logs for the walls nearly broke my spine.",
+    "reported": "Andrzej said hauling those logs for the walls nearly broke his spine.",
+    "reply": "Well, stop complaining and help me clear the rest of this timber.",
+    "sources": [
+      2
+    ]
+  },
+  {
+    "colonist": "Andrzej 'Aabrael' Zadlo",
+    "line": "[N], those blaring sirens nearly gave me a complete heart attack.",
+    "reported": "Andrzej said those blaring sirens nearly gave him a complete heart attack.",
+    "reply": "You need to toughen up if you're going to survive out here.",
+    "sources": [
+      3
+    ]
+  },
+  {
+    "colonist": "Andrzej 'Aabrael' Zadlo",
+    "line": "[N], I shouldn't have questioned her hardiness right before she lost it.",
+    "reported": "Andrzej said he shouldn't have questioned her hardiness right before she lost it.",
+    "reply": "Yeah, that definitely pushed her right over the edge.",
+    "sources": [
+      8,
+      9
+    ]
+  },
+  {
+    "colonist": "Soleceon 'Solec' Cross",
+    "line": "[N], I just kept potting at raccoons while the whole place went up in smoke.",
+    "reported": "Soleceon said he just kept potting at raccoons while the whole place went up in smoke.",
+    "reply": "At least someone managed to stay calm through all the madness.",
+    "sources": [
+      5,
+      8
+    ]
+  },
+  {
+    "colonist": "Soleceon 'Solec' Cross",
+    "line": "[N], those traders showed up right in the middle of all the fire chaos.",
+    "reported": "Soleceon said those traders showed up right in the middle of all the fire chaos.",
+    "reply": "Talk about terrible timing for a diplomatic visit.",
+    "sources": [
+      8,
+      11
+    ]
+  },
+  {
+    "colonist": "Soleceon 'Solec' Cross",
+    "line": "[N], I was just chatting with Andrzej about success when the alarms started.",
+    "reported": "Soleceon said he was just chatting with Andrzej about success when the alarms started.",
+    "reply": "That didn't last long once the walls started getting built and the fires started.",
+    "sources": [
+      3,
+      7
+    ]
+  }
+]

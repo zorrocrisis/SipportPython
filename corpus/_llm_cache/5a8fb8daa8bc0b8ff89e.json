@@ -1,0 +1,15 @@
+{
+  "text": "Life at New Arrivals settled into a steady rhythm. True to their previous weariness, Stumpy spent the hours hauling materials across the camp, eventually storing a fresh harvest of berries, while Norbert tended to the campfire's fuel. \n\nOutside the perimeter, the wilderness hummed with familiar routines and sudden violence. Cassowaries grazed peacefully on the grass, fulfilling the quiet predictions made just days prior. Yet the peace was fragile: unseen in the brush, a panther ambushed a wandering monkey, disorienting the creature before a single brutal scratch brought it crumpling to the ground, losing a finger to the predator's bite.",
+  "usage": {
+    "completion_tokens": 128,
+    "prompt_tokens": 1268,
+    "total_tokens": 1396,
+    "model": "gemini-3.5-flash-lite"
+  },
+  "model": "gemini-3.5-flash-lite",
+  "mode": "narrative",
+  "key": "5a8fb8daa8bc0b8ff89e",
+  "cast_block": null,
+  "seconds": 27.39,
+  "prompt_file": "experiments/corpus_prompts/narrative_memory.txt"
+}

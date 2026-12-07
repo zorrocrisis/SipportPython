@@ -1,0 +1,3 @@
+Life at the New Arrivals colony settled into a grim routine following past violence. While a cougar silently stalked and dispatched a rat in the untamed wilderness, the colonists labored under the shadow of recent bloodshed. Lumi busied herself burying the dead weaver, Gallo, before joining Toni in stripping gear from fallen raiders—a grim task that left her shaken. 
+
+Meanwhile, Toni secured their settlement, hauling timber to build defensive wooden fences and carting steel to reinforce the walls. With ample wood stacked to shelter them for days and medical supplies safely stored away by Lumi, the colony endured. Amidst the labor, quiet moments persisted; Lucky salvaged what he could from the fallen, accompanied closely by his loyal pet, Baccarat.

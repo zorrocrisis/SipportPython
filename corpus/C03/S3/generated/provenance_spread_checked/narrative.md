@@ -1,0 +1,3 @@
+Life at New Arrivals demanded relentless labor. Exhausted from hauling crates, Yoko 'Stumpy' Price found brief solace as Norbert Moses reassured her that the perimeter walls were finally sturdy enough to deter the dangers lurking outside. Nearby, Krystal Iseart delivered the timber needed to complete the colony's much-needed beds. 
+
+Beyond the safety of the compound walls, a brutal struggle played out unseen: a panther ambushed a monkey, swiftly overwhelming the disoriented creature and tearing off its finger before it crumpled to the earth. Back in camp, as Norbert kept the campfire burning and stored wood for the fortifications, Stumpy quietly secured the day's harvest of berries, sustaining the weary settlement.

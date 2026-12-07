@@ -1,0 +1,13 @@
+{
+  "text": "Following a sudden awakening from a distant crash, the colonists of New Arrivals settled into their routine. Yoko 'Stumpy' Price and Norbert Moses managed camp maintenance and hauled fresh provisions, sharing casual banter about facial hair and cooking recipes. Meanwhile, underlying tensions surfaced as Krystal Iseart reproached Norbert for leaving a vulnerable bird outside. Unseen in the surrounding wilderness, a violent struggle played out as a panther ambushed and swiftly maimed a disoriented monkey.",
+  "usage": {
+    "completion_tokens": 94,
+    "prompt_tokens": 985,
+    "total_tokens": 1079,
+    "model": "gemini-3.5-flash-lite"
+  },
+  "model": "gemini-3.5-flash-lite",
+  "mode": "narrative",
+  "key": "96f8803df862f085a061",
+  "prompt_file": "prompts/narrative.txt"
+}

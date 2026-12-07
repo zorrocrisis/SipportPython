@@ -1,0 +1,5 @@
+NV._CL_Timestamp_136176_Location_(108, 0, 51)_ID_b44_Actors_Monkey47101, Panther47079_FullInfo_The monkey was disoriented by the attack.[x1][NV]
+NV._JOB_Timestamp_149359_Location_(2, 0, 66)_ID_J55619_Actors_Cassowary47120_FullInfo_A(n) cassowary consuming grass.[x3][NV]
+NV._ARC_Timestamp_165000_Location_(219, 0, 2)_ID_L2_Actors_Human66433_FullInfo_A veterinarian from Verevebium is visiting the colony. He is named Horaxius 'Wolf' Octavian. He seems to have a few items to trade.[x1][NV]
+V._JOB_Timestamp_166101_Location_(116, 0, 188)_ID_J64052_Actors_Human973_FullInfo_Stumpy feeding area to Clover.[x1][V]
+NV._JOB_Timestamp_171644_Location_(111, 0, 183)_ID_J66919_Actors_Human973_FullInfo_Stumpy hauling revolver (normal 86%) to Stockpile zone 1.[x1][NV]

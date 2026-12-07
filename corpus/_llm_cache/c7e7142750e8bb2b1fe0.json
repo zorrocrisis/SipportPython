@@ -1,0 +1,14 @@
+{
+  "text": "As the newcomers settled into New Arrivals, the heavy physical toll of setting up camp immediately weighed on Yoko 'Stumpy' Price, who confided her exhaustion to Norbert Moses. Norbert reassured her, noting that Krystal Iseart had at least secured an old rifle upon their arrival. While the colonists focused on survival—hauling berries to storage, tending the campfire, and discussing meals—unseen wilderness struggles played out nearby. In the surrounding undergrowth, a violent encounter left a monkey severely mauled and incapacitated by a panther. Amidst this harsh backdrop, quiet moments of domesticity offered brief respite, punctuated by Krystal's bonded animal, Crimson, affectionately rubbing against her hand.",
+  "usage": {
+    "completion_tokens": 139,
+    "prompt_tokens": 976,
+    "total_tokens": 1115,
+    "model": "gemini-3.5-flash-lite"
+  },
+  "model": "gemini-3.5-flash-lite",
+  "mode": "narrative",
+  "key": "c7e7142750e8bb2b1fe0",
+  "cast_block": null,
+  "prompt_file": "prompts/narrative.txt"
+}

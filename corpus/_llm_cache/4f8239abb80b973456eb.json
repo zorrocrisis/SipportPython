@@ -1,0 +1,14 @@
+{
+  "text": "Life at the New Arrivals colony settled into a routine of construction and resource gathering, with Toni reinforcing steel plates and hauling slate blocks, while Lumi safely stored recovered medicines. Yet, underlying tension persisted; Toni confessed to exhaustion from hauling timber for the gates and experienced an unnerving wave of foreboding while approaching an ancient, dusty wall. \n\nAway from the settlement's daily labor, the wilderness proved unforgiving as a cougar hunted down and killed a local hare. Meanwhile, stored provisions dwindled as rations rotted away. This fragile peace shattered abruptly when the colony was suddenly plunged into a chaotic, multi-sided skirmish, marked by a desperate, airborne exchange of gunfire.",
+  "usage": {
+    "completion_tokens": 138,
+    "prompt_tokens": 982,
+    "total_tokens": 1120,
+    "model": "gemini-3.5-flash-lite"
+  },
+  "model": "gemini-3.5-flash-lite",
+  "mode": "narrative",
+  "key": "4f8239abb80b973456eb",
+  "cast_block": null,
+  "prompt_file": "prompts/narrative.txt"
+}

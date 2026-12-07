@@ -1,0 +1,15 @@
+{
+  "text": "With the colony’s defenses holding firm, daily routines resumed at New Arrivals. As a large cassowary wandered outside, foraging through the local brush and grass, the colonists turned their attention to internal improvements. Stumpy refueled the campfire and cleared away surviving meal rations, while Norbert and Krystal focused on furnishing the quarters, hauling steel and wood to construct a new stool and bed. Elsewhere in the wilderness, a wild panther brought down a rat.",
+  "usage": {
+    "completion_tokens": 92,
+    "prompt_tokens": 1246,
+    "total_tokens": 1338,
+    "model": "gemini-3.5-flash-lite"
+  },
+  "model": "gemini-3.5-flash-lite",
+  "mode": "narrative",
+  "key": "09b562d863bc62e0d862",
+  "cast_block": null,
+  "seconds": 11.62,
+  "prompt_file": "experiments/corpus_prompts/narrative_memory.txt"
+}

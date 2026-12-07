@@ -1,0 +1,23 @@
+Stumpy said 'Norbert, I think I left some supplies over by the workshop.'[x1][V]
+
+Norbert said 'Krystal, I saw a big cassowary just grazing near the trees outside.'[x1][V]
+
+Krystal said 'Stumpy, Norbert won't stop talking about that bird he saw.'[x1][V]
+
+A(n) cassowary consuming area.[x2][NV]
+
+Battle: the panther vs. the monkey[x1][NV]
+
+The monkey was disoriented by the attack.[x1][NV]
+
+A scratch made the monkey crumple.[x1][NV]
+
+A(n) monkey was afflicted with (a) Bitten off (right pinky)[x1][NV]
+
+Norbert refueling campfire.[x1][V]
+
+Stumpy hauling.[x3][V]
+
+A(n) cassowary consuming grass.[x3][NV]
+
+Stumpy hauling berries x20 to Food storage.[x1][V]

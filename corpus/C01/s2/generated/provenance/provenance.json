@@ -1,0 +1,106 @@
+{
+  "SD2x01": {
+    "cited": [
+      1,
+      4,
+      8
+    ],
+    "sources": [
+      "NV._JOB_Timestamp_3377896_Location_(70, 0, 123)_ID_J5192_Actors_Human684_FullInfo_Tackles hauling.",
+      "V._JOB_Timestamp_3429393_Location_(73, 0, 124)_ID_J22239_Actors_Human684_FullInfo_Tackles hauling.",
+      "NV._JOB_Timestamp_3431955_Location_(81, 0, 125)_ID_J23022_Actors_Human684_FullInfo_Tackles wearing flak pants (normal 100%)."
+    ]
+  },
+  "SD2x02": {
+    "cited": [
+      1,
+      4,
+      8
+    ],
+    "sources": [
+      "NV._JOB_Timestamp_3377896_Location_(70, 0, 123)_ID_J5192_Actors_Human684_FullInfo_Tackles hauling.",
+      "V._JOB_Timestamp_3429393_Location_(73, 0, 124)_ID_J22239_Actors_Human684_FullInfo_Tackles hauling.",
+      "NV._JOB_Timestamp_3431955_Location_(81, 0, 125)_ID_J23022_Actors_Human684_FullInfo_Tackles wearing flak pants (normal 100%)."
+    ]
+  },
+  "SD2x03": {
+    "cited": [
+      1,
+      4
+    ],
+    "sources": [
+      "NV._JOB_Timestamp_3377896_Location_(70, 0, 123)_ID_J5192_Actors_Human684_FullInfo_Tackles hauling.",
+      "V._JOB_Timestamp_3429393_Location_(73, 0, 124)_ID_J22239_Actors_Human684_FullInfo_Tackles hauling."
+    ]
+  },
+  "SD2x04": {
+    "cited": [
+      2,
+      9,
+      10
+    ],
+    "sources": [
+      "V._JOB_Timestamp_3378023_Location_(75, 0, 133)_ID_J5555_Actors_Human687_FullInfo_Aabrael hauling wood to wooden wall (building).",
+      "V._JOB_Timestamp_3437831_Location_(75, 0, 140)_ID_J26475_Actors_Human687_FullInfo_Aabrael hauling wood x2 to wooden wall (building).",
+      "V._JOB_Timestamp_3438390_Location_(76, 0, 142)_ID_J26480_Actors_Human687_FullInfo_Aabrael hauling wood to wooden wall (building)."
+    ]
+  },
+  "SD2x05": {
+    "cited": [
+      2,
+      9,
+      10
+    ],
+    "sources": [
+      "V._JOB_Timestamp_3378023_Location_(75, 0, 133)_ID_J5555_Actors_Human687_FullInfo_Aabrael hauling wood to wooden wall (building).",
+      "V._JOB_Timestamp_3437831_Location_(75, 0, 140)_ID_J26475_Actors_Human687_FullInfo_Aabrael hauling wood x2 to wooden wall (building).",
+      "V._JOB_Timestamp_3438390_Location_(76, 0, 142)_ID_J26480_Actors_Human687_FullInfo_Aabrael hauling wood to wooden wall (building)."
+    ]
+  },
+  "SD2x06": {
+    "cited": [
+      2,
+      9,
+      10,
+      12
+    ],
+    "sources": [
+      "V._JOB_Timestamp_3378023_Location_(75, 0, 133)_ID_J5555_Actors_Human687_FullInfo_Aabrael hauling wood to wooden wall (building).",
+      "V._JOB_Timestamp_3437831_Location_(75, 0, 140)_ID_J26475_Actors_Human687_FullInfo_Aabrael hauling wood x2 to wooden wall (building).",
+      "V._JOB_Timestamp_3438390_Location_(76, 0, 142)_ID_J26480_Actors_Human687_FullInfo_Aabrael hauling wood to wooden wall (building).",
+      "NV._JOB_Timestamp_3446341_Location_(80, 0, 124)_ID_J30270_Actors_Human687_FullInfo_Aabrael hauling wood x34 to Stockpile zone 1."
+    ]
+  },
+  "SD2x07": {
+    "cited": [
+      3,
+      5
+    ],
+    "sources": [
+      "V._JOB_Timestamp_3387877_Location_(73, 0, 136)_ID_J10357_Actors_Human690_FullInfo_Solec digging at granite.",
+      "V._JOB_Timestamp_3429527_Location_(73, 0, 135)_ID_J22287_Actors_Human690_FullInfo_Solec digging at granite."
+    ]
+  },
+  "SD2x08": {
+    "cited": [
+      3,
+      5,
+      11
+    ],
+    "sources": [
+      "V._JOB_Timestamp_3387877_Location_(73, 0, 136)_ID_J10357_Actors_Human690_FullInfo_Solec digging at granite.",
+      "V._JOB_Timestamp_3429527_Location_(73, 0, 135)_ID_J22287_Actors_Human690_FullInfo_Solec digging at granite.",
+      "V._ARC_Timestamp_3441616_Location_(69, 0, 137)_ID_L9_Actors_NoSpecifiedActor_FullInfo_We have struck compacted machinery!"
+    ]
+  },
+  "SD2x09": {
+    "cited": [
+      6,
+      7
+    ],
+    "sources": [
+      "V._CL_Timestamp_3430763_Location_(79, 0, 141)_ID_b19_Actors_Human690, Raccoon37216, Raccoon37216_FullInfo_Solec hit the raccoon with a bolt-action rifle bullet.",
+      "V._CL_Timestamp_3430763_Location_(79, 0, 141)_ID_b20_Actors_Human690, Raccoon37216_FullInfo_Gunshot in the body caused the raccoon to die."
+    ]
+  }
+}

@@ -1,0 +1,172 @@
+{
+  "colony": "C03",
+  "session": "S2",
+  "condition": "provenance_memory",
+  "params": {
+    "share": 0.5,
+    "total": 12,
+    "ac_seed": 42,
+    "cc_variant": "nearest",
+    "cc_candidates": "all",
+    "similarity": "ncd",
+    "cast_block": null
+  },
+  "reference_sessions": [
+    "S1"
+  ],
+  "reference_lines": 9,
+  "model": "gemini-3.5-flash-lite",
+  "narrative_prompt": "experiments/corpus_prompts/narrative_memory.txt",
+  "dialogue_prompt": "experiments/corpus_prompts/dialogue_from_narrative_sources_memory.txt",
+  "llm_cache_keys": {
+    "narrative": "3cfe54691e376dc15659",
+    "dialogue": "be70da69dbf106f95d59"
+  },
+  "pool": [
+    {
+      "n": 1,
+      "channel": "AC",
+      "label": "Stumpy refueling campfire.[x1][V]",
+      "id": "J25665"
+    },
+    {
+      "n": 2,
+      "channel": "RC event",
+      "label": "A(n) cassowary consuming bush.[x1][NV]",
+      "id": "J25699"
+    },
+    {
+      "n": 3,
+      "channel": "RC event",
+      "label": "A(n) cassowary consuming grass.[x2][NV]",
+      "id": "J25743"
+    },
+    {
+      "n": 4,
+      "channel": "RC event",
+      "label": "A(n) cassowary consuming area.[x2][NV]",
+      "id": "J25874"
+    },
+    {
+      "n": 5,
+      "channel": "AC",
+      "label": "Stumpy hauling packaged survival meal x3 to Food storage.[x1][V]",
+      "id": "J25943"
+    },
+    {
+      "n": 6,
+      "channel": "AC",
+      "label": "The panther tore the rat with her left claw.[x1][NV]",
+      "id": "b14"
+    },
+    {
+      "n": 7,
+      "channel": "AC",
+      "label": "Scratch in the body caused the rat to die.[x1][NV]",
+      "id": "b15"
+    },
+    {
+      "n": 8,
+      "channel": "AC",
+      "label": "Krystal hauling wood x45 to wooden bed (building).[x1][V]",
+      "id": "J29220"
+    },
+    {
+      "n": 9,
+      "channel": "AC",
+      "label": "Stumpy hauling.[x1][V]",
+      "id": "J31671"
+    },
+    {
+      "n": 10,
+      "channel": "RC event",
+      "label": "Norbert hauling steel x25 to steel stool (building).[x1][V]",
+      "id": "J32837"
+    },
+    {
+      "n": 11,
+      "channel": "RC dialogue",
+      "label": "Norbert said 'Krystal, hauling all this timber and steel for the shelter is wearing me out.'[x1][V]",
+      "id": "SD1x05"
+    },
+    {
+      "n": 12,
+      "channel": "RC dialogue",
+      "label": "Norbert said 'Stumpy, I saw a large bird just wandering around outside the camp earlier.'[x1][V]",
+      "id": "SD1x06"
+    }
+  ],
+  "rc_pairs": [
+    {
+      "dialogue_id": "SD1x06",
+      "event": "A(n) cassowary consuming grass.",
+      "distance": 0.0789
+    },
+    {
+      "dialogue_id": "SD1x05",
+      "event": "Norbert hauling steel x25 to steel stool (building).",
+      "distance": 0.2075
+    },
+    {
+      "dialogue_id": "SD1x06",
+      "event": "A(n) cassowary consuming area.",
+      "distance": 0.2105
+    },
+    {
+      "dialogue_id": "SD1x06",
+      "event": "A(n) cassowary consuming bush.",
+      "distance": 0.2105
+    },
+    {
+      "dialogue_id": "SD1x05",
+      "event": "Norbert hauling wood x45 to wooden bed (building).",
+      "distance": 0.2264
+    },
+    {
+      "dialogue_id": "SD1x06",
+      "event": "A(n) cassowary consuming tall grass.",
+      "distance": 0.2326
+    },
+    {
+      "dialogue_id": "SD1x05",
+      "event": "Norbert hauling steel x75 to cooler (building).",
+      "distance": 0.2778
+    },
+    {
+      "dialogue_id": "SD1x05",
+      "event": "Norbert hauling steel x15 to cooler (building).",
+      "distance": 0.2778
+    },
+    {
+      "dialogue_id": "SD1x06",
+      "event": "A(n) monkey consuming grass.",
+      "distance": 0.2895
+    },
+    {
+      "dialogue_id": "SD1x06",
+      "event": "A(n) chinchilla consuming grass.",
+      "distance": 0.3158
+    },
+    {
+      "dialogue_id": "SD1x06",
+      "event": "A(n) rat consuming grass.",
+      "distance": 0.3158
+    },
+    {
+      "dialogue_id": "SD1x06",
+      "event": "A(n) tortoise consuming grass.",
+      "distance": 0.3158
+    },
+    {
+      "dialogue_id": "SD1x05",
+      "event": "Norbert hauling steel x25 to wind turbine (building).",
+      "distance": 0.3167
+    },
+    {
+      "dialogue_id": "SD1x05",
+      "event": "Krystal hauling wood x45 to wooden bed (building).",
+      "distance": 0.3396
+    }
+  ],
+  "problems": []
+}

@@ -1,0 +1,15 @@
+{
+  "text": "Out in the untamed wilderness beyond the settlement, a panther ambushed a disoriented monkey, felling the creature with a single, brutal scratch. Meanwhile, life at New Arrivals maintained its steady rhythm. Remembering how keeping the campfire burning helped drown out the silence, Norbert diligently refueled the flames and hauled wood to finish the wall torch lamps. \n\nAs Norbert discussed culinary ideas regarding pumpkins with Krystal—who had spent previous days laboring over the colonists' beds—Stumpy secured the food supply by storing freshly gathered berries. Norbert also delivered steel to the blueprint site for a simple research bench, slowly expanding the colony's capabilities.",
+  "usage": {
+    "completion_tokens": 130,
+    "prompt_tokens": 1311,
+    "total_tokens": 1441,
+    "model": "gemini-3.5-flash-lite"
+  },
+  "model": "gemini-3.5-flash-lite",
+  "mode": "narrative",
+  "key": "913deb816b2a4752a524",
+  "cast_block": null,
+  "seconds": 7.28,
+  "prompt_file": "experiments/corpus_prompts/narrative_memory.txt"
+}

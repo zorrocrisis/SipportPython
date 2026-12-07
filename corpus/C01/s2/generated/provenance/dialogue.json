@@ -1,0 +1,149 @@
+[
+  {
+    "colonist": "Carrie 'Tackles' Patterson",
+    "line": "[N], I've been hauling all our salvaged gear and wearing these flak pants.",
+    "reported": "Tackles said she had been hauling all their salvaged gear and wearing those flak pants.",
+    "reply": "At least you are better protected than the rest of us.",
+    "sources": [
+      [
+        1
+      ],
+      [
+        4
+      ],
+      [
+        8
+      ]
+    ]
+  },
+  {
+    "colonist": "Carrie 'Tackles' Patterson",
+    "line": "[N], those surplus flak pants fit decently enough while I lugged the supplies.",
+    "reported": "Tackles said those surplus flak pants fit decently enough while she lugged the supplies.",
+    "reply": "Watch those flames around the fabric, please.",
+    "sources": [
+      [
+        1
+      ],
+      [
+        4
+      ],
+      [
+        8
+      ]
+    ]
+  },
+  {
+    "colonist": "Carrie 'Tackles' Patterson",
+    "line": "[N], I spent my time hauling everything we managed to salvage from the wreckage.",
+    "reported": "Tackles said she spent her time hauling everything they managed to salvage from the wreckage.",
+    "reply": "Your heavy lifting really helped us get started.",
+    "sources": [
+      [
+        1
+      ],
+      [
+        4
+      ]
+    ]
+  },
+  {
+    "colonist": "Andrzej 'Aabrael' Zadlo",
+    "line": "[N], hauling those heavy timber logs for the wooden walls nearly broke my back.",
+    "reported": "Aabrael said hauling those heavy timber logs for the wooden walls nearly broke his back.",
+    "reply": "Try not to strain yourself too much with the next batch.",
+    "sources": [
+      [
+        2
+      ],
+      [
+        9
+      ],
+      [
+        10
+      ]
+    ]
+  },
+  {
+    "colonist": "Andrzej 'Aabrael' Zadlo",
+    "line": "[N], my back is still aching from carrying all that wood to build the walls.",
+    "reported": "Aabrael said his back was still aching from carrying all that wood to build the walls.",
+    "reply": "Maybe you should take a short break to recover.",
+    "sources": [
+      [
+        2
+      ],
+      [
+        9
+      ],
+      [
+        10
+      ]
+    ]
+  },
+  {
+    "colonist": "Andrzej 'Aabrael' Zadlo",
+    "line": "[N], I hauled so much timber today my arms feel like lead.",
+    "reported": "Aabrael said he hauled so much timber today his arms felt like lead.",
+    "reply": "We appreciate the effort, especially with the walls expanding.",
+    "sources": [
+      [
+        2
+      ],
+      [
+        9
+      ],
+      [
+        10
+      ],
+      [
+        12
+      ]
+    ]
+  },
+  {
+    "colonist": "Soleceon 'Solec' Cross",
+    "line": "[N], breaking through this hard granite is going to take forever.",
+    "reported": "Solec said breaking through that hard granite was going to take forever.",
+    "reply": "Just keep chipping away at it when you have the chance.",
+    "sources": [
+      [
+        3
+      ],
+      [
+        5
+      ]
+    ]
+  },
+  {
+    "colonist": "Soleceon 'Solec' Cross",
+    "line": "[N], my pickaxe barely scratched the surface of that stubborn granite today.",
+    "reported": "Solec said his pickaxe barely scratched the surface of that stubborn granite today.",
+    "reply": "At least we found that strange machinery hidden underneath.",
+    "sources": [
+      [
+        3
+      ],
+      [
+        5
+      ],
+      [
+        11
+      ]
+    ]
+  },
+  {
+    "colonist": "Soleceon 'Solec' Cross",
+    "line": "[N], I dropped that wandering raccoon with a single clean rifle shot.",
+    "reported": "Solec said he dropped that wandering raccoon with a single clean rifle shot.",
+    "reply": "That makes a nice change from chewing on raw rations.",
+    "sources": [
+      [
+        6
+      ],
+      [
+        7
+      ]
+    ]
+  }
+]

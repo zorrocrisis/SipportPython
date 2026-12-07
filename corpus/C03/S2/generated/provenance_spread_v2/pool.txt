@@ -1,0 +1,23 @@
+Norbert said 'Krystal, I carried all that steel to the door.'[x1][V]
+
+Norbert said 'Stumpy, I saw a cassowary eating grass out there.'[x1][V]
+
+Stumpy refueling campfire.[x1][V]
+
+A(n) cassowary consuming bush.[x1][NV]
+
+A(n) cassowary consuming grass.[x2][NV]
+
+A(n) cassowary consuming area.[x2][NV]
+
+Stumpy hauling packaged survival meal x3 to Food storage.[x1][V]
+
+The panther tore the rat with her left claw.[x1][NV]
+
+Scratch in the body caused the rat to die.[x1][NV]
+
+Krystal hauling wood x45 to wooden bed (building).[x1][V]
+
+Stumpy hauling.[x1][V]
+
+Norbert hauling steel x25 to steel stool (building).[x1][V]

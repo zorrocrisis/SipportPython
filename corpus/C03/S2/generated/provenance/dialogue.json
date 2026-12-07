@@ -1,0 +1,85 @@
+[
+  {
+    "colonist": "Yoko 'Stumpy' Price",
+    "line": "[N], norbert spent all morning hauling logs to put up these walls.",
+    "reported": "Stumpy said Norbert spent all morning hauling logs to put up these walls.",
+    "reply": "He didn't stop moving once.",
+    "sources": [
+      1
+    ]
+  },
+  {
+    "colonist": "Yoko 'Stumpy' Price",
+    "line": "[N], we need every bit of steel we can get for that door.",
+    "reported": "Stumpy said we need every bit of steel we can get for that door.",
+    "reply": "I'll make sure there's enough set aside for it.",
+    "sources": [
+      2
+    ]
+  },
+  {
+    "colonist": "Yoko 'Stumpy' Price",
+    "line": "[N], I spent the afternoon hauling those survival meals into storage.",
+    "reported": "Stumpy said she spent the afternoon hauling those survival meals into storage.",
+    "reply": "Good, at least our rations are locked down safe now.",
+    "sources": [
+      4
+    ]
+  },
+  {
+    "colonist": "Norbert Moses",
+    "line": "[N], Stumpy, I spent all morning hauling logs to put up these walls.",
+    "reported": "Norbert said Stumpy, I spent all morning hauling logs to put up these walls.",
+    "reply": "I saw you out there working yourself half to death.",
+    "sources": [
+      1
+    ]
+  },
+  {
+    "colonist": "Norbert Moses",
+    "line": "[N], Stumpy, we need every bit of steel we can get for that door.",
+    "reported": "Norbert said Stumpy, we need every bit of steel we can get for that door.",
+    "reply": "I know, I've been guarding the pile myself.",
+    "sources": [
+      2
+    ]
+  },
+  {
+    "colonist": "Norbert Moses",
+    "line": "[N], I hauled enough steel to finish the new cooler today.",
+    "reported": "Norbert said he hauled enough steel to finish the new cooler today.",
+    "reply": "That's a huge relief for keeping the meat fresh.",
+    "sources": [
+      10,
+      11
+    ]
+  },
+  {
+    "colonist": "Krystal Iseart",
+    "line": "[N], I spent hours hauling wood just to finish the beds.",
+    "reported": "Krystal said she spent hours hauling wood just to finish the beds.",
+    "reply": "My back is still aching just watching you do that.",
+    "sources": [
+      7
+    ]
+  },
+  {
+    "colonist": "Krystal Iseart",
+    "line": "[N], Norbert kept hauling steel over for the stool and the cooler.",
+    "reported": "Krystal said Norbert kept hauling steel over for the stool and the cooler.",
+    "reply": "He's been non-stop since the sun came up.",
+    "sources": [
+      9,
+      10
+    ]
+  },
+  {
+    "colonist": "Krystal Iseart",
+    "line": "[N], those logs Norbert brought in really helped get the walls built.",
+    "reported": "Krystal said those logs Norbert brought in really helped get the walls built.",
+    "reply": "At least we have some proper shelter around here now.",
+    "sources": [
+      1
+    ]
+  }
+]

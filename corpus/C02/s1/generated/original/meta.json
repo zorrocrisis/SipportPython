@@ -1,0 +1,99 @@
+{
+  "colony": "C02",
+  "session": "s1",
+  "condition": "original",
+  "params": {
+    "share": 0.5,
+    "total": 12,
+    "ac_seed": 42,
+    "cc_variant": "nearest",
+    "cc_candidates": "all",
+    "similarity": "ncd",
+    "cast_block": null
+  },
+  "reference_sessions": [],
+  "reference_lines": 0,
+  "model": "gemini-3.5-flash-lite",
+  "narrative_prompt": "prompts/narrative.txt",
+  "dialogue_prompt": "experiments/corpus_prompts/dialogue_from_narrative_sources.txt",
+  "llm_cache_keys": {
+    "narrative": "0407f6033266418669ce",
+    "dialogue": "82b47ab7d7f88846f5b8"
+  },
+  "pool": [
+    {
+      "n": 1,
+      "channel": "AC",
+      "label": "The three of you awake in your cryptosleep sarcophagi to the sound of sirens and ripping metal. You barely get to the escape pods before the ship is torn apart. Some time later, you land on this unknown rimworld. As pieces of the shredded starship fall around you, you start making plans to survive.[x1][V]",
+      "id": "L0"
+    },
+    {
+      "n": 2,
+      "channel": "AC",
+      "label": "Toni hauling wood x7 to wall (blueprint).[x1][V]",
+      "id": "J4333"
+    },
+    {
+      "n": 3,
+      "channel": "AC",
+      "label": "Battle: New Arrivals vs Pact of Xodoalo[x1][NV]",
+      "id": "B0"
+    },
+    {
+      "n": 4,
+      "channel": "AC",
+      "label": "Lucky shot at Gallo.[x1][V]",
+      "id": "b11"
+    },
+    {
+      "n": 5,
+      "channel": "AC",
+      "label": "Lumi jolted aside at the last instant, Gallo's shortbow arrow flying high into the air.[x1][V]",
+      "id": "b19"
+    },
+    {
+      "n": 6,
+      "channel": "AC",
+      "label": "Crow stumbled around blearily.[x1][V]",
+      "id": "b33"
+    },
+    {
+      "n": 7,
+      "channel": "AC",
+      "label": "A(n) rat consuming pincushion cactus.[x1][NV]",
+      "id": "J5507"
+    },
+    {
+      "n": 8,
+      "channel": "AC",
+      "label": "Lumi aimed and fired at Crow.[x1][V]",
+      "id": "b42"
+    },
+    {
+      "n": 9,
+      "channel": "AC",
+      "label": "Lumi stripping Gallo, Weaver (dead).[x1][NV]",
+      "id": "J5973"
+    },
+    {
+      "n": 10,
+      "channel": "AC",
+      "label": "Lucky relaxing socially.[x1][V]",
+      "id": "J9852"
+    },
+    {
+      "n": 11,
+      "channel": "AC",
+      "label": "Lucky tried to woo Lumi by jokingly poking at her friends. Lumi responded well and is now Lucky's lover.[x1][V]",
+      "id": "S53"
+    },
+    {
+      "n": 12,
+      "channel": "AC",
+      "label": "Blood loss caused Crow to die.[x1][V]",
+      "id": "b61"
+    }
+  ],
+  "rc_pairs": [],
+  "problems": []
+}

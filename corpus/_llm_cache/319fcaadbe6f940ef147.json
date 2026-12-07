@@ -1,0 +1,15 @@
+{
+  "text": "Awakening to the screaming sirens and shredding metal of a dying starship, Yoko 'Stumpy' Price, Norbert Moses, and Krystal Iseart fled in escape pods to an unknown rimworld. Amid falling debris, Krystal armed herself with a bolt-action rifle, while Norbert began construction, hauling wood and steel for the fledgling shelter. \n\nAs the colonists dug into the strange terrain, they struck a valuable vein of compacted steel. When a cassowary downed Clover nearby, Krystal quickly rescued the animal. Later, Norbert attempted to playfully flirt with Stumpy by teasing her facial hair, though she brushed the advance aside.",
+  "usage": {
+    "completion_tokens": 132,
+    "prompt_tokens": 1189,
+    "total_tokens": 1321,
+    "model": "gemini-3.5-flash-lite"
+  },
+  "model": "gemini-3.5-flash-lite",
+  "mode": "narrative",
+  "key": "319fcaadbe6f940ef147",
+  "cast_block": null,
+  "seconds": 3.39,
+  "prompt_file": "experiments/corpus_prompts/narrative_memory.txt"
+}

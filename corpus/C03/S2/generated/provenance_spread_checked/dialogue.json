@@ -1,0 +1,89 @@
+[
+  {
+    "colonist": "Yoko 'Stumpy' Price",
+    "line": "[N], I finally got all those survival meals stored away before the damp got to them.",
+    "reported": "Stumpy said she finally got all those survival meals stored away before the damp got to them.",
+    "reply": "Good, we can't afford to lose any more rations to the weather.",
+    "sources": [
+      3
+    ]
+  },
+  {
+    "colonist": "Yoko 'Stumpy' Price",
+    "line": "[N], I kept the campfire going all day so we'd have a dry place to sit.",
+    "reported": "Stumpy said she kept the campfire going all day so we'd have a dry place to sit.",
+    "reply": "It's been a lifesaver with the cold drafting through the caves.",
+    "sources": [
+      2
+    ]
+  },
+  {
+    "colonist": "Yoko 'Stumpy' Price",
+    "line": "[N], my arms are dead from hauling crates back and forth across the compound.",
+    "reported": "Stumpy said her arms were dead from hauling crates back and forth across the compound.",
+    "reply": "Take a break, you've done enough heavy lifting for one day.",
+    "sources": [
+      7
+    ]
+  },
+  {
+    "colonist": "Norbert Moses",
+    "line": "[N], those perimeter walls are finally solid enough to keep out whatever's prowling out there.",
+    "reported": "Norbert said those perimeter walls were finally solid enough to keep out whatever's prowling out there.",
+    "reply": "Thank goodness, I heard something heavy moving around the brush last night.",
+    "sources": [
+      1
+    ]
+  },
+  {
+    "colonist": "Norbert Moses",
+    "line": "[N], the new wind turbine is up and spinning, so we've got steady power for the cooler now.",
+    "reported": "Norbert said the new wind turbine was up and spinning, so we've got steady power for the cooler now.",
+    "reply": "That'll keep the meat fresh a lot longer.",
+    "sources": [
+      9,
+      10,
+      11
+    ]
+  },
+  {
+    "colonist": "Norbert Moses",
+    "line": "[N], I dropped off another batch of steel by the workbench for the stools.",
+    "reported": "Norbert said he dropped off another batch of steel by the workbench for the stools.",
+    "reply": "I'll start welding those together after I finish these frames.",
+    "sources": [
+      8
+    ]
+  },
+  {
+    "colonist": "Krystal Iseart",
+    "line": "[N], I dragged enough timber over for us to finally finish building those beds.",
+    "reported": "Krystal said she dragged enough timber over for us to finally finish building those beds.",
+    "reply": "About time, sleeping on the floor was wrecking my back.",
+    "sources": [
+      6,
+      12
+    ]
+  },
+  {
+    "colonist": "Krystal Iseart",
+    "line": "[N], did you hear that awful squealing from the brush earlier? Sounded like a predator got something.",
+    "reported": "Krystal asked if I heard that awful squealing from the brush earlier, saying it sounded like a predator got something.",
+    "reply": "Yeah, nature doesn't pull any punches out in these woods.",
+    "sources": [
+      4,
+      5
+    ]
+  },
+  {
+    "colonist": "Krystal Iseart",
+    "line": "[N], Norbert hauled so much steel today his back is probably screaming.",
+    "reported": "Krystal said Norbert hauled so much steel today his back was probably screaming.",
+    "reply": "He never knows when to quit once he gets started on a project.",
+    "sources": [
+      8,
+      9,
+      10
+    ]
+  }
+]

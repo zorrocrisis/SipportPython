@@ -1,0 +1,14 @@
+{
+  "text": "As the survivors of New Arrivals grappled with the lingering trauma of their crash landing and a brutal unexpected raid, tensions and bonds shifted within the fragile camp. Toni found herself a sounding board for her traumatized peers: Lucky reflected on his narrow escapes and his budding romance with Lumi, while Lumi recounted the grim necessity of stripping fallen raiders and a close brush with a fatal arrow. Amidst the lingering paranoia of the frontier, daily routines ground on unseen. In the brush just beyond the settlement's perimeter, a cougar swiftly hunted down a rat, mirroring the lethal natural order. Back inside the walls, Lumi secured vital medicine supplies, later casually chatting with Toni about roulette as Lucky's loyal pet, Baccarat, trailed his every step.",
+  "usage": {
+    "completion_tokens": 150,
+    "prompt_tokens": 959,
+    "total_tokens": 1109,
+    "model": "gemini-3.5-flash-lite"
+  },
+  "model": "gemini-3.5-flash-lite",
+  "mode": "narrative",
+  "key": "7046357b6f632b8541c3",
+  "cast_block": null,
+  "prompt_file": "prompts/narrative.txt"
+}

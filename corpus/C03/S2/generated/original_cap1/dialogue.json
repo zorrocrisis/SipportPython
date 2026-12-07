@@ -1,0 +1,84 @@
+[
+  {
+    "colonist": "Yoko 'Stumpy' Price",
+    "line": "[N], that loud crash in the middle of the night scared the life out of me.",
+    "reported": "Stumpy said That loud crash in the middle of the night scared the life out of me.",
+    "reply": "It woke everyone up instantly.",
+    "sources": [
+      1
+    ]
+  },
+  {
+    "colonist": "Yoko 'Stumpy' Price",
+    "line": "[N], talking with Norbert about the ones we lost made me feel a bit better.",
+    "reported": "Stumpy said Talking with Norbert about the ones we lost made me feel a bit better.",
+    "reply": "Shared grief helps us bear the weight.",
+    "sources": [
+      9
+    ]
+  },
+  {
+    "colonist": "Yoko 'Stumpy' Price",
+    "line": "[N], I kept the fire going and tucked away those rations so we're set for now.",
+    "reported": "Stumpy said I kept the fire going and tucked away those rations so we're set for now.",
+    "reply": "Good work, we need that warmth and food.",
+    "sources": [
+      4,
+      5
+    ]
+  },
+  {
+    "colonist": "Norbert Moses",
+    "line": "[N], that sudden crash had me on edge before I even got my boots on.",
+    "reported": "Norbert said That sudden crash had me on edge before I even got my boots on.",
+    "reply": "I thought something was breaking right into our camp.",
+    "sources": [
+      1
+    ]
+  },
+  {
+    "colonist": "Norbert Moses",
+    "line": "[N], Stumpy and I talked about the folks we lost back home while we worked.",
+    "reported": "Norbert said Stumpy and I talked about the folks we lost back home while we worked.",
+    "reply": "It's hard losing people, but talking about it helps.",
+    "sources": [
+      9
+    ]
+  },
+  {
+    "colonist": "Norbert Moses",
+    "line": "[N], Krystal was telling me how much she misses a proper comfortable bed.",
+    "reported": "Norbert said Krystal was telling me how much she misses a proper comfortable bed.",
+    "reply": "She's working hard on those wooden frames right now.",
+    "sources": [
+      12
+    ]
+  },
+  {
+    "colonist": "Krystal Iseart",
+    "line": "[N], that poor little bird out there in the brush didn't stand a chance.",
+    "reported": "Krystal said That poor little bird out there in the brush didn't stand a chance.",
+    "reply": "Nature out here is completely unforgiving.",
+    "sources": [
+      3
+    ]
+  },
+  {
+    "colonist": "Krystal Iseart",
+    "line": "[N], I hauled enough wood to finally get these sleeping frames put together.",
+    "reported": "Krystal said I hauled enough wood to finally get these sleeping frames put together.",
+    "reply": "Thank goodness, my back is killing me.",
+    "sources": [
+      8
+    ]
+  },
+  {
+    "colonist": "Krystal Iseart",
+    "line": "[N], Stumpy and I had a real deep talk about living out here without modern comforts.",
+    "reported": "Krystal said Stumpy and I had a real deep talk about living out here without modern comforts.",
+    "reply": "Adapting to the wilderness changes your perspective entirely.",
+    "sources": [
+      11
+    ]
+  }
+]

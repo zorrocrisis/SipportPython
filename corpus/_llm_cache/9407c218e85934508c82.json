@@ -1,0 +1,15 @@
+{
+  "text": "As Stumpy's earlier warnings about heavy movements in the brush suggested, wildlife remained active around New Arrivals. Cassowaries roamed nearby, steadily consuming the surrounding grass, alocasia, and brush. \n\nAmidst the foraging wildlife, a violent struggle broke out nearby when a panther ambushed a monkey. The predator easily overpowered its prey, leaving the monkey severely wounded and disoriented from a vicious scratch that caused it to crumple with a bitten-off pinky. \n\nMeanwhile, daily routines at the colony continued uninterrupted. Norbert tended to the campfire, refueling it, while Stumpy hauled twenty berries into the safety of the food storage.",
+  "usage": {
+    "completion_tokens": 132,
+    "prompt_tokens": 1360,
+    "total_tokens": 1492,
+    "model": "gemini-3.5-flash-lite"
+  },
+  "model": "gemini-3.5-flash-lite",
+  "mode": "narrative",
+  "key": "9407c218e85934508c82",
+  "cast_block": null,
+  "seconds": 37.79,
+  "prompt_file": "experiments/corpus_prompts/narrative_memory.txt"
+}

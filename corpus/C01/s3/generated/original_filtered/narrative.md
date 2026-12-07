@@ -1,0 +1,3 @@
+Life at New Arrivals settled into a fragile routine as colonists prepped their defenses. Andrzej Zadlo labored tirelessly, hauling logs for perimeter walls and fueling torches, though the blaring security sirens left him visibly shaken. Tensions flared when Andrzej slandered Carrie Patterson’s hardiness, compounding the strain within the compound. 
+
+The psychological pressure proved too much for Carrie. Yielding to her pyromaniacal impulses, she embarked on an erratic fire-starting spree across the settlement. Amidst the internal chaos, a trading delegation from Lebum arrived off-screen, offering supplies. Meanwhile, Soleceon Cross remained a steady, if detached, presence—potting shots at local wildlife and sharing casual banter with his troubled peers.

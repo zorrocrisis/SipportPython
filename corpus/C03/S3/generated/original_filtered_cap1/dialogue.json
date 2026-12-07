@@ -1,0 +1,116 @@
+[
+  {
+    "colonist": "Yoko 'Stumpy' Price",
+    "line": "[N], that loud crash in the night really startled me awake.",
+    "reported": "Stumpy said that loud crash in the night really startled her awake.",
+    "reply": "It woke me up too, sounded like it came from the edge of the woods.",
+    "sources": [
+      [
+        1
+      ]
+    ]
+  },
+  {
+    "colonist": "Yoko 'Stumpy' Price",
+    "line": "[N], Norbert and I were just talking about breakfast and his beard before I hauled these berries in.",
+    "reported": "Stumpy said Norbert and she were just talking about breakfast and his beard before she hauled those berries in.",
+    "reply": "You'd better get those stored before the heat gets to them.",
+    "sources": [
+      [
+        10
+      ],
+      [
+        11
+      ],
+      [
+        12
+      ]
+    ]
+  },
+  {
+    "colonist": "Yoko 'Stumpy' Price",
+    "line": "[N], I hope nothing out in those dark caves is making all that noise.",
+    "reported": "Stumpy said she hoped nothing out in those dark caves was making all that noise.",
+    "reply": "Just keep close to the base and we will be fine.",
+    "sources": [
+      [
+        1
+      ],
+      [
+        3
+      ]
+    ]
+  },
+  {
+    "colonist": "Norbert Moses",
+    "line": "[N], Krystal, that sudden crash woke us all up right at the start of the night.",
+    "reported": "Norbert said Krystal, that sudden crash woke them all up right at the start of the night.",
+    "reply": "I heard it too, sounded nasty out there in the dark.",
+    "sources": [
+      [
+        3
+      ]
+    ]
+  },
+  {
+    "colonist": "Norbert Moses",
+    "line": "[N], I was glad to share a quiet moment with Stumpy and talk about our pasts.",
+    "reported": "Norbert said he was glad to share a quiet moment with Stumpy and talk about their pasts.",
+    "reply": "It's good to catch our breath after being jolted awake like that.",
+    "sources": [
+      [
+        2
+      ]
+    ]
+  },
+  {
+    "colonist": "Norbert Moses",
+    "line": "[N], I need to keep this campfire burning now that morning has finally broken.",
+    "reported": "Norbert said he needed to keep that campfire burning now that morning had finally broken.",
+    "reply": "Thanks for keeping the warmth going.",
+    "sources": [
+      [
+        9
+      ]
+    ]
+  },
+  {
+    "colonist": "Krystal Iseart",
+    "line": "[N], Crimson came right up and rubbed his nose against my hand this morning.",
+    "reported": "Krystal said Crimson came right up and rubbed his nose against her hand that morning.",
+    "reply": "He's always been a loyal companion to you.",
+    "sources": [
+      [
+        8
+      ]
+    ]
+  },
+  {
+    "colonist": "Krystal Iseart",
+    "line": "[N], that noise last night disrupted everyone's sleep for no good reason.",
+    "reported": "Krystal said that noise last night disrupted everyone's sleep for no good reason.",
+    "reply": "At least the morning is quiet enough so far.",
+    "sources": [
+      [
+        1
+      ],
+      [
+        3
+      ]
+    ]
+  },
+  {
+    "colonist": "Krystal Iseart",
+    "line": "[N], I don't care about their morning chats, I just want some peace around here.",
+    "reported": "Krystal said she didn't care about their morning chats, she just wanted some peace around here.",
+    "reply": "Just ignore them and focus on your chores.",
+    "sources": [
+      [
+        10
+      ],
+      [
+        12
+      ]
+    ]
+  }
+]

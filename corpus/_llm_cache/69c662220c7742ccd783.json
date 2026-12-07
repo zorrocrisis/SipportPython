@@ -1,0 +1,13 @@
+{
+  "text": "Life at New Arrivals settled into a quiet rhythm as the colonists coped with past griefs. Shared memories brought Stumpy and Norbert closer together, while Krystal sought comfort in ordinary domestic routines, discussing home comforts and cooking with pumpkins. Outside the safety of the camp, the wilderness remained indifferent and harsh, evidenced by an unseen predator violently striking down a monkey in the brush. Undeterred by the dangers lurking just beyond their perimeter, the colonists focused on survival: Norbert tended the crackling campfire against the encroaching chill, and Stumpy diligently hauled harvested berries into food storage.",
+  "usage": {
+    "completion_tokens": 116,
+    "prompt_tokens": 999,
+    "total_tokens": 1115,
+    "model": "gemini-3.5-flash-lite"
+  },
+  "model": "gemini-3.5-flash-lite",
+  "mode": "narrative",
+  "key": "69c662220c7742ccd783",
+  "prompt_file": "prompts/narrative.txt"
+}

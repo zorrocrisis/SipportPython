@@ -1,0 +1,109 @@
+[
+  {
+    "colonist": "Yoko 'Stumpy' Price",
+    "line": "[N], my legs are aching from hauling all those berries into storage today.",
+    "reported": "Stumpy said her legs were aching from hauling all those berries into storage today.",
+    "reply": "You should sit down and rest a bit.",
+    "sources": [
+      12
+    ]
+  },
+  {
+    "colonist": "Yoko 'Stumpy' Price",
+    "line": "[N], I finally got the workshop cleaned up like I wanted.",
+    "reported": "Stumpy said she finally got the workshop cleaned up like she wanted.",
+    "reply": "Good, it was getting too cluttered in there.",
+    "sources": [
+      1
+    ]
+  },
+  {
+    "colonist": "Yoko 'Stumpy' Price",
+    "line": "[N], I heard some strange noises coming from the deep woods earlier.",
+    "reported": "Stumpy said she heard some strange noises coming from the deep woods earlier.",
+    "reply": "Probably just some wild animals fighting over territory.",
+    "sources": [
+      5
+    ]
+  },
+  {
+    "colonist": "Norbert Moses",
+    "line": "[N], that big cassowary is still hanging around the treeline.",
+    "reported": "Norbert said that big cassowary was still hanging around the treeline.",
+    "reply": "Just keep your distance from it.",
+    "sources": [
+      2
+    ]
+  },
+  {
+    "colonist": "Norbert Moses",
+    "line": "[N], I need to gather more wood to keep these campfires burning.",
+    "reported": "Norbert said he needed to gather more wood to keep those campfires burning.",
+    "reply": "There's some dry branches near the storage.",
+    "sources": [
+      9
+    ]
+  },
+  {
+    "colonist": "Norbert Moses",
+    "line": "[N], something fierce definitely went down out there in the wilderness.",
+    "reported": "Norbert said something fierce definitely went down out there in the wilderness.",
+    "reply": "It's a dangerous world out past our camp.",
+    "sources": [
+      5
+    ]
+  },
+  {
+    "colonist": "Krystal Iseart",
+    "line": "[N], Norbert needs to stop gawking at birds and help with the chores.",
+    "reported": "Krystal said Norbert needed to stop gawking at birds and help with the chores.",
+    "reply": "He gets easily distracted by the local wildlife.",
+    "sources": [
+      2,
+      3
+    ]
+  },
+  {
+    "colonist": "Krystal Iseart",
+    "line": "[N], did you hear that awful squeal from the forest earlier?",
+    "reported": "Krystal asked if I heard that awful squeal from the forest earlier.",
+    "reply": "I did, and I'd rather not think about what caused it.",
+    "sources": [
+      5
+    ]
+  },
+  {
+    "colonist": "Krystal Iseart",
+    "line": "[N], the food stores are filling up nicely with those berries Stumpy brought in.",
+    "reported": "Krystal said the food stores were filling up nicely with those berries Stumpy brought in.",
+    "reply": "At least our supplies are holding steady.",
+    "sources": [
+      12
+    ]
+  },
+  {
+    "colonist": "Allison 'Clover' Thompson",
+    "line": "[N], I am staying inside today because of my chest.",
+    "reported": "Clover said she was staying inside today because of her chest.",
+    "reply": "Take it easy and stay warm.",
+    "sources": []
+  },
+  {
+    "colonist": "Allison 'Clover' Thompson",
+    "line": "[N], I thought I heard something getting hunted out in the brush.",
+    "reported": "Clover said she thought she heard something getting hunted out in the brush.",
+    "reply": "It's better not to go looking for trouble out there.",
+    "sources": [
+      5
+    ]
+  },
+  {
+    "colonist": "Allison 'Clover' Thompson",
+    "line": "[N], is Norbert actually going to finish tending that fire?",
+    "reported": "Clover asked if Norbert was actually going to finish tending that fire.",
+    "reply": "He's on his way back with more fuel now.",
+    "sources": [
+      9
+    ]
+  }
+]

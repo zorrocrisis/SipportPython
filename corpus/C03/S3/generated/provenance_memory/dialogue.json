@@ -1,0 +1,117 @@
+[
+  {
+    "colonist": "Yoko 'Stumpy' Price",
+    "line": "[N], my arms are still killing me from lugging all those berries.",
+    "reported": "Stumpy said her arms were still killing her from lugging all those berries.",
+    "reply": "You should rest them while the fire is warm.",
+    "sources": [
+      7,
+      9
+    ]
+  },
+  {
+    "colonist": "Yoko 'Stumpy' Price",
+    "line": "[N], did you hear that terrible noise out in the brush earlier?",
+    "reported": "Stumpy said she wondered if anyone heard that terrible noise out in the brush earlier.",
+    "reply": "I heard something, but I stayed close to the camp.",
+    "sources": [
+      2
+    ]
+  },
+  {
+    "colonist": "Yoko 'Stumpy' Price",
+    "line": "[N], I am finally done hauling for today.",
+    "reported": "Stumpy said she was finally done hauling for today.",
+    "reply": "Thank goodness, take a seat by the fire.",
+    "sources": [
+      7,
+      9
+    ]
+  },
+  {
+    "colonist": "Norbert Moses",
+    "line": "[N], I tossed some more wood on the fire so it stays bright tonight.",
+    "reported": "Norbert said he tossed some more wood on the fire so it stayed bright tonight.",
+    "reply": "It looks much warmer now.",
+    "sources": [
+      6
+    ]
+  },
+  {
+    "colonist": "Norbert Moses",
+    "line": "[N], that bird is still hanging around the edge of our camp.",
+    "reported": "Norbert said that bird was still hanging around the edge of their camp.",
+    "reply": "Just leave it alone and it should wander off.",
+    "sources": [
+      1,
+      8
+    ]
+  },
+  {
+    "colonist": "Norbert Moses",
+    "line": "[N], something fierce definitely went down out there in the trees.",
+    "reported": "Norbert said something fierce definitely went down out there in the trees.",
+    "reply": "Better keep our weapons close just in case.",
+    "sources": [
+      2,
+      3
+    ]
+  },
+  {
+    "colonist": "Krystal Iseart",
+    "line": "[N], that cassowary has been grazing near us for a while now.",
+    "reported": "Krystal said that cassowary had been grazing near them for a while now.",
+    "reply": "At least it isn't bothering anyone.",
+    "sources": [
+      1,
+      8
+    ]
+  },
+  {
+    "colonist": "Krystal Iseart",
+    "line": "[N], something brutal happened out in the wilderness just now.",
+    "reported": "Krystal said something brutal happened out in the wilderness just now.",
+    "reply": "I heard the commotion, it sounded nasty.",
+    "sources": [
+      2,
+      4,
+      5
+    ]
+  },
+  {
+    "colonist": "Krystal Iseart",
+    "line": "[N], I need someone to help me check the perimeter soon.",
+    "reported": "Krystal said she needed someone to help her check the perimeter soon.",
+    "reply": "I can go with you once I finish tending the hearth.",
+    "sources": [
+      1
+    ]
+  },
+  {
+    "colonist": "Allison 'Clover' Thompson",
+    "line": "[N], the fire feels nice and cozy tonight.",
+    "reported": "Clover said the fire felt nice and cozy tonight.",
+    "reply": "It keeps the chill away from us.",
+    "sources": [
+      6
+    ]
+  },
+  {
+    "colonist": "Allison 'Clover' Thompson",
+    "line": "[N], I heard a strange noise outside and it scared me.",
+    "reported": "Clover said she heard a strange noise outside and it scared her.",
+    "reply": "Don't worry, we are safe inside the camp.",
+    "sources": [
+      2
+    ]
+  },
+  {
+    "colonist": "Allison 'Clover' Thompson",
+    "line": "[N], I saw the big bird eating grass earlier today.",
+    "reported": "Clover said she saw the big bird eating grass earlier today.",
+    "reply": "It's been out there all day long.",
+    "sources": [
+      8
+    ]
+  }
+]

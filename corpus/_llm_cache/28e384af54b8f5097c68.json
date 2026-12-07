@@ -1,0 +1,15 @@
+{
+  "text": "Out in the wilderness beyond the camp, a panther brutally ambushed and brought down a monkey. Within the safety of New Arrivals, life continued at a steady pace. Crimson offered a gentle nudge of affection to Krystal's hand, echoing quiet days past when the dangers of the wild were discussed. Norbert refueled the campfire and chatted with Krystal about cooking with pumpkins, while Stumpy hauled a fresh supply of berries into food storage.",
+  "usage": {
+    "completion_tokens": 89,
+    "prompt_tokens": 1372,
+    "total_tokens": 1461,
+    "model": "gemini-3.5-flash-lite"
+  },
+  "model": "gemini-3.5-flash-lite",
+  "mode": "narrative",
+  "key": "28e384af54b8f5097c68",
+  "cast_block": null,
+  "seconds": 7.4,
+  "prompt_file": "experiments/corpus_prompts/narrative_memory.txt"
+}

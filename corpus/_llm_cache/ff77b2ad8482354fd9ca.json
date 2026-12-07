@@ -1,0 +1,15 @@
+{
+  "text": "[\n  {\n    \"colonist\": \"Yoko 'Stumpy' Price\",\n    \"line\": \"[N], that old ship alarm still rings in my ears.\",\n    \"reported\": \"Stumpy said that old ship alarm still rings in her ears.\",\n    \"reply\": \"Mine too, but we are safe on the ground now.\",\n    \"sources\": [1]\n  },\n  {\n    \"colonist\": \"Yoko 'Stumpy' Price\",\n    \"line\": \"[N], I found some good machinery down in the rock.\",\n    \"reported\": \"Stumpy said she found some good machinery down in the rock.\",\n    \"reply\": \"That will help us build up our supplies.\",\n    \"sources\": [9]\n  },\n  {\n    \"colonist\": \"Yoko 'Stumpy' Price\",\n    \"line\": \"[N], we hit a solid vein of steel in the wall.\",\n    \"reported\": \"Stumpy said they hit a solid vein of steel in the wall.\",\n    \"reply\": \"Good, we need every bit we can get.\",\n    \"sources\": [6]\n  },\n  {\n    \"colonist\": \"Norbert Moses\",\n    \"line\": \"[N], I brought the wood over for the wall.\",\n    \"reported\": \"Norbert said he brought the wood over for the wall.\",\n    \"reply\": \"Thanks, keep stacking it by the frame.\",\n    \"sources\": [4]\n  },\n  {\n    \"colonist\": \"Norbert Moses\",\n    \"line\": \"[N], I carried all that steel to the door.\",\n    \"reported\": \"Norbert said he carried all that steel to the door.\",\n    \"reply\": \"That secures the entrance nicely.\",\n    \"sources\": [7]\n  },\n  {\n    \"colonist\": \"Norbert Moses\",\n    \"line\": \"[N], I saw a cassowary eating grass out there.\",\n    \"reported\": \"Norbert said he saw a cassowary eating grass out there.\",\n    \"reply\": \"Just leave it alone unless it causes trouble.\",\n    \"sources\": [5]\n  },\n  {\n    \"colonist\": \"Krystal Iseart\",\n    \"line\": \"[N], this rifle feels heavy, but I will keep it ready.\",\n    \"reported\": \"Krystal said that rifle feels heavy, but she would keep it ready.\",\n    \"reply\": \"Hold onto it tightly, we cannot trust this place.\",\n    \"sources\": [3]\n  },\n  {\n    \"colonist\": \"Krystal Iseart\",\n    \"line\": \"[N], I went out and carried that hurt creature back inside.\",\n    \"reported\": \"Krystal said she went out and carried that hurt creature back inside.\",\n    \"reply\": \"It was kind of you to save it.\",\n    \"sources\": [10]\n  },\n  {\n    \"colonist\": \"Krystal Iseart\",\n    \"line\": \"[N], did you hear about Norbert trying to flirt with Stumpy?\",\n    \"reported\": \"Krystal asked if I heard about Norbert trying to flirt with Stumpy.\",\n    \"reply\": \"Yes, and it went over about as well as expected.\",\n    \"sources\": [11]\n  }\n]",
+  "usage": {
+    "completion_tokens": 732,
+    "prompt_tokens": 1809,
+    "total_tokens": 2541,
+    "model": "gemini-3.5-flash-lite"
+  },
+  "model": "gemini-3.5-flash-lite",
+  "mode": "dialogue_from_narrative",
+  "key": "ff77b2ad8482354fd9ca",
+  "cast_block": null,
+  "seconds": 15.46,
+  "prompt_file": "experiments/corpus_prompts/dialogue_from_narrative_sources_spread_v2.txt"
+}

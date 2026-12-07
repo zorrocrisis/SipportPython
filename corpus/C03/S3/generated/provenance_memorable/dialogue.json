@@ -1,0 +1,88 @@
+[
+  {
+    "colonist": "Yoko 'Stumpy' Price",
+    "line": "[N], krystal wouldn't let up about norbert whining while we were hauling those logs.",
+    "reported": "Stumpy said Krystal wouldn't let up about Norbert whining while they were hauling those logs.",
+    "reply": "Some people just don't know how to keep their opinions to themselves.",
+    "sources": [
+      1,
+      4
+    ]
+  },
+  {
+    "colonist": "Yoko 'Stumpy' Price",
+    "line": "[N], my back is still sore from helping move all that heavy lumber for the new walls.",
+    "reported": "Stumpy said her back was still sore from helping move all that heavy lumber for the new walls.",
+    "reply": "You should rest a bit instead of pushing yourself too hard.",
+    "sources": [
+      1,
+      5
+    ]
+  },
+  {
+    "colonist": "Yoko 'Stumpy' Price",
+    "line": "[N], storing those berries took forever after finishing the supply run.",
+    "reported": "Stumpy said storing those berries took forever after finishing the supply run.",
+    "reply": "At least we have enough food tucked away now.",
+    "sources": [
+      12
+    ]
+  },
+  {
+    "colonist": "Norbert Moses",
+    "line": "[N], hauling those heavy steel doors through all that falling debris damn near broke me.",
+    "reported": "Norbert said hauling those heavy steel doors through all that falling debris damn near broke him.",
+    "reply": "It was a messy job, but the fortification needed to go up.",
+    "sources": [
+      2,
+      3
+    ]
+  },
+  {
+    "colonist": "Norbert Moses",
+    "line": "[N], my back still aches from carrying all that lumber for the walls.",
+    "reported": "Norbert said his back still aches from carrying all that lumber for the walls.",
+    "reply": "Stop complaining about it, everyone had to pull their weight.",
+    "sources": [
+      2,
+      5
+    ]
+  },
+  {
+    "colonist": "Norbert Moses",
+    "line": "[N], I spent half the evening just stoking the campfire to keep us warm.",
+    "reported": "Norbert said he spent half the evening just stoking the campfire to keep them warm.",
+    "reply": "The fire kept the chill away while we ate.",
+    "sources": [
+      10
+    ]
+  },
+  {
+    "colonist": "Krystal Iseart",
+    "line": "[N], norbert did nothing but whine about his back the whole time we were building.",
+    "reported": "Krystal said Norbert did nothing but whine about his back the whole time they were building.",
+    "reply": "He was just working harder than his body could handle.",
+    "sources": [
+      3,
+      4
+    ]
+  },
+  {
+    "colonist": "Krystal Iseart",
+    "line": "[N], hauling all that lumber was tough on everyone, not just him.",
+    "reported": "Krystal said hauling all that lumber was tough on everyone, not just him.",
+    "reply": "True, but some people handle the strain better than others.",
+    "sources": [
+      5
+    ]
+  },
+  {
+    "colonist": "Krystal Iseart",
+    "line": "[N], those heavy steel doors were a nightmare to get up with all that debris.",
+    "reported": "Krystal said those heavy steel doors were a nightmare to get up with all that debris.",
+    "reply": "At least they are firmly in place now.",
+    "sources": [
+      3
+    ]
+  }
+]

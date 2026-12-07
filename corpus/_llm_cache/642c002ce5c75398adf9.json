@@ -1,0 +1,14 @@
+{
+  "text": "Life at New Arrivals settled into a steady rhythm of labor and companionship. Norbert kept the colony running with industrious zeal, sharing lighthearted banter about hard work and cooking with Krystal while managing the campfires. Yoko secured the food supply by hauling harvested berries, and Krystal bonded quietly with her animal companion, Crimson. \n\nBeyond the immediate camp, the wilderness remained untamed. Deep in the underbrush unseen by the colonists, a territorial panther hunted down a monkey in a swift, brutal skirmish, leaving the primate severely mauled. Back at the settlement, however, peace prevailed as the colonists focused on daily survival.",
+  "usage": {
+    "completion_tokens": 126,
+    "prompt_tokens": 989,
+    "total_tokens": 1115,
+    "model": "gemini-3.5-flash-lite"
+  },
+  "model": "gemini-3.5-flash-lite",
+  "mode": "narrative",
+  "key": "642c002ce5c75398adf9",
+  "cast_block": null,
+  "prompt_file": "prompts/narrative.txt"
+}

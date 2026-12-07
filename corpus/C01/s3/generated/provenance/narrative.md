@@ -1,0 +1,3 @@
+Life at the New Arrivals colony settled into a grueling rhythm of manual labor. The young gardener Andrzej hauled vast quantities of timber to fortify the settlement's wooden walls, despite his aching muscles and abrasive friction with his peers—at one point openly slandering the hardiness of his comrade, Carrie. 
+
+Meanwhile, older colonist Soleceon hunted local wildlife, quietly neutralizing a wandering raccoon in the brush. The colony's fragile stability fractured violently when Carrie succumbed to her destructive impulses, embarking on an unprovoked fire-starting spree across the compound. Amidst the chaos of rogue flames, Andrzej hastily pivoted from harvesting berries to frantically repairing the damaged wooden infrastructure.

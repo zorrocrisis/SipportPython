@@ -1,0 +1,191 @@
+{
+  "colony": "C03",
+  "session": "S2",
+  "condition": "provenance_spread_checked",
+  "params": {
+    "share": 0.5,
+    "total": 12,
+    "ac_seed": 42,
+    "cc_variant": "nearest",
+    "cc_candidates": "all",
+    "similarity": "ncd",
+    "cast_block": null
+  },
+  "reference_sessions": [
+    "S1"
+  ],
+  "reference_lines": 9,
+  "model": "gemini-3.5-flash-lite",
+  "narrative_prompt": "prompts/narrative.txt",
+  "dialogue_prompt": "experiments/corpus_prompts/dialogue_from_narrative_sources_spread.txt",
+  "llm_cache_keys": {
+    "narrative": "194bec1cbd2dd735ff97",
+    "dialogue": "daa22fd809ea247fc18a"
+  },
+  "pool": [
+    {
+      "n": 1,
+      "channel": "RC dialogue",
+      "label": "Norbert said 'Stumpy, I spent all morning dragging timber and steel over to build those walls.'[x1][V]",
+      "id": "SD1x04"
+    },
+    {
+      "n": 2,
+      "channel": "AC",
+      "label": "Stumpy refueling campfire.[x1][V]",
+      "id": "J25665"
+    },
+    {
+      "n": 3,
+      "channel": "AC",
+      "label": "Stumpy hauling packaged survival meal x3 to Food storage.[x1][V]",
+      "id": "J25943"
+    },
+    {
+      "n": 4,
+      "channel": "AC",
+      "label": "The panther tore the rat with her left claw.[x1][NV]",
+      "id": "b14"
+    },
+    {
+      "n": 5,
+      "channel": "AC",
+      "label": "Scratch in the body caused the rat to die.[x1][NV]",
+      "id": "b15"
+    },
+    {
+      "n": 6,
+      "channel": "AC",
+      "label": "Krystal hauling wood x45 to wooden bed (building).[x1][V]",
+      "id": "J29220"
+    },
+    {
+      "n": 7,
+      "channel": "AC",
+      "label": "Stumpy hauling.[x1][V]",
+      "id": "J31671"
+    },
+    {
+      "n": 8,
+      "channel": "RC event",
+      "label": "Norbert hauling steel x25 to steel stool (building).[x1][V]",
+      "id": "J32837"
+    },
+    {
+      "n": 9,
+      "channel": "RC event",
+      "label": "Norbert hauling steel x75 to cooler (building).[x1][V]",
+      "id": "J33911"
+    },
+    {
+      "n": 10,
+      "channel": "RC event",
+      "label": "Norbert hauling steel x15 to cooler (building).[x1][V]",
+      "id": "J34957"
+    },
+    {
+      "n": 11,
+      "channel": "RC event",
+      "label": "Norbert hauling steel x25 to wind turbine (building).[x1][NV]",
+      "id": "J39435"
+    },
+    {
+      "n": 12,
+      "channel": "RC event",
+      "label": "Norbert hauling wood x45 to wooden bed (building).[x1][V]",
+      "id": "J42996"
+    }
+  ],
+  "rc_pairs": [
+    {
+      "dialogue_id": "SD1x04",
+      "event": "Norbert hauling steel x25 to steel stool (building).",
+      "distance": 0.2075
+    },
+    {
+      "dialogue_id": "SD1x04",
+      "event": "Norbert hauling wood x45 to wooden bed (building).",
+      "distance": 0.2264
+    },
+    {
+      "dialogue_id": "SD1x04",
+      "event": "Norbert hauling steel x75 to cooler (building).",
+      "distance": 0.2778
+    },
+    {
+      "dialogue_id": "SD1x04",
+      "event": "Norbert hauling steel x15 to cooler (building).",
+      "distance": 0.2778
+    },
+    {
+      "dialogue_id": "SD1x04",
+      "event": "Norbert hauling steel x25 to wind turbine (building).",
+      "distance": 0.3167
+    },
+    {
+      "dialogue_id": "SD1x04",
+      "event": "Krystal hauling wood x45 to wooden bed (building).",
+      "distance": 0.3396
+    },
+    {
+      "dialogue_id": "SD1x04",
+      "event": "Norbert hauling steel x75 to wind turbine (building).",
+      "distance": 0.3667
+    },
+    {
+      "dialogue_id": "SD1x04",
+      "event": "Norbert hauling steel to power conduit (building).",
+      "distance": 0.3684
+    },
+    {
+      "dialogue_id": "SD1x04",
+      "event": "Norbert hauling steel x10 to steel horseshoes pin (building).",
+      "distance": 0.3871
+    },
+    {
+      "dialogue_id": "SD1x07",
+      "event": "Krystal shot her bolt-action rifle at the guinea pig.",
+      "distance": 0.4333
+    },
+    {
+      "dialogue_id": "SD1x08",
+      "event": "Clover resting.",
+      "distance": 0.4348
+    },
+    {
+      "dialogue_id": "SD1x04",
+      "event": "Norbert hauling component x3 to cooler (building).",
+      "distance": 0.4364
+    },
+    {
+      "dialogue_id": "SD1x07",
+      "event": "Krystal's bolt-action rifle bullet missed.",
+      "distance": 0.4528
+    },
+    {
+      "dialogue_id": "SD1x08",
+      "event": "Clover standing.",
+      "distance": 0.4583
+    }
+  ],
+  "harness": {
+    "copy_ncd": 0.3,
+    "max_retries": 2,
+    "kept_attempt": 2,
+    "attempts": [
+      {
+        "key": "b67a2a923ed22eecc8aa",
+        "violations": [
+          "copy: line 4 is NCD 0.06 from an earlier line ('i spent all morning dragging timber and steel over to build those walls.' ~ 'i spent all morning dragging timber and steel over to build those walls.')"
+        ],
+        "seconds": null
+      },
+      {
+        "key": "daa22fd809ea247fc18a",
+        "violations": [],
+        "seconds": 11.88
+      }
+    ]
+  },
+  "problems": []
+}

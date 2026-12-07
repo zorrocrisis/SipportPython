@@ -1,0 +1,15 @@
+{
+  "text": "As the heavy timber for their walls finally settled into place, life in the colony found a quiet rhythm. Amidst the routine chores of refueling the campfire and storing survival meals, the weight of their survival took an emotional toll. Stumpy and Norbert paused their labors to find solace in each other, bonding over the memory of dead loved ones. Meanwhile, Krystal lightened the mood nearby, chatting with Norbert about comfortable furniture as they worked to improve their living quarters. Out in the wild periphery, the ecosystem turned its indifferent gears as a prowling panther ruthlessly hunted down a rat, leaving the colonists undisturbed in their sanctuary.",
+  "usage": {
+    "completion_tokens": 125,
+    "prompt_tokens": 1247,
+    "total_tokens": 1372,
+    "model": "gemini-3.5-flash-lite"
+  },
+  "model": "gemini-3.5-flash-lite",
+  "mode": "narrative",
+  "key": "40b880589c63647da493",
+  "cast_block": null,
+  "seconds": 4.67,
+  "prompt_file": "experiments/corpus_prompts/narrative_memory.txt"
+}

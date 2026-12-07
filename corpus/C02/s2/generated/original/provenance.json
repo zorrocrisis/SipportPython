@@ -1,0 +1,74 @@
+{
+  "SD2x01": {
+    "cited": [
+      1
+    ],
+    "sources": [
+      "V._ARC_Timestamp_17500_Location_(0, 0, 0)_ID_L0_Actors_NoSpecifiedActor_FullInfo_The three of you awake in your cryptosleep sarcophagi to the sound of sirens and ripping metal. You barely get to the escape pods before the ship is torn apart. Some time later, you land on this unknown rimworld. As pieces of the shredded starship fall around you, you start making plans to survive."
+    ]
+  },
+  "SD2x02": {
+    "cited": [
+      10
+    ],
+    "sources": [
+      "V._SL_Timestamp_92325_Location_(190, 0, 155)_ID_S76_Actors_Human642, Human648_FullInfo_Toni and Lumi chatted about learning poker."
+    ]
+  },
+  "SD2x03": {
+    "cited": [
+      12
+    ],
+    "sources": [
+      "V._SL_Timestamp_103354_Location_(196, 0, 175)_ID_S80_Actors_Human645, Human642_FullInfo_Lucky and Toni chatted about friendly blacksmiths."
+    ]
+  },
+  "SD2x04": {
+    "cited": [
+      2
+    ],
+    "sources": [
+      "V._SL_Timestamp_50531_Location_(194, 0, 168)_ID_S53_Actors_Human645, Human648_FullInfo_Lucky tried to woo Lumi by jokingly poking at her friends. Lumi responded well and is now Lucky's lover."
+    ]
+  },
+  "SD2x05": {
+    "cited": [
+      9
+    ],
+    "sources": [
+      "V._JOB_Timestamp_88092_Location_(188, 0, 179)_ID_J15570_Actors_Yak16174_FullInfo_Baccarat following Lucky."
+    ]
+  },
+  "SD2x06": {
+    "cited": [
+      12
+    ],
+    "sources": [
+      "V._SL_Timestamp_103354_Location_(196, 0, 175)_ID_S80_Actors_Human645, Human642_FullInfo_Lucky and Toni chatted about friendly blacksmiths."
+    ]
+  },
+  "SD2x07": {
+    "cited": [
+      3
+    ],
+    "sources": [
+      "V._CL_Timestamp_38494_Location_(190, 0, 131)_ID_b19_Actors_Human22156, Human648_FullInfo_Lumi jolted aside at the last instant, Gallo's shortbow arrow flying high into the air."
+    ]
+  },
+  "SD2x08": {
+    "cited": [
+      7
+    ],
+    "sources": [
+      "NV._JOB_Timestamp_81444_Location_(199, 0, 158)_ID_J14332_Actors_Human648_FullInfo_Lumi hauling medicine x5 to Stockpile zone 1."
+    ]
+  },
+  "SD2x09": {
+    "cited": [
+      11
+    ],
+    "sources": [
+      "V._SL_Timestamp_100853_Location_(194, 0, 158)_ID_S79_Actors_Human648, Human642_FullInfo_Lumi said a word about learning roulette to Toni."
+    ]
+  }
+}

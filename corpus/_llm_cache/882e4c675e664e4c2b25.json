@@ -1,0 +1,15 @@
+{
+  "text": "As Norbert noted earlier, the local wildlife continued to wander near the settlement, with cassowaries frequently grazing on the surrounding grass. Out in the wild, a stealthy panther ambushed a wandering monkey, viciously maiming and dropping the creature in a single, swift assault. Back at the camp, the routine grind persisted. True to her word about the heavy toll of manual labor, Stumpy spent her energy hauling a fresh harvest of berries and other loads into storage, while Norbert tended to the campfire.",
+  "usage": {
+    "completion_tokens": 102,
+    "prompt_tokens": 1193,
+    "total_tokens": 1295,
+    "model": "gemini-3.5-flash-lite"
+  },
+  "model": "gemini-3.5-flash-lite",
+  "mode": "narrative",
+  "key": "882e4c675e664e4c2b25",
+  "cast_block": null,
+  "seconds": 29.55,
+  "prompt_file": "experiments/corpus_prompts/narrative_memory.txt"
+}

@@ -1,0 +1,113 @@
+[
+  {
+    "colonist": "Yoko 'Stumpy' Price",
+    "line": "[N], krystal, we need every bit of steel we can get for that door.",
+    "reported": "Stumpy said Krystal, we need every bit of steel we can get for that door.",
+    "reply": "I'll make sure we save every scrap.",
+    "sources": [
+      2
+    ]
+  },
+  {
+    "colonist": "Yoko 'Stumpy' Price",
+    "line": "[N], krystal, norbert spent all morning hauling logs to put up these walls.",
+    "reported": "Stumpy said Krystal, Norbert spent all morning hauling logs to put up these walls.",
+    "reply": "He definitely put in a lot of hard work.",
+    "sources": [
+      1
+    ]
+  },
+  {
+    "colonist": "Yoko 'Stumpy' Price",
+    "line": "[N], I brought back plenty of fresh berries for the storage.",
+    "reported": "Stumpy said she brought back plenty of fresh berries for the storage.",
+    "reply": "Good, we can use those for meals later.",
+    "sources": [
+      12
+    ]
+  },
+  {
+    "colonist": "Norbert Moses",
+    "line": "[N], krystal, stumpy, I spent all morning hauling logs to put up these walls.",
+    "reported": "Norbert said Krystal, Stumpy, I spent all morning hauling logs to put up these walls.",
+    "reply": "Your hard work on those logs really paid off.",
+    "sources": [
+      3
+    ]
+  },
+  {
+    "colonist": "Norbert Moses",
+    "line": "[N], krystal, stumpy, we need every bit of steel we can get for that door.",
+    "reported": "Norbert said Krystal, Stumpy, we need every bit of steel we can get for that door.",
+    "reply": "Agreed, security needs to be our top priority.",
+    "sources": [
+      4
+    ]
+  },
+  {
+    "colonist": "Norbert Moses",
+    "line": "[N], I kept the campfire burning so the camp stays warm.",
+    "reported": "Norbert said he kept the campfire burning so the camp stays warm.",
+    "reply": "Thanks, it's getting chilly outside.",
+    "sources": [
+      10
+    ]
+  },
+  {
+    "colonist": "Krystal Iseart",
+    "line": "[N], stumpy, those logs norbert brought in really helped get the walls built.",
+    "reported": "Krystal said Stumpy, those logs Norbert brought in really helped get the walls built.",
+    "reply": "They sure did, it's coming together nicely.",
+    "sources": [
+      5
+    ]
+  },
+  {
+    "colonist": "Krystal Iseart",
+    "line": "[N], the walls are finally going up thanks to all that heavy hauling.",
+    "reported": "Krystal said the walls are finally going up thanks to all that heavy hauling.",
+    "reply": "It took a lot of effort from everyone.",
+    "sources": [
+      1,
+      3
+    ]
+  },
+  {
+    "colonist": "Krystal Iseart",
+    "line": "[N], we cannot waste any steel if we want that reinforced door finished.",
+    "reported": "Krystal said we cannot waste any steel if we want that reinforced door finished.",
+    "reply": "I'll double-check our supplies now.",
+    "sources": [
+      2,
+      4
+    ]
+  },
+  {
+    "colonist": "Allison 'Clover' Thompson",
+    "line": "[N], it's warm by the fire today.",
+    "reported": "Clover said it's warm by the fire today.",
+    "reply": "Norbert added more wood to keep it going.",
+    "sources": [
+      10
+    ]
+  },
+  {
+    "colonist": "Allison 'Clover' Thompson",
+    "line": "[N], I hope we stay safe behind these new wooden walls.",
+    "reported": "Clover said she hopes we stay safe behind these new wooden walls.",
+    "reply": "They should keep us protected.",
+    "sources": [
+      1,
+      3
+    ]
+  },
+  {
+    "colonist": "Allison 'Clover' Thompson",
+    "line": "[N], stumpy put away a bunch of fresh berries in storage.",
+    "reported": "Clover said Stumpy put away a bunch of fresh berries in storage.",
+    "reply": "That's good news for our food supply.",
+    "sources": [
+      12
+    ]
+  }
+]

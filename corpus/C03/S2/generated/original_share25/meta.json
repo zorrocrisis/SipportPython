@@ -1,0 +1,142 @@
+{
+  "colony": "C03",
+  "session": "S2",
+  "condition": "original_share25",
+  "params": {
+    "share": 0.25,
+    "total": 12,
+    "ac_seed": 42,
+    "cc_variant": "nearest",
+    "cc_candidates": "all",
+    "similarity": "ncd",
+    "cast_block": null
+  },
+  "reference_sessions": [
+    "S1"
+  ],
+  "reference_lines": 9,
+  "model": "gemini-3.5-flash-lite",
+  "narrative_prompt": "prompts/narrative.txt",
+  "dialogue_prompt": "experiments/corpus_prompts/dialogue_from_narrative_sources_round1.txt",
+  "llm_cache_keys": {
+    "narrative": "225a04319b4e5b958595",
+    "dialogue": "61bd64baa6e67b6d22ed"
+  },
+  "pool": [
+    {
+      "n": 1,
+      "channel": "RC dialogue",
+      "label": "Krystal said 'Norbert, that poor bird was left out there to die.'[x1][V]",
+      "id": "SD1x08"
+    },
+    {
+      "n": 2,
+      "channel": "AC",
+      "label": "Stumpy refueling campfire.[x1][V]",
+      "id": "J25665"
+    },
+    {
+      "n": 3,
+      "channel": "AC",
+      "label": "Stumpy hauling packaged survival meal x3 to Food storage.[x1][V]",
+      "id": "J25943"
+    },
+    {
+      "n": 4,
+      "channel": "AC",
+      "label": "The panther tore the rat with her left claw.[x1][NV]",
+      "id": "b14"
+    },
+    {
+      "n": 5,
+      "channel": "AC",
+      "label": "Scratch in the body caused the rat to die.[x1][NV]",
+      "id": "b15"
+    },
+    {
+      "n": 6,
+      "channel": "AC",
+      "label": "Krystal hauling wood x45 to wooden bed (building).[x1][V]",
+      "id": "J29220"
+    },
+    {
+      "n": 7,
+      "channel": "AC",
+      "label": "Stumpy hauling.[x1][V]",
+      "id": "J31671"
+    },
+    {
+      "n": 8,
+      "channel": "RC event",
+      "label": "Krystal shot a bolt-action rifle bullet at the guinea pig.[x1][NV]",
+      "id": "b26"
+    },
+    {
+      "n": 9,
+      "channel": "AC",
+      "label": "Krystal wearing flak pants (normal 96%).[x1][V]",
+      "id": "J32702"
+    },
+    {
+      "n": 10,
+      "channel": "AC",
+      "label": "Krystal harvesting berry bush.[x1][V]",
+      "id": "J36381"
+    },
+    {
+      "n": 11,
+      "channel": "AC",
+      "label": "Krystal missed the guinea pig.[x1][V]",
+      "id": "b35"
+    },
+    {
+      "n": 12,
+      "channel": "RC event",
+      "label": "Krystal chatted about comfortable furniture with Norbert.[x1][V]",
+      "id": "S37"
+    }
+  ],
+  "rc_pairs": [
+    {
+      "dialogue_id": "SD1x08",
+      "event": "Krystal chatted about comfortable furniture with Norbert.",
+      "distance": 0.5362
+    },
+    {
+      "dialogue_id": "SD1x08",
+      "event": "Krystal shot a bolt-action rifle bullet at the guinea pig.",
+      "distance": 0.5362
+    },
+    {
+      "dialogue_id": "SD1x01",
+      "event": "Stumpy connected on the topic of dead loved ones with Norbert.",
+      "distance": 0.5373
+    },
+    {
+      "dialogue_id": "SD1x08",
+      "event": "Krystal shot her bolt-action rifle at the guinea pig.",
+      "distance": 0.5507
+    },
+    {
+      "dialogue_id": "SD1x06",
+      "event": "Stumpy connected on the topic of dead loved ones with Norbert.",
+      "distance": 0.5526
+    },
+    {
+      "dialogue_id": "SD1x01",
+      "event": "Norbert and Stumpy chatted about life's annoyances.",
+      "distance": 0.5625
+    },
+    {
+      "dialogue_id": "SD1x01",
+      "event": "Norbert chatted about horseshoes with Stumpy.",
+      "distance": 0.5625
+    },
+    {
+      "dialogue_id": "SD1x08",
+      "event": "Krystal slowly shot her bolt-action rifle at the guinea pig.",
+      "distance": 0.5652
+    }
+  ],
+  "problems": []
+}

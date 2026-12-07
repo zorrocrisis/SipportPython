@@ -1,0 +1,86 @@
+[
+  {
+    "colonist": "Antonino 'Toni' Cefalu",
+    "line": "[N], I welded those steel plates tight enough to stop anything.",
+    "reported": "Toni said I welded those steel plates tight enough to stop anything.",
+    "reply": "That steel should hold if anyone else tries attacking us.",
+    "sources": [
+      1,
+      7
+    ]
+  },
+  {
+    "colonist": "Antonino 'Toni' Cefalu",
+    "line": "[N], hauling all that timber for the gate wore my arms right out.",
+    "reported": "Toni said hauling all that timber for the gate wore my arms right out.",
+    "reply": "We needed every piece of wood to secure that fence properly.",
+    "sources": [
+      1,
+      3
+    ]
+  },
+  {
+    "colonist": "Antonino 'Toni' Cefalu",
+    "line": "[N], did you hear that cougar out in the brush earlier?",
+    "reported": "Toni said did you hear that cougar out in the brush earlier?",
+    "reply": "I heard it stalking around, but it stayed away from the walls.",
+    "sources": [
+      4
+    ]
+  },
+  {
+    "colonist": "Marnon 'Lucky' Navarro",
+    "line": "[N], stripping gear off those dead raiders is just part of surviving out here.",
+    "reported": "Lucky said Stripping gear off those dead raiders is just part of surviving out here.",
+    "reply": "It's grim work, but we can't afford to waste anything useful they had.",
+    "sources": [
+      2,
+      11
+    ]
+  },
+  {
+    "colonist": "Marnon 'Lucky' Navarro",
+    "line": "[N], Baccarat wouldn't leave my side while I was out working.",
+    "reported": "Lucky said Baccarat wouldn't leave my side while I was out working.",
+    "reply": "That animal stays closer to you than anyone else in this camp.",
+    "sources": [
+      10
+    ]
+  },
+  {
+    "colonist": "Marnon 'Lucky' Navarro",
+    "line": "[N], I got all the usable equipment off Crow before we finished up.",
+    "reported": "Lucky said I got all the usable equipment off Crow before we finished up.",
+    "reply": "Good, put the salvage in the storage crates with the rest.",
+    "sources": [
+      11
+    ]
+  },
+  {
+    "colonist": "Lumine 'Lumi' LeBlanc",
+    "line": "[N], I finally finished burying Gallo out in the dirt.",
+    "reported": "Lumi said I finally finished burying Gallo out in the dirt.",
+    "reply": "At least we don't have to look at the bodies rotting in the sun anymore.",
+    "sources": [
+      12
+    ]
+  },
+  {
+    "colonist": "Lumine 'Lumi' LeBlanc",
+    "line": "[N], I put the recovered medicine safely away in the stockpile.",
+    "reported": "Lumi said I put the recovered medicine safely away in the stockpile.",
+    "reply": "We'll need every single vial if another fight breaks out.",
+    "sources": [
+      8
+    ]
+  },
+  {
+    "colonist": "Lumine 'Lumi' LeBlanc",
+    "line": "[N], dealing with the dead raiders' gear was thoroughly unpleasant.",
+    "reported": "Lumi said Dealing with the dead raiders' gear was thoroughly unpleasant.",
+    "reply": "Nobody enjoys going through pockets on corpses, but supplies are supplies.",
+    "sources": [
+      2
+    ]
+  }
+]

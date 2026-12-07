@@ -1,0 +1,23 @@
+Toni said 'Lucky, I welded those steel plates tight enough to stop anything.'[x1][V]
+
+Toni said 'Lumi, hauling all that timber for the gate wore my arms right out.'[x1][V]
+
+Lumi said 'Lucky, I put the recovered medicine safely away in the stockpile.'[x1][V]
+
+Toni hauling steel to steel wall (building).[x1][V]
+
+The cougar nipped the hare.[x1][NV]
+
+The hare expired.[x1][NV]
+
+Pork x5 has rotted away in storage.[x1][V]
+
+Toni hauling slate blocks x10 to Stockpile zone 1.[x1][V]
+
+Lucky hauling wood x20 to torch lamp (building).[x1][NV]
+
+As Toni draws near the ancient wall, a sense of foreboding overcomes her. She isn't sure why, but she feels that this dusty structure may contain great danger.[x1][V]
+
+The pikeman's needle shot missed.[x1][V]
+
+Battle: Free-for-all[x1][NV]

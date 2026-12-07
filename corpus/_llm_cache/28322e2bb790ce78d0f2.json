@@ -1,0 +1,15 @@
+{
+  "text": "Life at New Arrivals settled into a quiet routine amidst the wilderness. Krystal discussed meal organization with Stumpy and later shared an eerie observation with Norbert about a faint sound dying out in the brush. Unseen in the undergrowth, a predatory panther struck down a monkey, leaving the unfortunate creature maimed before the jungle fell silent once more. \n\nBack in the safety of the camp, mundane survival took precedence. Krystal found a moment of gentle companionship as her bonded animal, Crimson, nuzzled her hand. Norbert stoked the campfire and chatted about pumpkin recipes, while Stumpy hauled freshly gathered berries into the storage cache.",
+  "usage": {
+    "completion_tokens": 126,
+    "prompt_tokens": 979,
+    "total_tokens": 1105,
+    "model": "gemini-3.5-flash-lite"
+  },
+  "model": "gemini-3.5-flash-lite",
+  "mode": "narrative",
+  "key": "28322e2bb790ce78d0f2",
+  "cast_block": null,
+  "seconds": 6.04,
+  "prompt_file": "prompts/narrative.txt"
+}

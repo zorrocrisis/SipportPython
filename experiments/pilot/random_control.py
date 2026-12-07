@@ -16,9 +16,11 @@ Compared: the RC as the game runs it (`nearest`, NCD) with the original dialogue
 provenance, over all 162 session-2 events and over the 43 filtered ones. AC seed 42 for the real
 RC (the AC barely changes with the seed); 30 random draws per share for the control.
 
-  python -m experiments.pilot.random_control [--draws 30]
+  python -m experiments.pilot.random_control [--draws 30] [--with-cap1]
 
-Writes experiments/pilot/out_compare/RANDOM_CONTROL.md, random_control.png and random_control.json.
+Writes experiments/pilot/out_compare/random_control.png and random_control.json. With --with-cap1,
+the CC variant `cap` at cap 1 (at most one event per dialogue line) is added for both references,
+and the files are random_control_cap1.png/.json (the plain ones are left as they are).
 """
 
 import argparse
@@ -34,10 +36,13 @@ from experiments.common.simulate import build_pool
 
 SHARES = (0.0, 0.25, 0.5, 0.75, 1.0)
 CANDS = (("all", "all 162 events"), ("filtered", "43 filtered events"))
-REAL = (("dialogue", "original dialogue"), ("dialogue_prov", "provenance"))
+# (reference set, name, CC variant, cap)
+REAL = (("dialogue", "original dialogue", "nearest", None), ("dialogue_prov", "provenance", "nearest", None))
+REAL_CAP1 = REAL + (("dialogue", "original dialogue, cap 1", "cap", 1), ("dialogue_prov", "provenance, cap 1", "cap", 1))
 AC_SEED = 42
 
-COLORS = {"original dialogue": "#2a78d6", "provenance": "#eb6834", "random": "#8a8984"}
+COLORS = {"original dialogue": "#2a78d6", "provenance": "#eb6834", "random": "#8a8984",
+          "original dialogue, cap 1": "#2a78d6", "provenance, cap 1": "#eb6834"}
 TEXT, MUTED, GRID, SURFACE = "#0b0b0b", "#52514e", "#e6e5e1", "#fcfcfb"
 
 
@@ -61,13 +66,15 @@ def context(ref, cand):
     return PilotContext()
 
 
-def run(draws=30):
+def run(draws=30, with_cap1=False):
     paths.CACHE_DIR.mkdir(parents=True, exist_ok=True)
+    real = REAL_CAP1 if with_cap1 else REAL
     results = {}
     for cand, _ in CANDS:
-        for ref, name in REAL:
+        for ref, name, variant, cap in real:
             ctx = context(ref, cand)
-            results[(cand, name)] = {str(s): redundancies(build_pool(ctx, s, 12, "nearest", seed=AC_SEED), ctx)
+            kw = {"cap": cap} if cap else {}
+            results[(cand, name)] = {str(s): redundancies(build_pool(ctx, s, 12, variant, seed=AC_SEED, **kw), ctx)
                                      for s in SHARES}
         ctx = context("dialogue", cand)        # the control ignores the reference's scores
         per = {}
@@ -80,9 +87,10 @@ def run(draws=30):
 
     out_dir = paths.PILOT_DIR / "out_compare"
     out_dir.mkdir(parents=True, exist_ok=True)
-    (out_dir / "random_control.json").write_text(
+    stem = "random_control_cap1" if with_cap1 else "random_control"
+    (out_dir / f"{stem}.json").write_text(
         json.dumps({f"{c}|{n}": v for (c, n), v in results.items()}, indent=2), encoding="utf-8")
-    plot(results, out_dir / "random_control.png", draws)
+    plot(results, out_dir / f"{stem}.png", draws, real)
     return results
 
 
@@ -93,7 +101,7 @@ def series(results, cand, name, metric):
     return [d[str(s)][metric] for s in SHARES], None
 
 
-def plot(results, out, draws):
+def plot(results, out, draws, real=REAL):
     import matplotlib
     matplotlib.use("Agg")
     import matplotlib.pyplot as plt
@@ -114,9 +122,13 @@ def plot(results, out, draws):
             lo, hi = np.array(ys) - np.array(sd), np.array(ys) + np.array(sd)
             ax.fill_between(SHARES, lo, hi, color=COLORS["random"], alpha=0.18, lw=0, zorder=1)
             ax.plot(SHARES, ys, color=COLORS["random"], lw=2, ls="--", marker="o", ms=6, zorder=2)
-            for _, name in REAL:
+            for _, name, _, cap in real:
                 ys, _ = series(results, cand, name, metric)
-                ax.plot(SHARES, ys, color=COLORS[name], lw=2, marker="o", ms=8, mec=SURFACE, mew=1.5, zorder=3)
+                if cap:   # cap variants: same colour as their base, dotted, hollow markers
+                    ax.plot(SHARES, ys, color=COLORS[name], lw=2, ls=":", marker="o", ms=7, mfc=SURFACE,
+                            mew=1.8, zorder=4)
+                else:
+                    ax.plot(SHARES, ys, color=COLORS[name], lw=2, marker="o", ms=8, mec=SURFACE, mew=1.5, zorder=3)
             ax.set_title(f"{mtitle} · {cname}", fontsize=10.5, color=TEXT, loc="left")
             if metric == "cluster_ratio" and cand == "filtered":
                 ax.text(0.5, 0.45, "Uninformative here: every filtered candidate is a different\n"
@@ -142,15 +154,20 @@ def plot(results, out, draws):
                 ax.spines[side].set_color(GRID)
             ax.tick_params(colors=MUTED)
 
-    ax_leg.legend(handles=[Line2D([], [], color=COLORS["original dialogue"], lw=2, marker="o", ms=7,
-                                  label="RC, original dialogue (NCD, nearest)"),
-                           Line2D([], [], color=COLORS["provenance"], lw=2, marker="o", ms=7,
-                                  label="RC, provenance (NCD, nearest)"),
-                           Line2D([], [], color=COLORS["random"], lw=2, ls="--", marker="o", ms=6,
-                                  label=f"control: random RC picks (mean of {draws} draws)"),
-                           Patch(color=COLORS["random"], alpha=0.25, label="control ± 1 sd")],
-                  loc="upper left", bbox_to_anchor=(0.0, 1.0), fontsize=8.5, frameon=False, ncol=2,
-                  columnspacing=2.5)
+    handles = [Line2D([], [], color=COLORS["original dialogue"], lw=2, marker="o", ms=7,
+                      label="RC, original dialogue (NCD, nearest)"),
+               Line2D([], [], color=COLORS["provenance"], lw=2, marker="o", ms=7,
+                      label="RC, provenance (NCD, nearest)")]
+    if any(cap for *_, cap in real):
+        handles += [Line2D([], [], color=COLORS["original dialogue"], lw=2, ls=":", marker="o", ms=7,
+                           mfc=SURFACE, mew=1.8, label="RC, original dialogue (NCD, cap 1)"),
+                    Line2D([], [], color=COLORS["provenance"], lw=2, ls=":", marker="o", ms=7,
+                           mfc=SURFACE, mew=1.8, label="RC, provenance (NCD, cap 1)")]
+    handles += [Line2D([], [], color=COLORS["random"], lw=2, ls="--", marker="o", ms=6,
+                       label=f"control: random RC picks (mean of {draws} draws)"),
+                Patch(color=COLORS["random"], alpha=0.25, label="control ± 1 sd")]
+    ax_leg.legend(handles=handles, loc="upper left", bbox_to_anchor=(0.0, 1.0), fontsize=8.5, frameon=False,
+                  ncol=2 if len(handles) <= 4 else 3, columnspacing=2.5)
     ax_leg.text(0.0, 0.0, "The control fills the RC's slots with random session-2 candidates, each paired with a random "
                           "dialogue line, and builds the pool exactly as the game does (same AC, quota and composer).",
                 transform=ax_leg.transAxes, fontsize=9, color=MUTED, ha="left", va="bottom")
@@ -162,8 +179,10 @@ def plot(results, out, draws):
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--draws", type=int, default=30)
+    ap.add_argument("--with-cap1", action="store_true",
+                    help="also plot the CC variant `cap` at cap 1; writes random_control_cap1.png/.json instead")
     a = ap.parse_args()
-    r = run(a.draws)
+    r = run(a.draws, a.with_cap1)
     for (cand, name), d in r.items():
         get = (lambda s, m: d[str(s)][m]["mean"]) if name == "random" else (lambda s, m: d[str(s)][m])
         print(f"{cand:8s} {name:18s} pool " + " ".join(f"{get(s, 'pool'):.3f}" for s in SHARES)

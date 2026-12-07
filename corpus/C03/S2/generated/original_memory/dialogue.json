@@ -1,0 +1,85 @@
+[
+  {
+    "colonist": "Yoko 'Stumpy' Price",
+    "line": "[N], keeping the campfire burning helps drown out the silence here.",
+    "reported": "Stumpy said keeping the campfire burning helps drown out the silence here.",
+    "reply": "It keeps us warm at night, at least.",
+    "sources": [
+      1
+    ]
+  },
+  {
+    "colonist": "Yoko 'Stumpy' Price",
+    "line": "[N], talking about who we lost made the weight feel a little lighter today.",
+    "reported": "Stumpy said talking about who we lost made the weight feel a little lighter today.",
+    "reply": "We have to lean on each other after that awful landing.",
+    "sources": [
+      7
+    ]
+  },
+  {
+    "colonist": "Yoko 'Stumpy' Price",
+    "line": "[N], I spent the afternoon hauling rations straight into storage.",
+    "reported": "Stumpy said she spent the afternoon hauling rations straight into storage.",
+    "reply": "Good, keeping our supplies safe is priority number one.",
+    "sources": [
+      2
+    ]
+  },
+  {
+    "colonist": "Norbert Moses",
+    "line": "[N], that panther out there didn't waste any time taking down its prey.",
+    "reported": "Norbert said that panther out there didn't waste any time taking down its prey.",
+    "reply": "We need to stay well clear of the local predators.",
+    "sources": [
+      3,
+      4
+    ]
+  },
+  {
+    "colonist": "Norbert Moses",
+    "line": "[N], my ears are still ringing from how loud that drop pod arrival was.",
+    "reported": "Norbert said his ears were still ringing from how loud that drop pod arrival was.",
+    "reply": "Mine are too, it was completely deafening.",
+    "sources": [
+      7
+    ]
+  },
+  {
+    "colonist": "Norbert Moses",
+    "line": "[N], Stumpy and I spent some quiet time sharing our grief together.",
+    "reported": "Norbert said he and Stumpy spent some quiet time sharing our grief together.",
+    "reply": "It helps to know we aren't suffering alone.",
+    "sources": [
+      7
+    ]
+  },
+  {
+    "colonist": "Krystal Iseart",
+    "line": "[N], that guinea pig moved entirely too fast for my rifle shot.",
+    "reported": "Krystal said that guinea pig moved entirely too fast for her rifle shot.",
+    "reply": "Don't worry, small targets are nearly impossible to hit.",
+    "sources": [
+      6,
+      10
+    ]
+  },
+  {
+    "colonist": "Krystal Iseart",
+    "line": "[N], I spent my time hauling wood to get those beds built.",
+    "reported": "Krystal said she spent her time hauling wood to get those beds built.",
+    "reply": "At least we will have somewhere proper to sleep tonight.",
+    "sources": [
+      5
+    ]
+  },
+  {
+    "colonist": "Krystal Iseart",
+    "line": "[N], my bullet just dug straight into the dirt instead of hitting the target.",
+    "reported": "Krystal said her bullet just dug straight into the dirt instead of hitting the target.",
+    "reply": "You'll have better luck next time you spot something.",
+    "sources": [
+      10
+    ]
+  }
+]

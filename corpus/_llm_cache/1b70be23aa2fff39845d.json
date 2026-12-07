@@ -1,0 +1,13 @@
+{
+  "text": "Life at the New Arrivals colony began amidst the lingering anxiety of blaring emergency sirens. As Andrzej \"Aabrael\" Zadlo busied himself hauling salvaged wood and clearing stockpiles, Carrie \"Tackles\" Patterson managed the heavy lifting, donning protective flak gear while sharing light moments and baseball cap jests with Aabrael. Meanwhile, the cautious Soleceon \"Solec\" Cross secured a flak helmet, soon putting his marksmanship to the test by dropping a rogue raccoon with a single rifle shot. Beneath the surface routine, the colonists' prospects shifted when they struck a vein of compacted machinery, hinting at hidden technological wealth waiting to be uncovered in the crags.",
+  "usage": {
+    "completion_tokens": 138,
+    "prompt_tokens": 967,
+    "total_tokens": 1105,
+    "model": "gemini-3.5-flash-lite"
+  },
+  "model": "gemini-3.5-flash-lite",
+  "mode": "narrative",
+  "key": "1b70be23aa2fff39845d",
+  "prompt_file": "prompts/narrative.txt"
+}

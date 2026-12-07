@@ -1,0 +1,15 @@
+{
+  "text": "[\n  {\n    \"colonist\": \"Yoko 'Stumpy' Price\",\n    \"line\": \"[N], that fire took all my attention today.\",\n    \"reported\": \"Stumpy said that fire took all her attention today.\",\n    \"reply\": \"At least the rations are secured now.\",\n    \"sources\": [1]\n  },\n  {\n    \"colonist\": \"Yoko 'Stumpy' Price\",\n    \"line\": \"[N], I moved those rations to storage.\",\n    \"reported\": \"Stumpy said she moved those rations to storage.\",\n    \"reply\": \"Good, we need to keep our food safe.\",\n    \"sources\": [5]\n  },\n  {\n    \"colonist\": \"Yoko 'Stumpy' Price\",\n    \"line\": \"[N], my arms are exhausted from all that hauling.\",\n    \"reported\": \"Stumpy said her arms were exhausted from all that hauling.\",\n    \"reply\": \"We are all feeling the strain of the heavy work.\",\n    \"sources\": [9]\n  },\n  {\n    \"colonist\": \"Norbert Moses\",\n    \"line\": \"[N], I spent the afternoon lugging steel for the stool.\",\n    \"reported\": \"Norbert said he spent the afternoon lugging steel for the stool.\",\n    \"reply\": \"Every piece of furniture makes this place more like a home.\",\n    \"sources\": [10]\n  },\n  {\n    \"colonist\": \"Norbert Moses\",\n    \"line\": \"[N], that big bird is still grazing right outside our camp.\",\n    \"reported\": \"Norbert said that big bird was still grazing right outside our camp.\",\n    \"reply\": \"Let's just keep our distance and leave it alone.\",\n    \"sources\": [2]\n  },\n  {\n    \"colonist\": \"Norbert Moses\",\n    \"line\": \"[N], did you hear something rustling in the brush earlier?\",\n    \"reported\": \"Norbert asked if I heard something rustling in the brush earlier.\",\n    \"reply\": \"Probably just the wildlife keeping to itself.\",\n    \"sources\": [6, 7]\n  },\n  {\n    \"colonist\": \"Krystal Iseart\",\n    \"line\": \"[N], hauling all this timber for the beds nearly broke my back.\",\n    \"reported\": \"Krystal said hauling all that timber for the beds nearly broke her back.\",\n    \"reply\": \"Rest your back, you've done enough for today.\",\n    \"sources\": [8]\n  },\n  {\n    \"colonist\": \"Krystal Iseart\",\n    \"line\": \"[N], that large bird is eating the grass near the edge of camp.\",\n    \"reported\": \"Krystal said that large bird was eating the grass near the edge of camp.\",\n    \"reply\": \"It hasn't bothered us yet, so let it graze.\",\n    \"sources\": [3]\n  },\n  {\n    \"colonist\": \"Krystal Iseart\",\n    \"line\": \"[N], something caught a rat in the undergrowth just now.\",\n    \"reported\": \"Krystal said something caught a rat in the undergrowth just now.\",\n    \"reply\": \"At least our hunter is doing her job.\",\n    \"sources\": [6]\n  }\n]",
+  "usage": {
+    "completion_tokens": 738,
+    "prompt_tokens": 1860,
+    "total_tokens": 2598,
+    "model": "gemini-3.5-flash-lite"
+  },
+  "model": "gemini-3.5-flash-lite",
+  "mode": "dialogue_from_narrative",
+  "key": "be70da69dbf106f95d59",
+  "cast_block": null,
+  "seconds": 19.99,
+  "prompt_file": "experiments/corpus_prompts/dialogue_from_narrative_sources_memory.txt"
+}

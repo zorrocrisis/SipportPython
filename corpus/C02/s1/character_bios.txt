@@ -1,0 +1,26 @@
+Player's colony name: New Arrivals
+
+Name: Antonino 'Toni' Cefalu
+Gender: female
+Age: 31
+Backstories: pickpocket, criminal surgeon
+Incapable of: none
+Traits: psychically hypersensitive, steadfast, great memory
+Relations: Gil 'Giggles' Durnin (husband), Lumine 'Lumi' LeBlanc (friend), Marnon 'Lucky' Navarro (friend)
+
+Name: Marnon 'Lucky' Navarro
+Gender: male
+Age: 45
+Backstories: wreckage explorer, slaughterer
+Incapable of: none
+Traits: beautiful, super-immune, night owl
+Relations: Antonino 'Toni' Cefalu (friend), Lumine 'Lumi' LeBlanc (friend)
+
+Name: Lumine 'Lumi' LeBlanc
+Gender: female
+Age: 45
+Backstories: caravan child, bounty hunter
+Incapable of: none
+Traits: jealous, psychopath, tortured artist
+Relations: Antonino 'Toni' Cefalu (friend), Marnon 'Lucky' Navarro (friend)
+

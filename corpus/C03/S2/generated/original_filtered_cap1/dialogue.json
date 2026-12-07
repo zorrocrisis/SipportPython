@@ -1,0 +1,85 @@
+[
+  {
+    "colonist": "Yoko 'Stumpy' Price",
+    "line": "[N], that loud crash in the night really startled me awake.",
+    "reported": "Stumpy said That loud crash in the night really startled me awake.",
+    "reply": "Yeah, it sounded like it came from pretty far off.",
+    "sources": [
+      1
+    ]
+  },
+  {
+    "colonist": "Yoko 'Stumpy' Price",
+    "line": "[N], I actually managed to locate a good vein of steel in the rock face.",
+    "reported": "Stumpy said I actually managed to locate a good vein of steel in the rock face.",
+    "reply": "That's fantastic news, we're going to need all the metal we can get.",
+    "sources": [
+      2
+    ]
+  },
+  {
+    "colonist": "Yoko 'Stumpy' Price",
+    "line": "[N], talking with Norbert about our lost family brought me some comfort.",
+    "reported": "Stumpy said Talking with Norbert about our lost family brought me some comfort.",
+    "reply": "It helps to share the weight with someone who understands.",
+    "sources": [
+      10
+    ]
+  },
+  {
+    "colonist": "Norbert Moses",
+    "line": "[N], I was glad to share a quiet moment with Stumpy and talk about our pasts.",
+    "reported": "Norbert said I was glad to share a quiet moment with Stumpy and talk about our pasts.",
+    "reply": "She's a good person to lean on when things get heavy.",
+    "sources": [
+      10
+    ]
+  },
+  {
+    "colonist": "Norbert Moses",
+    "line": "[N], that sudden crash woke us all up right at the start.",
+    "reported": "Norbert said That sudden crash woke us all up right at the start.",
+    "reply": "At least we got right to work after it happened.",
+    "sources": [
+      1
+    ]
+  },
+  {
+    "colonist": "Norbert Moses",
+    "line": "[N], Stumpy's been busy keeping the campfire burning and hauling supplies.",
+    "reported": "Norbert said Stumpy's been busy keeping the campfire burning and hauling supplies.",
+    "reply": "She hasn't stopped moving since we got here.",
+    "sources": [
+      4,
+      5
+    ]
+  },
+  {
+    "colonist": "Krystal Iseart",
+    "line": "[N], it's just awful how that poor bird was left out there exposed.",
+    "reported": "Krystal said It's just awful how that poor bird was left out there exposed.",
+    "reply": "Some creatures just don't get a fair chance out in the wild.",
+    "sources": [
+      3
+    ]
+  },
+  {
+    "colonist": "Krystal Iseart",
+    "line": "[N], I spent my time hauling wood and hunting small game for us.",
+    "reported": "Krystal said I spent my time hauling wood and hunting small game for us.",
+    "reply": "Those beds you made out of the timber are lifesavers.",
+    "sources": [
+      8,
+      9
+    ]
+  },
+  {
+    "colonist": "Krystal Iseart",
+    "line": "[N], Stumpy and I had a really good, long talk about primitivism today.",
+    "reported": "Krystal said Stumpy and I had a really good, long talk about primitivism today.",
+    "reply": "It's interesting to hear different perspectives on how to live out here.",
+    "sources": [
+      12
+    ]
+  }
+]

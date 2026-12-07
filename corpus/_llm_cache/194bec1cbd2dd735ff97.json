@@ -1,0 +1,14 @@
+{
+  "text": "Life at the New Arrivals colony settled into a steady rhythm of construction and survival. Norbert Moses spent his morning hauling heavy timber and steel across the compound, establishing perimeter walls, a cooler, and a wind turbine to support the growing settlement. Meanwhile, Yoko \"Stumpy\" Price tended the flickering campfire and organized vital supplies, securing survival meals in storage. Krystal Iseart assisted with the carpentry, bringing wood for the new beds. Out in the untamed wilderness beyond the camp, nature ran its quiet, brutal course as a panther swiftly dispatched a rat.",
+  "usage": {
+    "completion_tokens": 113,
+    "prompt_tokens": 910,
+    "total_tokens": 1023,
+    "model": "gemini-3.5-flash-lite"
+  },
+  "model": "gemini-3.5-flash-lite",
+  "mode": "narrative",
+  "key": "194bec1cbd2dd735ff97",
+  "cast_block": null,
+  "prompt_file": "prompts/narrative.txt"
+}

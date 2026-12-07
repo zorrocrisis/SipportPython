@@ -1,0 +1,15 @@
+{
+  "text": "Life at New Arrivals settled into a steady routine. Following earlier talks of provisions and hardships, Norbert refueled the campfire and lightheartedly discussed pumpkin recipes with Krystal, lifting the colony's spirits. Meanwhile, Stumpy secured the perimeter's supplies, hauling foraged berries to storage and stowing away a durable flak helmet. Unseen beyond the settlement's boundaries, nature played out its raw drama: a panther violently ambushed a monkey, leaving the creature maimed and disoriented in the wilderness.",
+  "usage": {
+    "completion_tokens": 104,
+    "prompt_tokens": 1318,
+    "total_tokens": 1422,
+    "model": "gemini-3.5-flash-lite"
+  },
+  "model": "gemini-3.5-flash-lite",
+  "mode": "narrative",
+  "key": "d44d3d34946fae593b7c",
+  "cast_block": null,
+  "seconds": 4.75,
+  "prompt_file": "experiments/corpus_prompts/narrative_memory.txt"
+}

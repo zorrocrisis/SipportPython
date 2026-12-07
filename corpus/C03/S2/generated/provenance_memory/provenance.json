@@ -1,0 +1,76 @@
+{
+  "SD2x01": {
+    "cited": [
+      1
+    ],
+    "sources": [
+      "V._JOB_Timestamp_75617_Location_(130, 0, 189)_ID_J25665_Actors_Human973_FullInfo_Stumpy refueling campfire."
+    ]
+  },
+  "SD2x02": {
+    "cited": [
+      5
+    ],
+    "sources": [
+      "V._JOB_Timestamp_78699_Location_(128, 0, 191)_ID_J25943_Actors_Human973_FullInfo_Stumpy hauling packaged survival meal x3 to Food storage."
+    ]
+  },
+  "SD2x03": {
+    "cited": [
+      9
+    ],
+    "sources": [
+      "V._JOB_Timestamp_88496_Location_(108, 0, 183)_ID_J31671_Actors_Human973_FullInfo_Stumpy hauling."
+    ]
+  },
+  "SD2x04": {
+    "cited": [
+      10
+    ],
+    "sources": [
+      "V._JOB_Timestamp_90935_Location_(129, 0, 195)_ID_J32837_Actors_Human976_FullInfo_Norbert hauling steel x25 to steel stool (building)."
+    ]
+  },
+  "SD2x05": {
+    "cited": [
+      2
+    ],
+    "sources": [
+      "NV._JOB_Timestamp_76861_Location_(133, 0, 64)_ID_J25699_Actors_Cassowary47088_FullInfo_A(n) cassowary consuming bush."
+    ]
+  },
+  "SD2x06": {
+    "cited": [
+      6,
+      7
+    ],
+    "sources": [
+      "NV._CL_Timestamp_82227_Location_(170, 0, 209)_ID_b14_Actors_Panther47104, Rat47077_FullInfo_The panther tore the rat with her left claw.",
+      "NV._CL_Timestamp_82227_Location_(170, 0, 209)_ID_b15_Actors_Panther47104, Rat47077_FullInfo_Scratch in the body caused the rat to die."
+    ]
+  },
+  "SD2x07": {
+    "cited": [
+      8
+    ],
+    "sources": [
+      "V._JOB_Timestamp_84377_Location_(124, 0, 187)_ID_J29220_Actors_Human979_FullInfo_Krystal hauling wood x45 to wooden bed (building)."
+    ]
+  },
+  "SD2x08": {
+    "cited": [
+      3
+    ],
+    "sources": [
+      "NV._JOB_Timestamp_77240_Location_(235, 0, 126)_ID_J25743_Actors_Cassowary47106_FullInfo_A(n) cassowary consuming grass."
+    ]
+  },
+  "SD2x09": {
+    "cited": [
+      6
+    ],
+    "sources": [
+      "NV._CL_Timestamp_82227_Location_(170, 0, 209)_ID_b14_Actors_Panther47104, Rat47077_FullInfo_The panther tore the rat with her left claw."
+    ]
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "SD1x01": {
+    "cited": [
+      1
+    ],
+    "sources": [
+      "V._ARC_Timestamp_3367500_Location_(0, 0, 0)_ID_L0_Actors_NoSpecifiedActor_FullInfo_The three of you awake in your cryptosleep sarcophagi to the sound of sirens and ripping metal. You barely get to the escape pods before the ship is torn apart. Some time later, you land on this unknown rimworld. As pieces of the shredded starship fall around you, you start making plans to survive."
+    ]
+  },
+  "SD1x02": {
+    "cited": [
+      3,
+      4
+    ],
+    "sources": [
+      "NV._JOB_Timestamp_3371296_Location_(72, 0, 124)_ID_J2019_Actors_Human684_FullInfo_Tackles taking packaged survival meal to inventory.",
+      "NV._JOB_Timestamp_3373802_Location_(124, 0, 106)_ID_J3125_Actors_Human684_FullInfo_Tackles equipping revolver (normal)."
+    ]
+  },
+  "SD1x03": {
+    "cited": [
+      5
+    ],
+    "sources": [
+      "NV._JOB_Timestamp_3377896_Location_(70, 0, 123)_ID_J5192_Actors_Human684_FullInfo_Tackles hauling."
+    ]
+  },
+  "SD1x04": {
+    "cited": [
+      6
+    ],
+    "sources": [
+      "V._JOB_Timestamp_3378023_Location_(75, 0, 133)_ID_J5555_Actors_Human687_FullInfo_Aabrael hauling wood to wooden wall (building)."
+    ]
+  },
+  "SD1x05": {
+    "cited": [
+      9
+    ],
+    "sources": [
+      "V._SL_Timestamp_3388352_Location_(78, 0, 131)_ID_S7_Actors_Human687, Human690_FullInfo_Aabrael exchanged ideas about the connection between the absence of aliens and terror with Solec."
+    ]
+  },
+  "SD1x06": {
+    "cited": [
+      1
+    ],
+    "sources": [
+      "V._ARC_Timestamp_3367500_Location_(0, 0, 0)_ID_L0_Actors_NoSpecifiedActor_FullInfo_The three of you awake in your cryptosleep sarcophagi to the sound of sirens and ripping metal. You barely get to the escape pods before the ship is torn apart. Some time later, you land on this unknown rimworld. As pieces of the shredded starship fall around you, you start making plans to survive."
+    ]
+  },
+  "SD1x07": {
+    "cited": [
+      8
+    ],
+    "sources": [
+      "V._JOB_Timestamp_3387877_Location_(73, 0, 136)_ID_J10357_Actors_Human690_FullInfo_Solec digging at granite."
+    ]
+  },
+  "SD1x08": {
+    "cited": [
+      11
+    ],
+    "sources": [
+      "V._JOB_Timestamp_3393601_Location_(82, 0, 125)_ID_J14356_Actors_Human690_FullInfo_Solec wearing plasteel flak helmet (normal)."
+    ]
+  },
+  "SD1x09": {
+    "cited": [
+      10
+    ],
+    "sources": [
+      "NV._JOB_Timestamp_3390356_Location_(70, 0, 170)_ID_J11438_Actors_Human690_FullInfo_Solec going for a walk."
+    ]
+  }
+}

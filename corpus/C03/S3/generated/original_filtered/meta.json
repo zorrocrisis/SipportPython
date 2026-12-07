@@ -1,0 +1,172 @@
+{
+  "colony": "C03",
+  "session": "S3",
+  "condition": "original_filtered",
+  "params": {
+    "share": 0.5,
+    "total": 12,
+    "ac_seed": 42,
+    "cc_variant": "nearest",
+    "cc_candidates": "filtered",
+    "similarity": "ncd",
+    "cast_block": null
+  },
+  "reference_sessions": [
+    "S2"
+  ],
+  "reference_lines": 9,
+  "model": "gemini-3.5-flash-lite",
+  "narrative_prompt": "prompts/narrative.txt",
+  "dialogue_prompt": "experiments/corpus_prompts/dialogue_from_narrative_sources_round1.txt",
+  "llm_cache_keys": {
+    "narrative": "688e0c7df576d1e02172",
+    "dialogue": "99868d49bfc1d2bb9056"
+  },
+  "pool": [
+    {
+      "n": 1,
+      "channel": "RC dialogue",
+      "label": "Stumpy said 'Norbert, that crash sure woke me up fast.'[x1][V]",
+      "id": "SD2x01"
+    },
+    {
+      "n": 2,
+      "channel": "RC dialogue",
+      "label": "Krystal said 'Norbert, I spent ages hauling wood back to the beds.'[x1][V]",
+      "id": "SD2x08"
+    },
+    {
+      "n": 3,
+      "channel": "AC",
+      "label": "Battle: the panther vs. the monkey[x1][NV]",
+      "id": "B3"
+    },
+    {
+      "n": 4,
+      "channel": "AC",
+      "label": "The monkey was disoriented by the attack.[x1][NV]",
+      "id": "b44"
+    },
+    {
+      "n": 5,
+      "channel": "AC",
+      "label": "A scratch made the monkey crumple.[x1][NV]",
+      "id": "b53"
+    },
+    {
+      "n": 6,
+      "channel": "AC",
+      "label": "A(n) monkey was afflicted with (a) Bitten off (right pinky)[x1][NV]",
+      "id": "H203"
+    },
+    {
+      "n": 7,
+      "channel": "RC event",
+      "label": "Krystal hauling steel to power conduit (building).[x1][V]",
+      "id": "J49660"
+    },
+    {
+      "n": 8,
+      "channel": "AC",
+      "label": "Norbert refueling campfire.[x1][V]",
+      "id": "J53649"
+    },
+    {
+      "n": 9,
+      "channel": "RC event",
+      "label": "Stumpy chatted about breakfast with Norbert.[x1][V]",
+      "id": "S61"
+    },
+    {
+      "n": 10,
+      "channel": "AC",
+      "label": "Stumpy hauling berries x20 to Food storage.[x1][V]",
+      "id": "J57641"
+    },
+    {
+      "n": 11,
+      "channel": "RC event",
+      "label": "Stumpy and Norbert shared a word about facial hair.[x1][V]",
+      "id": "S66"
+    },
+    {
+      "n": 12,
+      "channel": "RC event",
+      "label": "Norbert hauling steel x25 to simple research bench (blueprint).[x1][V]",
+      "id": "J67530"
+    }
+  ],
+  "rc_pairs": [
+    {
+      "dialogue_id": "SD2x01",
+      "event": "Stumpy and Norbert shared a word about facial hair.",
+      "distance": 0.5397
+    },
+    {
+      "dialogue_id": "SD2x01",
+      "event": "Stumpy chatted about breakfast with Norbert.",
+      "distance": 0.5556
+    },
+    {
+      "dialogue_id": "SD2x08",
+      "event": "Krystal hauling steel to power conduit (building).",
+      "distance": 0.5833
+    },
+    {
+      "dialogue_id": "SD2x08",
+      "event": "Norbert hauling steel x25 to simple research bench (blueprint).",
+      "distance": 0.5833
+    },
+    {
+      "dialogue_id": "SD2x01",
+      "event": "The panther scratched the monkey with his right claw.",
+      "distance": 0.5873
+    },
+    {
+      "dialogue_id": "SD2x01",
+      "event": "Crimson lightly rubbed his nose against Krystal's hand.",
+      "distance": 0.5873
+    },
+    {
+      "dialogue_id": "SD2x08",
+      "event": "Norbert quipped about vomiting with Krystal.",
+      "distance": 0.5972
+    },
+    {
+      "dialogue_id": "SD2x08",
+      "event": "Norbert hauling wood to wall torch lamp (building).",
+      "distance": 0.5972
+    },
+    {
+      "dialogue_id": "SD2x08",
+      "event": "Crimson lightly rubbed his nose against Krystal's hand.",
+      "distance": 0.5972
+    },
+    {
+      "dialogue_id": "SD2x05",
+      "event": "Stumpy and Norbert shared a word about facial hair.",
+      "distance": 0.6
+    },
+    {
+      "dialogue_id": "SD2x01",
+      "event": "Clover said a word about space suits to Norbert.",
+      "distance": 0.6032
+    },
+    {
+      "dialogue_id": "SD2x01",
+      "event": "Clover told a joke about making jock straps to Stumpy.",
+      "distance": 0.6032
+    },
+    {
+      "dialogue_id": "SD2x01",
+      "event": "Norbert hauling steel x25 to simple research bench (blueprint).",
+      "distance": 0.6087
+    },
+    {
+      "dialogue_id": "SD2x02",
+      "event": "Crimson lightly rubbed his nose against Krystal's hand.",
+      "distance": 0.619
+    }
+  ],
+  "problems": []
+}

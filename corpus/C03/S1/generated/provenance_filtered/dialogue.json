@@ -1,0 +1,84 @@
+[
+  {
+    "colonist": "Yoko 'Stumpy' Price",
+    "line": "[N], that crash woke me up real quick.",
+    "reported": "Stumpy said that crash woke her up real quick.",
+    "reply": "It's a miracle any of us made it out of the escape pods.",
+    "sources": [
+      1
+    ]
+  },
+  {
+    "colonist": "Yoko 'Stumpy' Price",
+    "line": "[N], I found a solid vein of steel in the rock.",
+    "reported": "Stumpy said she found a solid vein of steel in the rock.",
+    "reply": "That'll make building our defenses a lot easier.",
+    "sources": [
+      6
+    ]
+  },
+  {
+    "colonist": "Yoko 'Stumpy' Price",
+    "line": "[N], Norbert needs to learn when to keep his mouth shut.",
+    "reported": "Stumpy said Norbert needs to learn when to keep his mouth shut.",
+    "reply": "He doesn't know when to drop a bad joke.",
+    "sources": [
+      11
+    ]
+  },
+  {
+    "colonist": "Norbert Moses",
+    "line": "[N], I spent all morning hauling logs to put up these walls.",
+    "reported": "Norbert said he spent all morning hauling logs to put up these walls.",
+    "reply": "Good, we need something solid around here.",
+    "sources": [
+      4
+    ]
+  },
+  {
+    "colonist": "Norbert Moses",
+    "line": "[N], I was just trying to get a laugh out of her.",
+    "reported": "Norbert said he was just trying to get a laugh out of her.",
+    "reply": "You picked the absolute wrong time to flirt.",
+    "sources": [
+      11
+    ]
+  },
+  {
+    "colonist": "Norbert Moses",
+    "line": "[N], we need every bit of steel we can get for that door.",
+    "reported": "Norbert said they need every bit of steel they can get for that door.",
+    "reply": "I'll keep hauling it over as soon as you're ready.",
+    "sources": [
+      7
+    ]
+  },
+  {
+    "colonist": "Krystal Iseart",
+    "line": "[N], I'm keeping this rifle close at hand from now on.",
+    "reported": "Krystal said she's keeping this rifle close at hand from now on.",
+    "reply": "Smart choice on this dirtball.",
+    "sources": [
+      3
+    ]
+  },
+  {
+    "colonist": "Krystal Iseart",
+    "line": "[N], that poor bird was left out there to die.",
+    "reported": "Krystal said that poor bird was left out there to die.",
+    "reply": "At least you managed to drag it back inside safely.",
+    "sources": [
+      8,
+      10
+    ]
+  },
+  {
+    "colonist": "Krystal Iseart",
+    "line": "[N], I patched up that injured animal myself.",
+    "reported": "Krystal said she patched up that injured animal herself.",
+    "reply": "Let's hope it actually survives the night.",
+    "sources": [
+      10
+    ]
+  }
+]

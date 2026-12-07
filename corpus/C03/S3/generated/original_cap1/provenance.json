@@ -1,0 +1,102 @@
+{
+  "SD3x01": {
+    "cited": [
+      1
+    ],
+    "sources": [
+      "V._SL_Timestamp_87790_Location_(122, 0, 184)_ID_S22_Actors_Human973, Human976_FullInfo_Stumpy connected on the topic of dead loved ones with Norbert."
+    ]
+  },
+  "SD3x02": {
+    "cited": [
+      2
+    ],
+    "sources": [
+      "V._ARC_Timestamp_15000_Location_(0, 0, 0)_ID_L0_Actors_NoSpecifiedActor_FullInfo_The three of you awake in your cryptosleep sarcophagi to the sound of sirens and ripping metal. You barely get to the escape pods before the ship is torn apart. Some time later, you land on this unknown rimworld. As pieces of the shredded starship fall around you, you start making plans to survive."
+    ]
+  },
+  "SD3x03": {
+    "cited": [
+      11
+    ],
+    "sources": [
+      "V._JOB_Timestamp_153926_Location_(121, 0, 197)_ID_J57641_Actors_Human973_FullInfo_Stumpy hauling berries x20 to Food storage."
+    ]
+  },
+  "SD3x04": {
+    "cited": [
+      2
+    ],
+    "sources": [
+      "V._ARC_Timestamp_15000_Location_(0, 0, 0)_ID_L0_Actors_NoSpecifiedActor_FullInfo_The three of you awake in your cryptosleep sarcophagi to the sound of sirens and ripping metal. You barely get to the escape pods before the ship is torn apart. Some time later, you land on this unknown rimworld. As pieces of the shredded starship fall around you, you start making plans to survive."
+    ]
+  },
+  "SD3x05": {
+    "cited": [
+      10
+    ],
+    "sources": [
+      "V._JOB_Timestamp_146797_Location_(130, 0, 189)_ID_J53649_Actors_Human976_FullInfo_Norbert refueling campfire."
+    ]
+  },
+  "SD3x06": {
+    "cited": [
+      12
+    ],
+    "sources": [
+      "V._SL_Timestamp_171969_Location_(121, 0, 182)_ID_S69_Actors_Human976, Human979_FullInfo_Norbert said a word about cooking with pumpkins to Krystal."
+    ]
+  },
+  "SD3x07": {
+    "cited": [
+      3
+    ],
+    "sources": [
+      "NV._JOB_Timestamp_36114_Location_(90, 0, 72)_ID_J11606_Actors_Human47356_FullInfo_Clover downed.",
+      "V._JOB_Timestamp_46562_Location_(117, 0, 188)_ID_J14812_Actors_Human979_FullInfo_Krystal rescuing Clover."
+    ]
+  },
+  "SD3x08": {
+    "cited": [
+      1,
+      3
+    ],
+    "sources": [
+      "V._SL_Timestamp_87790_Location_(122, 0, 184)_ID_S22_Actors_Human973, Human976_FullInfo_Stumpy connected on the topic of dead loved ones with Norbert.",
+      "NV._JOB_Timestamp_36114_Location_(90, 0, 72)_ID_J11606_Actors_Human47356_FullInfo_Clover downed.",
+      "V._JOB_Timestamp_46562_Location_(117, 0, 188)_ID_J14812_Actors_Human979_FullInfo_Krystal rescuing Clover."
+    ]
+  },
+  "SD3x09": {
+    "cited": [
+      12
+    ],
+    "sources": [
+      "V._SL_Timestamp_171969_Location_(121, 0, 182)_ID_S69_Actors_Human976, Human979_FullInfo_Norbert said a word about cooking with pumpkins to Krystal."
+    ]
+  },
+  "SD3x10": {
+    "cited": [
+      2
+    ],
+    "sources": [
+      "V._ARC_Timestamp_15000_Location_(0, 0, 0)_ID_L0_Actors_NoSpecifiedActor_FullInfo_The three of you awake in your cryptosleep sarcophagi to the sound of sirens and ripping metal. You barely get to the escape pods before the ship is torn apart. Some time later, you land on this unknown rimworld. As pieces of the shredded starship fall around you, you start making plans to survive."
+    ]
+  },
+  "SD3x11": {
+    "cited": [
+      1
+    ],
+    "sources": [
+      "V._SL_Timestamp_87790_Location_(122, 0, 184)_ID_S22_Actors_Human973, Human976_FullInfo_Stumpy connected on the topic of dead loved ones with Norbert."
+    ]
+  },
+  "SD3x12": {
+    "cited": [
+      4
+    ],
+    "sources": [
+      "NV._CL_Timestamp_136175_Location_(108, 0, 50)_ID_B3_Actors_Panther47079, Monkey47101_FullInfo_Battle: the panther vs. the monkey"
+    ]
+  }
+}

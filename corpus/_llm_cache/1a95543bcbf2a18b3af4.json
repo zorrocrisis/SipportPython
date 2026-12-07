@@ -1,0 +1,15 @@
+{
+  "text": "[\n  {\"colonist\": \"Yoko 'Stumpy' Price\", \"line\": \"[N], I kept the fire going and sorted out our meals.\", \"reported\": \"Stumpy said she kept the fire going and sorted out our meals.\", \"reply\": \"Good, we need to stay well-fed.\", \"sources\": [1, 2]},\n  {\"colonist\": \"Yoko 'Stumpy' Price\", \"line\": \"[N], I spent the afternoon hauling wood to finish that bed.\", \"reported\": \"Stumpy said she spent the afternoon hauling wood to finish that bed.\", \"reply\": \"Thank you, having a proper place to sleep will help.\", \"sources\": [5]},\n  {\"colonist\": \"Yoko 'Stumpy' Price\", \"line\": \"[N], I heard some commotion outside while I was working.\", \"reported\": \"Stumpy said she heard some commotion outside while she was working.\", \"reply\": \"It was just me trying to get some game.\", \"sources\": [6, 7]},\n  {\"colonist\": \"Norbert Moses\", \"line\": \"[N], I need to finish hauling these supplies before dark.\", \"reported\": \"Norbert said he needed to finish hauling these supplies before dark.\", \"reply\": \"Let me know if you need any help with that.\", \"sources\": [8]},\n  {\"colonist\": \"Norbert Moses\", \"line\": \"[N], that panther out there took down a rat in seconds.\", \"reported\": \"Norbert said that panther out there took down a rat in seconds.\", \"reply\": \"That is unsettling. We should keep our distance.\", \"sources\": [3, 4]},\n  {\"colonist\": \"Norbert Moses\", \"line\": \"[N], Krystal missed every single shot she took at that guinea pig.\", \"reported\": \"Norbert said Krystal missed every single shot she took at that guinea pig.\", \"reply\": \"Those little things move way too fast.\", \"sources\": [6, 11]},\n  {\"colonist\": \"Krystal Iseart\", \"line\": \"[N], that rodent dodged every single bullet I fired.\", \"reported\": \"Krystal said that rodent dodged every single bullet she fired.\", \"reply\": \"Maybe you should practice on a stationary target.\", \"sources\": [6, 10, 11]},\n  {\"colonist\": \"Krystal Iseart\", \"line\": \"[N], hauling all this timber for the bed left me exhausted.\", \"reported\": \"Krystal said hauling all this timber for the bed left her exhausted.\", \"reply\": \"Sit down and rest for a bit.\", \"sources\": [5]},\n  {\"colonist\": \"Krystal Iseart\", \"line\": \"[N], holding the rifle didn't help much when my aim was that bad.\", \"reported\": \"Krystal said holding the rifle didn't help much when her aim was that bad.\", \"reply\": \"At least you are trying to protect us.\", \"sources\": [7, 9]}\n]",
+  "usage": {
+    "completion_tokens": 642,
+    "prompt_tokens": 1870,
+    "total_tokens": 2512,
+    "model": "gemini-3.5-flash-lite"
+  },
+  "model": "gemini-3.5-flash-lite",
+  "mode": "dialogue_from_narrative",
+  "key": "1a95543bcbf2a18b3af4",
+  "cast_block": null,
+  "seconds": 11.48,
+  "prompt_file": "experiments/corpus_prompts/dialogue_from_narrative_sources_memory.txt"
+}

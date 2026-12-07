@@ -1,0 +1,23 @@
+Stumpy said 'Krystal, I've been hauling supplies all day to get everything put away properly.'[x1][V]
+
+Norbert said 'Stumpy, I spent all morning dragging timber and steel over to build those walls.'[x1][V]
+
+Norbert said 'Stumpy, I hauled more wood over so we can finally finish assembling those new beds.'[x1][V]
+
+Krystal said 'Stumpy, Norbert didn't stop hauling steel and timber across the camp all morning.'[x1][V]
+
+Battle: the panther vs. the monkey[x1][NV]
+
+The monkey was disoriented by the attack.[x1][NV]
+
+A scratch made the monkey crumple.[x1][NV]
+
+A(n) monkey was afflicted with (a) Bitten off (right pinky)[x1][NV]
+
+Norbert refueling campfire.[x1][V]
+
+Stumpy hauling.[x3][V]
+
+Norbert hauling wood x25 to wooden door (building).[x1][V]
+
+Stumpy hauling berries x20 to Food storage.[x1][V]

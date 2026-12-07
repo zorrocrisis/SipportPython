@@ -1,0 +1,172 @@
+{
+  "colony": "C03",
+  "session": "S2",
+  "condition": "original_memory",
+  "params": {
+    "share": 0.5,
+    "total": 12,
+    "ac_seed": 42,
+    "cc_variant": "nearest",
+    "cc_candidates": "all",
+    "similarity": "ncd",
+    "cast_block": null
+  },
+  "reference_sessions": [
+    "S1"
+  ],
+  "reference_lines": 9,
+  "model": "gemini-3.5-flash-lite",
+  "narrative_prompt": "experiments/corpus_prompts/narrative_memory.txt",
+  "dialogue_prompt": "experiments/corpus_prompts/dialogue_from_narrative_sources_memory.txt",
+  "llm_cache_keys": {
+    "narrative": "db4fe1c48bcb1dd66fc6",
+    "dialogue": "515df906894e3c03060b"
+  },
+  "pool": [
+    {
+      "n": 1,
+      "channel": "AC",
+      "label": "Stumpy refueling campfire.[x1][V]",
+      "id": "J25665"
+    },
+    {
+      "n": 2,
+      "channel": "AC",
+      "label": "Stumpy hauling packaged survival meal x3 to Food storage.[x1][V]",
+      "id": "J25943"
+    },
+    {
+      "n": 3,
+      "channel": "AC",
+      "label": "The panther tore the rat with her left claw.[x1][NV]",
+      "id": "b14"
+    },
+    {
+      "n": 4,
+      "channel": "AC",
+      "label": "Scratch in the body caused the rat to die.[x1][NV]",
+      "id": "b15"
+    },
+    {
+      "n": 5,
+      "channel": "AC",
+      "label": "Krystal hauling wood x45 to wooden bed (building).[x1][V]",
+      "id": "J29220"
+    },
+    {
+      "n": 6,
+      "channel": "RC event",
+      "label": "Krystal slowly shot her bolt-action rifle at the guinea pig.[x1][NV]",
+      "id": "b16"
+    },
+    {
+      "n": 7,
+      "channel": "RC event",
+      "label": "Stumpy connected on the topic of dead loved ones with Norbert.[x1][V]",
+      "id": "S22"
+    },
+    {
+      "n": 8,
+      "channel": "AC",
+      "label": "Stumpy hauling.[x1][V]",
+      "id": "J31671"
+    },
+    {
+      "n": 9,
+      "channel": "RC event",
+      "label": "Krystal shot a bolt-action rifle bullet at the guinea pig.[x1][NV]",
+      "id": "b26"
+    },
+    {
+      "n": 10,
+      "channel": "RC event",
+      "label": "The guinea pig ducked aside at the last moment, Krystal's bolt-action rifle bullet digging into the ground.[x1][NV]",
+      "id": "b29"
+    },
+    {
+      "n": 11,
+      "channel": "RC dialogue",
+      "label": "Stumpy said 'Norbert, that drop pod landing still has my ears ringing.'[x1][V]",
+      "id": "SD1x01"
+    },
+    {
+      "n": 12,
+      "channel": "RC dialogue",
+      "label": "Krystal said 'Stumpy, I grabbed that bolt-action rifle the moment we unpacked our gear.'[x1][V]",
+      "id": "SD1x07"
+    }
+  ],
+  "rc_pairs": [
+    {
+      "dialogue_id": "SD1x07",
+      "event": "Krystal shot a bolt-action rifle bullet at the guinea pig.",
+      "distance": 0.5465
+    },
+    {
+      "dialogue_id": "SD1x07",
+      "event": "The guinea pig ducked aside at the last moment, Krystal's bolt-action rifle bullet digging into the ground.",
+      "distance": 0.5474
+    },
+    {
+      "dialogue_id": "SD1x01",
+      "event": "Stumpy connected on the topic of dead loved ones with Norbert.",
+      "distance": 0.5541
+    },
+    {
+      "dialogue_id": "SD1x07",
+      "event": "Krystal slowly shot her bolt-action rifle at the guinea pig.",
+      "distance": 0.5698
+    },
+    {
+      "dialogue_id": "SD1x07",
+      "event": "Krystal shot her bolt-action rifle at the guinea pig.",
+      "distance": 0.5698
+    },
+    {
+      "dialogue_id": "SD1x07",
+      "event": "The guinea pig jolted aside at the last instant, Krystal's bolt-action rifle bullet flying high into the air.",
+      "distance": 0.5773
+    },
+    {
+      "dialogue_id": "SD1x01",
+      "event": "Norbert made a contemptuous remark about Stumpy's broad-mindedness.",
+      "distance": 0.5811
+    },
+    {
+      "dialogue_id": "SD1x01",
+      "event": "Norbert chatted about horseshoes with Stumpy.",
+      "distance": 0.5811
+    },
+    {
+      "dialogue_id": "SD1x07",
+      "event": "Krystal competently shot her bolt-action rifle at the guinea pig.",
+      "distance": 0.5814
+    },
+    {
+      "dialogue_id": "SD1x09",
+      "event": "Krystal and Stumpy had a heartfelt conversation about primitivism.",
+      "distance": 0.5875
+    },
+    {
+      "dialogue_id": "SD1x07",
+      "event": "The guinea pig jolted aside at the last instant, Krystal's bolt-action rifle bullet missing by a small margin.",
+      "distance": 0.5876
+    },
+    {
+      "dialogue_id": "SD1x07",
+      "event": "Krystal fired tentatively at the guinea pig with her bolt-action rifle.",
+      "distance": 0.6047
+    },
+    {
+      "dialogue_id": "SD1x07",
+      "event": "Krystal tried to shoot at the guinea pig with her bolt-action rifle.",
+      "distance": 0.6047
+    },
+    {
+      "dialogue_id": "SD1x04",
+      "event": "Stumpy connected on the topic of dead loved ones with Norbert.",
+      "distance": 0.6047
+    }
+  ],
+  "problems": []
+}

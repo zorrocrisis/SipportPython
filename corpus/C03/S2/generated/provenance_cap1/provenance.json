@@ -1,0 +1,78 @@
+{
+  "SD2x01": {
+    "cited": [
+      4,
+      5,
+      10
+    ],
+    "sources": [
+      "V._JOB_Timestamp_75617_Location_(130, 0, 189)_ID_J25665_Actors_Human973_FullInfo_Stumpy refueling campfire.",
+      "V._JOB_Timestamp_78699_Location_(128, 0, 191)_ID_J25943_Actors_Human973_FullInfo_Stumpy hauling packaged survival meal x3 to Food storage.",
+      "V._JOB_Timestamp_88496_Location_(108, 0, 183)_ID_J31671_Actors_Human973_FullInfo_Stumpy hauling."
+    ]
+  },
+  "SD2x02": {
+    "cited": [
+      2
+    ],
+    "sources": [
+      "NV._JOB_Timestamp_33409_Location_(125, 0, 193)_ID_J10160_Actors_Human976_FullInfo_Norbert hauling steel x25 to steel door (building)."
+    ]
+  },
+  "SD2x03": {
+    "cited": [
+      3
+    ],
+    "sources": [
+      "V._JOB_Timestamp_16754_Location_(117, 0, 145)_ID_J892_Actors_Human979_FullInfo_Krystal equipping bolt-action rifle (normal)."
+    ]
+  },
+  "SD2x04": {
+    "cited": [
+      1
+    ],
+    "sources": [
+      "NV._JOB_Timestamp_22626_Location_(116, 0, 188)_ID_J2912_Actors_Human976_FullInfo_Norbert hauling wood x5 to wooden wall (building)."
+    ]
+  },
+  "SD2x05": {
+    "cited": [
+      2
+    ],
+    "sources": [
+      "NV._JOB_Timestamp_33409_Location_(125, 0, 193)_ID_J10160_Actors_Human976_FullInfo_Norbert hauling steel x25 to steel door (building)."
+    ]
+  },
+  "SD2x06": {
+    "cited": [
+      12
+    ],
+    "sources": [
+      "V._JOB_Timestamp_107536_Location_(116, 0, 188)_ID_J42996_Actors_Human976_FullInfo_Norbert hauling wood x45 to wooden bed (building)."
+    ]
+  },
+  "SD2x07": {
+    "cited": [
+      3
+    ],
+    "sources": [
+      "V._JOB_Timestamp_16754_Location_(117, 0, 145)_ID_J892_Actors_Human979_FullInfo_Krystal equipping bolt-action rifle (normal)."
+    ]
+  },
+  "SD2x08": {
+    "cited": [
+      8
+    ],
+    "sources": [
+      "V._JOB_Timestamp_84377_Location_(124, 0, 187)_ID_J29220_Actors_Human979_FullInfo_Krystal hauling wood x45 to wooden bed (building)."
+    ]
+  },
+  "SD2x09": {
+    "cited": [
+      9
+    ],
+    "sources": [
+      "NV._CL_Timestamp_88115_Location_(182, 0, 98)_ID_b23_Actors_Human979, GuineaPig47096_FullInfo_Krystal shot her bolt-action rifle at the guinea pig."
+    ]
+  }
+}

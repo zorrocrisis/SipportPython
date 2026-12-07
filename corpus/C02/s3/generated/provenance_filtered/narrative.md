@@ -1,0 +1,3 @@
+Life at the New Arrivals colony settled into a routine of construction and resource gathering, with Toni reinforcing steel plates and hauling slate blocks, while Lumi safely stored recovered medicines. Yet, underlying tension persisted; Toni confessed to exhaustion from hauling timber for the gates and experienced an unnerving wave of foreboding while approaching an ancient, dusty wall. 
+
+Away from the settlement's daily labor, the wilderness proved unforgiving as a cougar hunted down and killed a local hare. Meanwhile, stored provisions dwindled as rations rotted away. This fragile peace shattered abruptly when the colony was suddenly plunged into a chaotic, multi-sided skirmish, marked by a desperate, airborne exchange of gunfire.

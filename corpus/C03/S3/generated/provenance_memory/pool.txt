@@ -1,0 +1,27 @@
+A(n) cassowary consuming area.[x2][NV]
+
+Battle: the panther vs. the monkey[x1][NV]
+
+The monkey was disoriented by the attack.[x1][NV]
+
+A scratch made the monkey crumple.[x1][NV]
+
+A(n) monkey was afflicted with (a) Bitten off (right pinky)[x1][NV]
+
+Norbert refueling campfire.[x1][V]
+
+Stumpy hauling.[x3][V]
+
+A(n) cassowary consuming grass.[x3][NV]
+
+Stumpy hauling berries x20 to Food storage.[x1][V]
+
+### Said in the previous session ###
+- Stumpy said 'Norbert, my arms are exhausted from all that hauling.'
+  Related event this session: Stumpy hauling.
+- Norbert said 'Krystal, that big bird is still grazing right outside our camp.'
+  Related event this session: A(n) cassowary consuming area.
+  Related event this session: A(n) cassowary consuming grass.
+- Krystal said 'Norbert, that large bird is eating the grass near the edge of camp.'
+  Related event this session: A(n) cassowary consuming grass.
+  Related event this session: A(n) cassowary consuming area.

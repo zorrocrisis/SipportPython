@@ -1,0 +1,14 @@
+{
+  "text": "Life at the New Arrivals colony settled into a routine of heavy labor and quiet vigilance. While Yoko 'Stumpy' Price spent her afternoon hauling supplies and berries to food storage across the base, the perimeter remained a zone of silent tension. Norbert Moses refueled the campfire as dusk fell, noting the rustling grass beyond the fence where local cassowaries grazed undisturbed. Further out in the wilderness, unseen by the colonists, nature played out its own brutal drama as a panther ambushed and mutilated a disoriented monkey. Back within the relative safety of the camp, Krystal Iseart kept watch, reporting the lingering presence of large wildlife near the compound.",
+  "usage": {
+    "completion_tokens": 133,
+    "prompt_tokens": 975,
+    "total_tokens": 1108,
+    "model": "gemini-3.5-flash-lite"
+  },
+  "model": "gemini-3.5-flash-lite",
+  "mode": "narrative",
+  "key": "9a2c47235eaf0a49bbd3",
+  "cast_block": null,
+  "prompt_file": "prompts/narrative.txt"
+}

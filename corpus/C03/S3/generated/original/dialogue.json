@@ -1,0 +1,92 @@
+[
+  {
+    "v": "not_used",
+    "colonist": "Yoko 'Stumpy' Price",
+    "line": "[N], talking with Norbert about our past made the grief feel a bit lighter.",
+    "reported": "Stumpy said that talking with Norbert about their past made the grief feel a bit lighter.",
+    "reply": "It really helps to share those memories instead of keeping them bottled up inside.",
+    "sources": [
+      1
+    ]
+  },
+  {
+    "v": "not_used",
+    "colonist": "Yoko 'Stumpy' Price",
+    "line": "[N], I got all those harvested berries hauled over to the food storage.",
+    "reported": "Stumpy said she got all those harvested berries hauled over to the food storage.",
+    "reply": "Good job, we need to keep our supplies properly stored before they spoil.",
+    "sources": [
+      11
+    ]
+  },
+  {
+    "v": "not_used",
+    "colonist": "Yoko 'Stumpy' Price",
+    "line": "[N], did you hear that awful noise out in the brush just now?",
+    "reported": "Stumpy asked if anyone heard that awful noise out in the brush just now.",
+    "reply": "Yeah, sounded like a predator taking down another animal. We should stay close to camp.",
+    "sources": [
+      5
+    ]
+  },
+  {
+    "v": "not_used",
+    "colonist": "Norbert Moses",
+    "line": "[N], Stumpy and I really connected while talking about the people we've lost.",
+    "reported": "Norbert said he and Stumpy really connected while talking about the people they've lost.",
+    "reply": "It is good you two are finding some comfort in each other during these hard times.",
+    "sources": [
+      2
+    ]
+  },
+  {
+    "v": "not_used",
+    "colonist": "Norbert Moses",
+    "line": "[N], I just added more wood to keep the campfire burning against this chill.",
+    "reported": "Norbert said he just added more wood to keep the campfire burning against this chill.",
+    "reply": "Thanks, the temperature drops fast once the sun starts going down out here.",
+    "sources": [
+      10
+    ]
+  },
+  {
+    "v": "not_used",
+    "colonist": "Norbert Moses",
+    "line": "[N], Krystal and I were just chatting about different ways to cook with pumpkins.",
+    "reported": "Norbert said he and Krystal were just chatting about different ways to cook with pumpkins.",
+    "reply": "Pumpkin stew sounds pretty good right about now if we have the ingredients.",
+    "sources": [
+      12
+    ]
+  },
+  {
+    "v": "not_used",
+    "colonist": "Krystal Iseart",
+    "line": "[N], Norbert and I talked about what makes a living space actually feel comfortable.",
+    "reported": "Krystal said she and Norbert talked about what makes a living space actually feel comfortable.",
+    "reply": "A little domestic routine is the only thing keeping us sane in a place like this.",
+    "sources": [
+      4
+    ]
+  },
+  {
+    "v": "not_used",
+    "colonist": "Krystal Iseart",
+    "line": "[N], I missed that target entirely with my rifle earlier today.",
+    "reported": "Krystal admitted she missed that target entirely with her rifle earlier today.",
+    "reply": "Don't sweat it, targeting fast-moving animals in the wild is harder than it looks.",
+    "sources": [
+      3
+    ]
+  },
+  {
+    "v": "not_used",
+    "colonist": "Krystal Iseart",
+    "line": "[N], something violent just happened out in the wilderness near our perimeter.",
+    "reported": "Krystal said something violent just happened out in the wilderness near their perimeter.",
+    "reply": "Keep your weapons ready then, we don't want any unwanted visitors wandering into camp.",
+    "sources": [
+      5
+    ]
+  }
+]

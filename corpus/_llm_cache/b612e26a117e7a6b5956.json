@@ -1,0 +1,13 @@
+{
+  "text": "Following the crash, the survivors of New Arrivals set about establishing their perimeter. Solec cleared his head with quiet walks, occasionally taking potshots at local wildlife, while Aabrael shouldered the physical burden of the settlement, hauling timber and tending to the walls and torches. \n\nTensions frayed beneath the strain of survival. Aabrael, showing his abrasive side, openly slandered Carrie \"Tackles\" Patterson's hardiness. The insult struck a volatile nerve. Succumbing to her suppressed impulses, Tackles launched into a destructive fire-starting spree, wandering the fledgling colony while randomly setting blazes. Despite the chaos, Aabrael persevered, harvesting local berries and continuing his grueling labor as the settlement struggled to hold together.",
+  "usage": {
+    "completion_tokens": 152,
+    "prompt_tokens": 976,
+    "total_tokens": 1128,
+    "model": "gemini-3.5-flash-lite"
+  },
+  "model": "gemini-3.5-flash-lite",
+  "mode": "narrative",
+  "key": "b612e26a117e7a6b5956",
+  "prompt_file": "prompts/narrative.txt"
+}

@@ -1,0 +1,23 @@
+Stumpy said 'Norbert, that crash sure woke me up fast.'[x1][V]
+
+Krystal said 'Norbert, I spent ages hauling wood back to the beds.'[x1][V]
+
+Battle: the panther vs. the monkey[x1][NV]
+
+The monkey was disoriented by the attack.[x1][NV]
+
+A scratch made the monkey crumple.[x1][NV]
+
+A(n) monkey was afflicted with (a) Bitten off (right pinky)[x1][NV]
+
+Krystal hauling steel to power conduit (building).[x1][V]
+
+Norbert refueling campfire.[x1][V]
+
+Stumpy chatted about breakfast with Norbert.[x1][V]
+
+Stumpy hauling berries x20 to Food storage.[x1][V]
+
+Stumpy and Norbert shared a word about facial hair.[x1][V]
+
+Norbert hauling steel x25 to simple research bench (blueprint).[x1][V]

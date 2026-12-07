@@ -1,0 +1,3 @@
+Awakening from cryptosleep to the sound of a tearing starship, Yoko 'Stumpy' Price, Norbert Moses, and Krystal Iseart narrowly escaped in drop pods to an unknown rimworld. As the wreckage rained down, the survivors immediately set to work carving a foothold into the landscape. 
+
+Norbert began fortifying their crude shelter with wood and steel, accidentally striking a rich vein of compacted steel during the excavations. While Stumpy mined valuable machinery components from the earth, Krystal armed herself with a bolt-action rifle and rescued a downed outsider named Clover. Amidst the grueling labor, Norbert attempted to win Stumpy's affections with playful banter, though his advance was thoroughly ignored.

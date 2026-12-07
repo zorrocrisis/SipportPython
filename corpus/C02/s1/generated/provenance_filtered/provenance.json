@@ -1,0 +1,74 @@
+{
+  "SD1x01": {
+    "cited": [
+      1
+    ],
+    "sources": [
+      "V._ARC_Timestamp_17500_Location_(0, 0, 0)_ID_L0_Actors_NoSpecifiedActor_FullInfo_The three of you awake in your cryptosleep sarcophagi to the sound of sirens and ripping metal. You barely get to the escape pods before the ship is torn apart. Some time later, you land on this unknown rimworld. As pieces of the shredded starship fall around you, you start making plans to survive."
+    ]
+  },
+  "SD1x02": {
+    "cited": [
+      2
+    ],
+    "sources": [
+      "V._JOB_Timestamp_34542_Location_(202, 0, 175)_ID_J4333_Actors_Human642_FullInfo_Toni hauling wood x7 to wall (blueprint)."
+    ]
+  },
+  "SD1x03": {
+    "cited": [
+      11
+    ],
+    "sources": [
+      "V._SL_Timestamp_50531_Location_(194, 0, 168)_ID_S53_Actors_Human645, Human648_FullInfo_Lucky tried to woo Lumi by jokingly poking at her friends. Lumi responded well and is now Lucky's lover."
+    ]
+  },
+  "SD1x04": {
+    "cited": [
+      3
+    ],
+    "sources": [
+      "NV._CL_Timestamp_38260_Location_(186, 0, 135)_ID_B0_Actors_Human642, Human22160, Human645, Human648, Human22156_FullInfo_Battle: New Arrivals vs Pact of Xodoalo"
+    ]
+  },
+  "SD1x05": {
+    "cited": [
+      4
+    ],
+    "sources": [
+      "V._CL_Timestamp_38261_Location_(186, 0, 135)_ID_b11_Actors_Human645, Human22156_FullInfo_Lucky shot at Gallo."
+    ]
+  },
+  "SD1x06": {
+    "cited": [
+      11
+    ],
+    "sources": [
+      "V._SL_Timestamp_50531_Location_(194, 0, 168)_ID_S53_Actors_Human645, Human648_FullInfo_Lucky tried to woo Lumi by jokingly poking at her friends. Lumi responded well and is now Lucky's lover."
+    ]
+  },
+  "SD1x07": {
+    "cited": [
+      5
+    ],
+    "sources": [
+      "V._CL_Timestamp_38494_Location_(190, 0, 131)_ID_b19_Actors_Human22156, Human648_FullInfo_Lumi jolted aside at the last instant, Gallo's shortbow arrow flying high into the air."
+    ]
+  },
+  "SD1x08": {
+    "cited": [
+      8
+    ],
+    "sources": [
+      "V._CL_Timestamp_39147_Location_(189, 0, 134)_ID_b42_Actors_Human648, Human22160_FullInfo_Lumi aimed and fired at Crow."
+    ]
+  },
+  "SD1x09": {
+    "cited": [
+      9
+    ],
+    "sources": [
+      "NV._JOB_Timestamp_40806_Location_(190, 0, 131)_ID_J5973_Actors_Human648_FullInfo_Lumi stripping Gallo, Weaver (dead)."
+    ]
+  }
+}

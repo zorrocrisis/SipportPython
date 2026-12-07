@@ -1,0 +1,86 @@
+[
+  {
+    "colonist": "Carrie 'Tackles' Patterson",
+    "line": "[N], I've been hauling all that salvaged wood while wearing these heavy flak pants.",
+    "reported": "Tackles said she had been hauling all that salvaged wood while wearing those heavy flak pants.",
+    "reply": "Your gear looks sturdy enough for the job.",
+    "sources": [
+      1,
+      6
+    ]
+  },
+  {
+    "colonist": "Carrie 'Tackles' Patterson",
+    "line": "[N], Aabrael and I were joking around about making baseball caps out here.",
+    "reported": "Tackles said she and Aabrael were joking around about making baseball caps out there.",
+    "reply": "At least you two found something to laugh about after the sirens.",
+    "sources": [
+      8
+    ]
+  },
+  {
+    "colonist": "Carrie 'Tackles' Patterson",
+    "line": "[N], we finally struck some compacted machinery buried in the dirt.",
+    "reported": "Tackles said they finally struck some compacted machinery buried in the dirt.",
+    "reply": "That could be useful if we can figure out how to dig it out.",
+    "sources": [
+      9
+    ]
+  },
+  {
+    "colonist": "Andrzej 'Aabrael' Zadlo",
+    "line": "[N], those blaring emergency sirens nearly gave me a heart attack when we woke up.",
+    "reported": "Aabrael said those blaring emergency sirens nearly gave him a heart attack when they woke up.",
+    "reply": "The noise was certainly enough to put everyone on edge right away.",
+    "sources": [
+      2
+    ]
+  },
+  {
+    "colonist": "Andrzej 'Aabrael' Zadlo",
+    "line": "[N], I spent all morning hauling salvaged wood over to the stockpile.",
+    "reported": "Aabrael said he spent all morning hauling salvaged wood over to the stockpile.",
+    "reply": "I saw you moving those piles across the compound earlier.",
+    "sources": [
+      7,
+      10
+    ]
+  },
+  {
+    "colonist": "Andrzej 'Aabrael' Zadlo",
+    "line": "[N], I was talking to Tackles about the crags near the edge of the camp.",
+    "reported": "Aabrael said he was talking to Tackles about the crags near the edge of the camp.",
+    "reply": "There might be more metal hidden out in those rocks.",
+    "sources": [
+      11
+    ]
+  },
+  {
+    "colonist": "Soleceon 'Solec' Cross",
+    "line": "[N], putting on this flak helmet makes me feel a little safer.",
+    "reported": "Solec said putting on that flak helmet made him feel a little safer.",
+    "reply": "It never hurts to have some protection after hearing those alarms.",
+    "sources": [
+      3
+    ]
+  },
+  {
+    "colonist": "Soleceon 'Solec' Cross",
+    "line": "[N], I dropped that rogue raccoon with a single rifle shot.",
+    "reported": "Solec said he dropped that rogue raccoon with a single rifle shot.",
+    "reply": "That was a clean hit from quite a distance.",
+    "sources": [
+      4,
+      5
+    ]
+  },
+  {
+    "colonist": "Soleceon 'Solec' Cross",
+    "line": "[N], we actually struck a vein of compacted machinery in the crags.",
+    "reported": "Solec said they actually struck a vein of compacted machinery in the crags.",
+    "reply": "I wonder what kind of scrap we can salvage from it.",
+    "sources": [
+      9
+    ]
+  }
+]

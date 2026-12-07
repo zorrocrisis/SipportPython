@@ -1,0 +1,15 @@
+{
+  "text": "[\n  {\"colonist\": \"Yoko 'Stumpy' Price\", \"line\": \"[N], I spent the morning stacking up survival meals by the food storage.\", \"reported\": \"Stumpy said she spent the morning stacking up survival meals by the food storage.\", \"reply\": \"Good, keeping our supplies organized is a priority.\", \"sources\": [5]},\n  {\"colonist\": \"Yoko 'Stumpy' Price\", \"line\": \"[N], the campfire needed fresh fuel so I got it burning right again.\", \"reported\": \"Stumpy said the campfire needed fresh fuel so she got it burning right again.\", \"reply\": \"Thanks, we need it for warmth and cooking.\", \"sources\": [1]},\n  {\"colonist\": \"Yoko 'Stumpy' Price\", \"line\": \"[N], hauling all those heavy loads of materials took most of my energy today.\", \"reported\": \"Stumpy said hauling all those heavy loads of materials took most of my energy today.\", \"reply\": \"Take a break, you've done enough for one day.\", \"sources\": [9]},\n  {\"colonist\": \"Norbert Moses\", \"line\": \"[N], I dumped the rest of the steel right on that new stool.\", \"reported\": \"Norbert said he dumped the rest of the steel right on that new stool.\", \"reply\": \"That clears up the floor space nicely.\", \"sources\": [10]},\n  {\"colonist\": \"Norbert Moses\", \"line\": \"[N], I noticed that big bird just wandering through the bushes again.\", \"reported\": \"Norbert said he noticed that big bird just wandering through the bushes again.\", \"reply\": \"Keep an eye on it so it doesn't get aggressive.\", \"sources\": [2, 4]},\n  {\"colonist\": \"Norbert Moses\", \"line\": \"[N], that bird spent a good while grazing on the tall grass outside.\", \"reported\": \"Norbert said that bird spent a good while grazing on the tall grass outside.\", \"reply\": \"At least it's peaceful for now.\", \"sources\": [3]},\n  {\"colonist\": \"Krystal Iseart\", \"line\": \"[N], I finally finished hauling all the wood we needed for the beds.\", \"reported\": \"Krystal said she finally finished hauling all the wood we needed for the beds.\", \"reply\": \"Finally, my back was aching from sleeping on the ground.\", \"sources\": [8]},\n  {\"colonist\": \"Krystal Iseart\", \"line\": \"[N], did you hear any strange noises coming from the brush earlier?\", \"reported\": \"Krystal asked if I heard any strange noises coming from the brush earlier.\", \"reply\": \"No, I was too focused on my work to notice.\", \"sources\": [6]},\n  {\"colonist\": \"Krystal Iseart\", \"line\": \"[N], something out in the wilderness took down a rat in the undergrowth.\", \"reported\": \"Krystal said something out in the wilderness took down a rat in the undergrowth.\", \"reply\": \"Let's stay inside the camp perimeter until morning.\", \"sources\": [6, 7]}\n]",
+  "usage": {
+    "completion_tokens": 666,
+    "prompt_tokens": 1871,
+    "total_tokens": 2537,
+    "model": "gemini-3.5-flash-lite"
+  },
+  "model": "gemini-3.5-flash-lite",
+  "mode": "dialogue_from_narrative",
+  "key": "11c6681ceb4beee0d295",
+  "cast_block": null,
+  "seconds": 11.37,
+  "prompt_file": "experiments/corpus_prompts/dialogue_from_narrative_sources_memory.txt"
+}

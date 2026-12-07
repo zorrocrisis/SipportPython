@@ -1,0 +1,82 @@
+{
+  "SD2x01": {
+    "cited": [
+      1
+    ],
+    "sources": [
+      "NV._JOB_Timestamp_22626_Location_(116, 0, 188)_ID_J2912_Actors_Human976_FullInfo_Norbert hauling wood x5 to wooden wall (building)."
+    ]
+  },
+  "SD2x02": {
+    "cited": [
+      2
+    ],
+    "sources": [
+      "V._ARC_Timestamp_15000_Location_(0, 0, 0)_ID_L0_Actors_NoSpecifiedActor_FullInfo_The three of you awake in your cryptosleep sarcophagi to the sound of sirens and ripping metal. You barely get to the escape pods before the ship is torn apart. Some time later, you land on this unknown rimworld. As pieces of the shredded starship fall around you, you start making plans to survive.",
+      "NV._JOB_Timestamp_33409_Location_(125, 0, 193)_ID_J10160_Actors_Human976_FullInfo_Norbert hauling steel x25 to steel door (building)."
+    ]
+  },
+  "SD2x03": {
+    "cited": [
+      3,
+      4
+    ],
+    "sources": [
+      "V._JOB_Timestamp_75617_Location_(130, 0, 189)_ID_J25665_Actors_Human973_FullInfo_Stumpy refueling campfire.",
+      "V._JOB_Timestamp_78699_Location_(128, 0, 191)_ID_J25943_Actors_Human973_FullInfo_Stumpy hauling packaged survival meal x3 to Food storage."
+    ]
+  },
+  "SD2x04": {
+    "cited": [
+      1
+    ],
+    "sources": [
+      "NV._JOB_Timestamp_22626_Location_(116, 0, 188)_ID_J2912_Actors_Human976_FullInfo_Norbert hauling wood x5 to wooden wall (building)."
+    ]
+  },
+  "SD2x05": {
+    "cited": [
+      2
+    ],
+    "sources": [
+      "V._ARC_Timestamp_15000_Location_(0, 0, 0)_ID_L0_Actors_NoSpecifiedActor_FullInfo_The three of you awake in your cryptosleep sarcophagi to the sound of sirens and ripping metal. You barely get to the escape pods before the ship is torn apart. Some time later, you land on this unknown rimworld. As pieces of the shredded starship fall around you, you start making plans to survive.",
+      "NV._JOB_Timestamp_33409_Location_(125, 0, 193)_ID_J10160_Actors_Human976_FullInfo_Norbert hauling steel x25 to steel door (building)."
+    ]
+  },
+  "SD2x06": {
+    "cited": [
+      10,
+      11
+    ],
+    "sources": [
+      "V._JOB_Timestamp_92807_Location_(127, 0, 197)_ID_J33911_Actors_Human976_FullInfo_Norbert hauling steel x75 to cooler (building).",
+      "V._JOB_Timestamp_94156_Location_(127, 0, 197)_ID_J34957_Actors_Human976_FullInfo_Norbert hauling steel x15 to cooler (building)."
+    ]
+  },
+  "SD2x07": {
+    "cited": [
+      7
+    ],
+    "sources": [
+      "V._JOB_Timestamp_84377_Location_(124, 0, 187)_ID_J29220_Actors_Human979_FullInfo_Krystal hauling wood x45 to wooden bed (building)."
+    ]
+  },
+  "SD2x08": {
+    "cited": [
+      1
+    ],
+    "sources": [
+      "NV._JOB_Timestamp_22626_Location_(116, 0, 188)_ID_J2912_Actors_Human976_FullInfo_Norbert hauling wood x5 to wooden wall (building)."
+    ]
+  },
+  "SD2x09": {
+    "cited": [
+      7,
+      12
+    ],
+    "sources": [
+      "V._JOB_Timestamp_84377_Location_(124, 0, 187)_ID_J29220_Actors_Human979_FullInfo_Krystal hauling wood x45 to wooden bed (building).",
+      "V._JOB_Timestamp_107536_Location_(116, 0, 188)_ID_J42996_Actors_Human976_FullInfo_Norbert hauling wood x45 to wooden bed (building)."
+    ]
+  }
+}

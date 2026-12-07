@@ -1,0 +1,81 @@
+{
+  "SD3x01": {
+    "cited": [
+      1,
+      4
+    ],
+    "sources": [
+      "V._JOB_Timestamp_79460_Location_(187, 0, 175)_ID_J14366_Actors_Human642_FullInfo_Toni hauling wood to wooden fence (building).",
+      "NV._JOB_Timestamp_99992_Location_(194, 0, 177)_ID_J22032_Actors_Human642_FullInfo_Toni hauling steel to steel wall (building).",
+      "V._JOB_Timestamp_138456_Location_(194, 0, 175)_ID_J30619_Actors_Human642_FullInfo_Toni hauling steel to steel wall (building)."
+    ]
+  },
+  "SD3x02": {
+    "cited": [
+      11
+    ],
+    "sources": [
+      "V._ARC_Timestamp_154373_Location_(199, 0, 77)_ID_L2_Actors_Human642_FullInfo_As Toni draws near the ancient wall, a sense of foreboding overcomes her. She isn't sure why, but she feels that this dusty structure may contain great danger."
+    ]
+  },
+  "SD3x03": {
+    "cited": [
+      12
+    ],
+    "sources": [
+      "V._CL_Timestamp_165748_Location_(184, 0, 89)_ID_b109_Actors_Mech_Pikeman16154, Human642_FullInfo_The pikeman's needle shot missed."
+    ]
+  },
+  "SD3x04": {
+    "cited": [
+      5,
+      6,
+      7
+    ],
+    "sources": [
+      "NV._CL_Timestamp_138592_Location_(237, 0, 211)_ID_B3_Actors_Cougar21888, Hare21896_FullInfo_Battle: the cougar vs. the hare",
+      "NV._CL_Timestamp_138593_Location_(237, 0, 211)_ID_b84_Actors_Cougar21888, Hare21896_FullInfo_The cougar nipped the hare.",
+      "NV._CL_Timestamp_138593_Location_(237, 0, 211)_ID_b85_Actors_Cougar21888, Hare21896_FullInfo_The hare expired."
+    ]
+  },
+  "SD3x05": {
+    "cited": [
+      8
+    ],
+    "sources": [
+      "V._ARC_Timestamp_139161_Location_(194, 0, 157)_ID_L15_Actors_NoSpecifiedActor_FullInfo_Pork x5 has rotted away in storage."
+    ]
+  },
+  "SD3x06": {
+    "cited": [
+      12
+    ],
+    "sources": [
+      "V._CL_Timestamp_165748_Location_(184, 0, 89)_ID_b109_Actors_Mech_Pikeman16154, Human642_FullInfo_The pikeman's needle shot missed."
+    ]
+  },
+  "SD3x07": {
+    "cited": [
+      3
+    ],
+    "sources": [
+      "NV._JOB_Timestamp_81444_Location_(199, 0, 158)_ID_J14332_Actors_Human648_FullInfo_Lumi hauling medicine x5 to Stockpile zone 1."
+    ]
+  },
+  "SD3x08": {
+    "cited": [
+      9
+    ],
+    "sources": [
+      "V._JOB_Timestamp_142438_Location_(194, 0, 154)_ID_J31548_Actors_Human648_FullInfo_Lumi hauling wood x15 to Stockpile zone 1."
+    ]
+  },
+  "SD3x09": {
+    "cited": [
+      12
+    ],
+    "sources": [
+      "V._CL_Timestamp_165748_Location_(184, 0, 89)_ID_b109_Actors_Mech_Pikeman16154, Human642_FullInfo_The pikeman's needle shot missed."
+    ]
+  }
+}

@@ -1,0 +1,105 @@
+{
+  "colony": "C03",
+  "session": "S1",
+  "condition": "original_spread_checked",
+  "params": {
+    "share": 0.5,
+    "total": 12,
+    "ac_seed": 42,
+    "cc_variant": "nearest",
+    "cc_candidates": "all",
+    "similarity": "ncd",
+    "cast_block": null
+  },
+  "reference_sessions": [],
+  "reference_lines": 0,
+  "model": "gemini-3.5-flash-lite",
+  "narrative_prompt": "prompts/narrative.txt",
+  "dialogue_prompt": "experiments/corpus_prompts/dialogue_from_narrative_sources_spread.txt",
+  "llm_cache_keys": {
+    "narrative": "e41b8053ee6770b667eb",
+    "dialogue": "2580761dc2b775ce2880"
+  },
+  "pool": [
+    {
+      "n": 1,
+      "channel": "AC",
+      "label": "The three of you awake in your cryptosleep sarcophagi to the sound of sirens and ripping metal. You barely get to the escape pods before the ship is torn apart. Some time later, you land on this unknown rimworld. As pieces of the shredded starship fall around you, you start making plans to survive.[x1][V]",
+      "id": "L0"
+    },
+    {
+      "n": 2,
+      "channel": "AC",
+      "label": "Stumpy[x1][V]",
+      "id": "J0"
+    },
+    {
+      "n": 3,
+      "channel": "AC",
+      "label": "Krystal equipping bolt-action rifle (normal).[x1][V]",
+      "id": "J892"
+    },
+    {
+      "n": 4,
+      "channel": "AC",
+      "label": "Norbert hauling wood x5 to wooden wall (building).[x1][NV]",
+      "id": "J2912"
+    },
+    {
+      "n": 5,
+      "channel": "AC",
+      "label": "A(n) cassowary consuming grass.[x3][NV]",
+      "id": "J8180"
+    },
+    {
+      "n": 6,
+      "channel": "AC",
+      "label": "We have struck compacted steel![x1][V]",
+      "id": "L4"
+    },
+    {
+      "n": 7,
+      "channel": "AC",
+      "label": "Norbert hauling steel x25 to steel door (building).[x1][NV]",
+      "id": "J10160"
+    },
+    {
+      "n": 8,
+      "channel": "AC",
+      "label": "Clover downed.[x3][NV]",
+      "id": "J11606"
+    },
+    {
+      "n": 9,
+      "channel": "AC",
+      "label": "Stumpy digging at compacted machinery.[x1][V]",
+      "id": "J14960"
+    },
+    {
+      "n": 10,
+      "channel": "AC",
+      "label": "Krystal rescuing Clover.[x1][V]",
+      "id": "J14812"
+    },
+    {
+      "n": 11,
+      "channel": "AC",
+      "label": "Norbert tried to attract Stumpy by playfully making fun of her facial hair. Stumpy ignored the advance.[x1][V]",
+      "id": "S10"
+    }
+  ],
+  "rc_pairs": [],
+  "harness": {
+    "copy_ncd": 0.3,
+    "max_retries": 2,
+    "kept_attempt": 1,
+    "attempts": [
+      {
+        "key": "2580761dc2b775ce2880",
+        "violations": [],
+        "seconds": null
+      }
+    ]
+  },
+  "problems": []
+}

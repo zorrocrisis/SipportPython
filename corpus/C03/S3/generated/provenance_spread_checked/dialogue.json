@@ -1,0 +1,83 @@
+[
+  {
+    "colonist": "Yoko 'Stumpy' Price",
+    "line": "[N], my arms are totally dead after hauling all those crates today.",
+    "reported": "Stumpy said her arms were totally dead after hauling all those crates today.",
+    "reply": "Here, sit down for a minute and rest your shoulders.",
+    "sources": [
+      1
+    ]
+  },
+  {
+    "colonist": "Yoko 'Stumpy' Price",
+    "line": "[N], I just finished stashing the berries away in the food storage.",
+    "reported": "Stumpy said she just finished stashing the berries away in the food storage.",
+    "reply": "Good, we need to keep our rations secure.",
+    "sources": [
+      12
+    ]
+  },
+  {
+    "colonist": "Yoko 'Stumpy' Price",
+    "line": "[N], I think I heard something strange snarling out in the dark earlier.",
+    "reported": "Stumpy said she thought she heard something strange snarling out in the dark earlier.",
+    "reply": "Don't worry, the walls are sturdy enough to keep us safe.",
+    "sources": [
+      2
+    ]
+  },
+  {
+    "colonist": "Norbert Moses",
+    "line": "[N], those new perimeter walls should finally keep whatever is prowling out there away.",
+    "reported": "Norbert said those new perimeter walls should finally keep whatever is prowling out there away.",
+    "reply": "That's a relief to hear after working on them all day.",
+    "sources": [
+      2
+    ]
+  },
+  {
+    "colonist": "Norbert Moses",
+    "line": "[N], I've got enough wood stacked by the door for the reinforcements.",
+    "reported": "Norbert said he had enough wood stacked by the door for the reinforcements.",
+    "reply": "Nice work, that should keep the draft out.",
+    "sources": [
+      10
+    ]
+  },
+  {
+    "colonist": "Norbert Moses",
+    "line": "[N], I'm keeping this campfire burning so we've got some light and warmth.",
+    "reported": "Norbert said he was keeping the campfire burning so they had some light and warmth.",
+    "reply": "Thanks, it's getting chilly as it gets dark.",
+    "sources": [
+      8
+    ]
+  },
+  {
+    "colonist": "Krystal Iseart",
+    "line": "[N], I hauled over enough timber to finally finish building those beds.",
+    "reported": "Krystal said she hauled over enough timber to finally finish building those beds.",
+    "reply": "Thank goodness, my back can't take sleeping on the floor another night.",
+    "sources": [
+      3
+    ]
+  },
+  {
+    "colonist": "Krystal Iseart",
+    "line": "[N], did you hear that awful squealing sound coming from the trees earlier?",
+    "reported": "Krystal asked if I heard that awful squealing sound coming from the trees earlier.",
+    "reply": "I did, it sounded like some animal got caught by a predator.",
+    "sources": [
+      4
+    ]
+  },
+  {
+    "colonist": "Krystal Iseart",
+    "line": "[N], I dropped off all the wood right where it was needed for the torches.",
+    "reported": "Krystal said she dropped off all the wood right where it was needed for the torches.",
+    "reply": "I'll go ahead and get them lit up soon.",
+    "sources": [
+      11
+    ]
+  }
+]

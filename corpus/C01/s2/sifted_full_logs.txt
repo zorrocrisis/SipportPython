@@ -1,0 +1,7 @@
+V._CL_Timestamp_3430763_Location_(79, 0, 141)_ID_b20_Actors_Human690, Raccoon37216_FullInfo_Gunshot in the body caused the raccoon to die.[x1][V]
+NV._JOB_Timestamp_3431955_Location_(81, 0, 125)_ID_J23022_Actors_Human684_FullInfo_Tackles wearing flak pants (normal 100%).[x1][NV]
+NV._JOB_Timestamp_3439376_Location_(20, 0, 107)_ID_J27013_Actors_Rat37186_FullInfo_A(n) rat consuming grass.[x2][NV]
+V._ARC_Timestamp_3441616_Location_(69, 0, 137)_ID_L9_Actors_NoSpecifiedActor_FullInfo_We have struck compacted machinery![x1][V]
+NV._JOB_Timestamp_3452356_Location_(74, 0, 126)_ID_J33921_Actors_Human687_FullInfo_Aabrael hauling wood x47 to Stockpile zone 1.[x1][NV]
+V._CL_Timestamp_3452582_Location_(81, 0, 136)_ID_B1_Actors__FullInfo_Battle: Solec's report[x1][V]
+V._JOB_Timestamp_3462700_Location_(79, 0, 133)_ID_J37166_Actors_Human690_FullInfo_Solec relaxing socially.[x1][V]

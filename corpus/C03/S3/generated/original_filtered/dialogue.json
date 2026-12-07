@@ -1,0 +1,112 @@
+[
+  {
+    "colonist": "Yoko 'Stumpy' Price",
+    "line": "[N], that crash landing really got my heart racing during breakfast.",
+    "reported": "Stumpy said That crash landing really got my heart racing during breakfast.",
+    "reply": "It certainly woke all of us up in a hurry.",
+    "sources": [
+      1,
+      9
+    ]
+  },
+  {
+    "colonist": "Yoko 'Stumpy' Price",
+    "line": "[N], Norbert and I had a nice chat about facial hair this morning.",
+    "reported": "Stumpy said Norbert and I had a nice chat about facial hair this morning.",
+    "reply": "He could definitely use a proper trim.",
+    "sources": [
+      11
+    ]
+  },
+  {
+    "colonist": "Yoko 'Stumpy' Price",
+    "line": "[N], I just finished hauling twenty berries over to the food storage.",
+    "reported": "Stumpy said I just finished hauling twenty berries over to the food storage.",
+    "reply": "Good, we need to keep our rations secure.",
+    "sources": [
+      10
+    ]
+  },
+  {
+    "colonist": "Norbert Moses",
+    "line": "[N], I spent the morning keeping our campfire burning strong.",
+    "reported": "Norbert said I spent the morning keeping our campfire burning strong.",
+    "reply": "We definitely need the heat out here.",
+    "sources": [
+      8
+    ]
+  },
+  {
+    "colonist": "Norbert Moses",
+    "line": "[N], I hauled some steel over to the research bench blueprint.",
+    "reported": "Norbert said I hauled some steel over to the research bench blueprint.",
+    "reply": "That should help us figure out our next steps.",
+    "sources": [
+      12
+    ]
+  },
+  {
+    "colonist": "Norbert Moses",
+    "line": "[N], Stumpy and I had a good chat while we ate.",
+    "reported": "Norbert said Stumpy and I had a good chat while we ate.",
+    "reply": "It's good to have some light moments after that crash.",
+    "sources": [
+      9
+    ]
+  },
+  {
+    "colonist": "Krystal Iseart",
+    "line": "[N], my back is killing me after hauling all that wood for the beds.",
+    "reported": "Krystal said My back is killing me after hauling all that wood for the beds.",
+    "reply": "At least we finally have a decent place to sleep.",
+    "sources": [
+      2
+    ]
+  },
+  {
+    "colonist": "Krystal Iseart",
+    "line": "[N], I got the steel hauled over for the power conduits.",
+    "reported": "Krystal said I got the steel hauled over for the power conduits.",
+    "reply": "That gets our grid one step closer to working.",
+    "sources": [
+      7
+    ]
+  },
+  {
+    "colonist": "Krystal Iseart",
+    "line": "[N], hauling all this heavy timber took me ages.",
+    "reported": "Krystal said Hauling all this heavy timber took me ages.",
+    "reply": "Your hard work is appreciated by everyone.",
+    "sources": [
+      2
+    ]
+  },
+  {
+    "colonist": "Allison 'Clover' Thompson",
+    "line": "[N], did anyone else hear those scary noises out in the woods?",
+    "reported": "Allison said Did anyone else hear those scary noises out in the woods?",
+    "reply": "Just stay close to the camp and you'll be fine.",
+    "sources": [
+      3
+    ]
+  },
+  {
+    "colonist": "Allison 'Clover' Thompson",
+    "line": "[N], I am staying inside the hideaway until things quiet down.",
+    "reported": "Allison said I am staying inside the hideaway until things quiet down.",
+    "reply": "That is probably the safest place for you right now.",
+    "sources": [
+      3
+    ]
+  },
+  {
+    "colonist": "Allison 'Clover' Thompson",
+    "line": "[N], I hope whatever was fighting out there stays away from us.",
+    "reported": "Allison said I hope whatever was fighting out there stays away from us.",
+    "reply": "We have the campfire going to keep predators away.",
+    "sources": [
+      3,
+      5
+    ]
+  }
+]

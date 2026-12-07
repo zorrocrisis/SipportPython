@@ -1,0 +1,13 @@
+{
+  "text": "Life at New Arrivals settled into a casual rhythm of shared chatter and chores, occasionally interrupted by the harsh realities of the frontier. While Lucky hauled timber for the lamps and discussed training weasels or blacksmithing lore with Toni, invisible predators hunted in the brush, leaving a hare to expire in the wild. Spoilage claimed a small portion of the storehouse's meat. \n\nThe uneasy peace shattered when Toni approached an ancient, foreboding ruin and drew the attention of a hostile mechanical pikeman. Though the automated sniper's needle gun missed its mark, the ensuing firefight turned bloody as a stray shot struck White, blinding her left eye. Lumi returned fire with her bolt-action rifle, only to watch her bullet harmlessly shatter against the limestone.",
+  "usage": {
+    "completion_tokens": 155,
+    "prompt_tokens": 981,
+    "total_tokens": 1136,
+    "model": "gemini-3.5-flash-lite"
+  },
+  "model": "gemini-3.5-flash-lite",
+  "mode": "narrative",
+  "key": "e45d0d765fcf45b35416",
+  "prompt_file": "prompts/narrative.txt"
+}

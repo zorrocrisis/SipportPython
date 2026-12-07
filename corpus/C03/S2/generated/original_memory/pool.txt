@@ -1,0 +1,27 @@
+Stumpy refueling campfire.[x1][V]
+
+Stumpy hauling packaged survival meal x3 to Food storage.[x1][V]
+
+The panther tore the rat with her left claw.[x1][NV]
+
+Scratch in the body caused the rat to die.[x1][NV]
+
+Krystal hauling wood x45 to wooden bed (building).[x1][V]
+
+Krystal slowly shot her bolt-action rifle at the guinea pig.[x1][NV]
+
+Stumpy connected on the topic of dead loved ones with Norbert.[x1][V]
+
+Stumpy hauling.[x1][V]
+
+Krystal shot a bolt-action rifle bullet at the guinea pig.[x1][NV]
+
+The guinea pig ducked aside at the last moment, Krystal's bolt-action rifle bullet digging into the ground.[x1][NV]
+
+### Said in the previous session ###
+- Stumpy said 'Norbert, that drop pod landing still has my ears ringing.'
+  Related event this session: Stumpy connected on the topic of dead loved ones with Norbert.
+- Krystal said 'Stumpy, I grabbed that bolt-action rifle the moment we unpacked our gear.'
+  Related event this session: Krystal shot a bolt-action rifle bullet at the guinea pig.
+  Related event this session: The guinea pig ducked aside at the last moment, Krystal's bolt-action rifle bullet digging into the ground.
+  Related event this session: Krystal slowly shot her bolt-action rifle at the guinea pig.

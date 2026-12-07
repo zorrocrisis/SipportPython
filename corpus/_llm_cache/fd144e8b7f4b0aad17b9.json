@@ -1,0 +1,15 @@
+{
+  "text": "[\n  {\"colonist\": \"Yoko 'Stumpy' Price\", \"line\": \"[N], talking about how we used to live really makes you think.\", \"reported\": \"Stumpy said that talking about how they used to live really makes you think.\", \"reply\": \"It's better not to dwell on the old days too much.\", \"sources\": [10]},\n  {\"colonist\": \"Yoko 'Stumpy' Price\", \"line\": \"[N], I swear I heard something prowling out in the brush just now.\", \"reported\": \"Stumpy said she swore she heard something prowling out in the brush just now.\", \"reply\": \"Just keep your eyes open and stay near the light.\", \"sources\": [3]},\n  {\"colonist\": \"Yoko 'Stumpy' Price\", \"line\": \"[N], I kept the fire going so we don't freeze tonight.\", \"reported\": \"Stumpy said she kept the fire going so they didn't freeze tonight.\", \"reply\": \"Good work, we need that warmth.\", \"sources\": [1]},\n  {\"colonist\": \"Norbert Moses\", \"line\": \"[N], we spent a good while talking about horseshoes earlier today.\", \"reported\": \"Norbert said they spent a good while talking about horseshoes earlier today.\", \"reply\": \"Anything to pass the time while we work.\", \"sources\": [7]},\n  {\"colonist\": \"Norbert Moses\", \"line\": \"[N], Stumpy just doesn't see things the right way sometimes.\", \"reported\": \"Norbert said Stumpy just didn't see things the right way sometimes.\", \"reply\": \"Everyone has their own perspective on things.\", \"sources\": [9]},\n  {\"colonist\": \"Norbert Moses\", \"line\": \"[N], sharing what we lost brought up some heavy memories.\", \"reported\": \"Norbert said sharing what they lost brought up some heavy memories.\", \"reply\": \"It helps to get those things out in the open.\", \"sources\": [6]},\n  {\"colonist\": \"Krystal Iseart\", \"line\": \"[N], I hauled enough wood to get those new beds built.\", \"reported\": \"Krystal said she hauled enough wood to get those new beds built.\", \"reply\": \"Finally, I'm tired of sleeping on the ground.\", \"sources\": [5]},\n  {\"colonist\": \"Krystal Iseart\", \"line\": \"[N], I found a dead rat out by the edge of the camp.\", \"reported\": \"Krystal said she found a dead rat out by the edge of the camp.\", \"reply\": \"Keep pests away from the food storage.\", \"sources\": [4]},\n  {\"colonist\": \"Krystal Iseart\", \"line\": \"[N], hauling all this timber is getting heavy on my back.\", \"reported\": \"Krystal said hauling all that timber was getting heavy on her back.\", \"reply\": \"Take a break if you need to, don't overdo it.\", \"sources\": [5]}\n]",
+  "usage": {
+    "completion_tokens": 643,
+    "prompt_tokens": 1867,
+    "total_tokens": 2510,
+    "model": "gemini-3.5-flash-lite"
+  },
+  "model": "gemini-3.5-flash-lite",
+  "mode": "dialogue_from_narrative",
+  "key": "fd144e8b7f4b0aad17b9",
+  "cast_block": null,
+  "seconds": 19.88,
+  "prompt_file": "experiments/corpus_prompts/dialogue_from_narrative_sources_memory.txt"
+}

@@ -1,0 +1,23 @@
+Stumpy said 'Krystal, norbert spent all morning hauling logs to put up these walls.'[x1][V]
+
+Stumpy said 'Krystal, we need every bit of steel we can get for that door.'[x1][V]
+
+Norbert said 'Krystal, Stumpy, I spent all morning hauling logs to put up these walls.'[x1][V]
+
+Norbert said 'Krystal, Stumpy, we need every bit of steel we can get for that door.'[x1][V]
+
+Krystal said 'Stumpy, those logs Norbert brought in really helped get the walls built.'[x1][V]
+
+Battle: the panther vs. the monkey[x1][NV]
+
+The monkey was disoriented by the attack.[x1][NV]
+
+A scratch made the monkey crumple.[x1][NV]
+
+A(n) monkey was afflicted with (a) Bitten off (right pinky)[x1][NV]
+
+Norbert refueling campfire.[x1][V]
+
+Norbert hauling wood x25 to wooden door (building).[x1][V]
+
+Stumpy hauling berries x20 to Food storage.[x1][V]

@@ -1,0 +1,14 @@
+{
+  "text": "Life at the New Arrivals colony settled into a steady rhythm of survival and domestic upkeep. Yoko \"Stumpy\" Price tended the campfire and managed the dwindling food stores, while Norbert Moses worked tirelessly behind the scenes. \n\nAmidst the daily labor, Krystal Iseart inspected the settlement's meager arsenal, expressing cautious confidence in their bolt-action rifle. Seeking fresh meat, Krystal stalked a local guinea pig through the underbrush. Her initial shots went wide, the agile rodent darting aside, before she finally found her mark. Nearby, unseen by the colonists, a territorial panther silently dispatched a rat in the brush, highlighting the unforgiving nature of the surrounding wilderness.",
+  "usage": {
+    "completion_tokens": 139,
+    "prompt_tokens": 929,
+    "total_tokens": 1068,
+    "model": "gemini-3.5-flash-lite"
+  },
+  "model": "gemini-3.5-flash-lite",
+  "mode": "narrative",
+  "key": "33300f71df07f9898198",
+  "cast_block": null,
+  "prompt_file": "prompts/narrative.txt"
+}

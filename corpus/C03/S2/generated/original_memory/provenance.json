@@ -1,0 +1,78 @@
+{
+  "SD2x01": {
+    "cited": [
+      1
+    ],
+    "sources": [
+      "V._JOB_Timestamp_75617_Location_(130, 0, 189)_ID_J25665_Actors_Human973_FullInfo_Stumpy refueling campfire."
+    ]
+  },
+  "SD2x02": {
+    "cited": [
+      7
+    ],
+    "sources": [
+      "V._SL_Timestamp_87790_Location_(122, 0, 184)_ID_S22_Actors_Human973, Human976_FullInfo_Stumpy connected on the topic of dead loved ones with Norbert."
+    ]
+  },
+  "SD2x03": {
+    "cited": [
+      2
+    ],
+    "sources": [
+      "V._JOB_Timestamp_78699_Location_(128, 0, 191)_ID_J25943_Actors_Human973_FullInfo_Stumpy hauling packaged survival meal x3 to Food storage."
+    ]
+  },
+  "SD2x04": {
+    "cited": [
+      3,
+      4
+    ],
+    "sources": [
+      "NV._CL_Timestamp_82227_Location_(170, 0, 209)_ID_b14_Actors_Panther47104, Rat47077_FullInfo_The panther tore the rat with her left claw.",
+      "NV._CL_Timestamp_82227_Location_(170, 0, 209)_ID_b15_Actors_Panther47104, Rat47077_FullInfo_Scratch in the body caused the rat to die."
+    ]
+  },
+  "SD2x05": {
+    "cited": [
+      7
+    ],
+    "sources": [
+      "V._SL_Timestamp_87790_Location_(122, 0, 184)_ID_S22_Actors_Human973, Human976_FullInfo_Stumpy connected on the topic of dead loved ones with Norbert."
+    ]
+  },
+  "SD2x06": {
+    "cited": [
+      7
+    ],
+    "sources": [
+      "V._SL_Timestamp_87790_Location_(122, 0, 184)_ID_S22_Actors_Human973, Human976_FullInfo_Stumpy connected on the topic of dead loved ones with Norbert."
+    ]
+  },
+  "SD2x07": {
+    "cited": [
+      6,
+      10
+    ],
+    "sources": [
+      "NV._CL_Timestamp_86303_Location_(151, 0, 120)_ID_b16_Actors_Human979, GuineaPig47096_FullInfo_Krystal slowly shot her bolt-action rifle at the guinea pig.",
+      "NV._CL_Timestamp_88884_Location_(185, 0, 94)_ID_b29_Actors_Human979, GuineaPig47096_FullInfo_The guinea pig ducked aside at the last moment, Krystal's bolt-action rifle bullet digging into the ground."
+    ]
+  },
+  "SD2x08": {
+    "cited": [
+      5
+    ],
+    "sources": [
+      "V._JOB_Timestamp_84377_Location_(124, 0, 187)_ID_J29220_Actors_Human979_FullInfo_Krystal hauling wood x45 to wooden bed (building)."
+    ]
+  },
+  "SD2x09": {
+    "cited": [
+      10
+    ],
+    "sources": [
+      "NV._CL_Timestamp_88884_Location_(185, 0, 94)_ID_b29_Actors_Human979, GuineaPig47096_FullInfo_The guinea pig ducked aside at the last moment, Krystal's bolt-action rifle bullet digging into the ground."
+    ]
+  }
+}

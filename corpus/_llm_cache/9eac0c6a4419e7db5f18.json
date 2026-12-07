@@ -1,0 +1,15 @@
+{
+  "text": "Life at New Arrivals settled into a steady routine of survival and labor. While Stumpy refueled the campfire and secured survival meals, Krystal gathered wood to construct beds, occasionally missing a hunting shot against local wildlife and striking stone instead. Amidst the chores, quiet bonds deepened. Stumpy and Norbert shared a melancholic connection over the memory of dead loved ones, while Stumpy and Krystal engaged in a heartfelt conversation reflecting on their primitive surroundings. Out in the untamed wilderness, unseen predators hunted rats, quietly reminding the colonists of the harsh natural world just beyond their camp.",
+  "usage": {
+    "completion_tokens": 117,
+    "prompt_tokens": 1155,
+    "total_tokens": 1272,
+    "model": "gemini-3.5-flash-lite"
+  },
+  "model": "gemini-3.5-flash-lite",
+  "mode": "narrative",
+  "key": "9eac0c6a4419e7db5f18",
+  "cast_block": null,
+  "seconds": 8.65,
+  "prompt_file": "experiments/corpus_prompts/narrative_memory.txt"
+}

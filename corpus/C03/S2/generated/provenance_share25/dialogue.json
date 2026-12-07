@@ -1,0 +1,96 @@
+[
+  {
+    "colonist": "Yoko 'Stumpy' Price",
+    "line": "[N], I spent all morning hauling steel and tending the fire.",
+    "reported": "Stumpy said she spent all morning hauling steel and tending the fire.",
+    "reply": "That steel is going straight into the defensive doors.",
+    "sources": [
+      2,
+      3,
+      7,
+      8,
+      9
+    ]
+  },
+  {
+    "colonist": "Yoko 'Stumpy' Price",
+    "line": "[N], Norbert kept pushing me to gather every scrap of steel for the doors.",
+    "reported": "Stumpy said Norbert kept pushing her to gather every scrap of steel for the doors.",
+    "reply": "We need those defenses ready before anything comes out of that wilderness.",
+    "sources": [
+      1,
+      8,
+      9
+    ]
+  },
+  {
+    "colonist": "Yoko 'Stumpy' Price",
+    "line": "[N], underground life teaches you to appreciate solid steel and a good fire.",
+    "reported": "Stumpy said underground life teaches you to appreciate solid steel and a good fire.",
+    "sources": [
+      2,
+      8,
+      9
+    ]
+  },
+  {
+    "colonist": "Norbert Moses",
+    "line": "[N], we need every bit of steel we can get for those doors.",
+    "reported": "Norbert said they needed every bit of steel they could get for those doors.",
+    "reply": "I just hauled another batch over to the cooler.",
+    "sources": [
+      1,
+      8,
+      9
+    ]
+  },
+  {
+    "colonist": "Norbert Moses",
+    "line": "[N], I spent the whole day shifting supplies and organizing our materials.",
+    "reported": "Norbert said he spent the whole day shifting supplies and organizing our materials.",
+    "reply": "Your coordination makes keeping the food stores stocked much easier.",
+    "sources": [
+      8,
+      9
+    ]
+  },
+  {
+    "colonist": "Norbert Moses",
+    "line": "[N], hauling all that heavy steel into the coolers nearly broke my back.",
+    "reported": "Norbert said hauling all that heavy steel into the coolers nearly broke his back.",
+    "reply": "At least the storage area is finally secure.",
+    "sources": [
+      8,
+      9
+    ]
+  },
+  {
+    "colonist": "Krystal Iseart",
+    "line": "[N], I totally missed that guinea pig during the hunt.",
+    "reported": "Krystal said she totally missed that guinea pig during the hunt.",
+    "reply": "Don't worry about it, at least you got the lumber hauled back.",
+    "sources": [
+      12
+    ]
+  },
+  {
+    "colonist": "Krystal Iseart",
+    "line": "[N], these flak pants actually fit quite well while hauling wood.",
+    "reported": "Krystal said those flak pants actually fit quite well while hauling wood.",
+    "reply": "Good gear is hard to come by out here.",
+    "sources": [
+      6,
+      10
+    ]
+  },
+  {
+    "colonist": "Krystal Iseart",
+    "line": "[N], I wasted too much time trying to hunt before building those beds.",
+    "reported": "Krystal said she wasted too much time trying to hunt before building those beds.",
+    "reply": "The beds are built now, and that's what matters.",
+    "sources": [
+      6,
+      12
+    ]
+  }
+]

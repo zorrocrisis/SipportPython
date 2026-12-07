@@ -1,0 +1,174 @@
+{
+  "colony": "C01",
+  "session": "s3",
+  "condition": "provenance_filtered",
+  "params": {
+    "share": 0.5,
+    "total": 12,
+    "ac_seed": 42,
+    "cc_variant": "nearest",
+    "cc_candidates": "filtered",
+    "similarity": "ncd",
+    "cast_block": null
+  },
+  "reference_sessions": [
+    "s2"
+  ],
+  "reference_lines": 9,
+  "model": "gemini-3.5-flash-lite",
+  "narrative_prompt": "prompts/narrative.txt",
+  "dialogue_prompt": "experiments/corpus_prompts/dialogue_from_narrative_sources_round1.txt",
+  "llm_cache_keys": {
+    "narrative": "7f8d3c879de581e49177",
+    "dialogue": "c8fb8815e84e5c650bfe"
+  },
+  "pool": [
+    {
+      "n": 1,
+      "channel": "RC dialogue",
+      "label": "Tackles said 'Solec, I handled the salvage work while the men complained about hauling logs.'[x1][V]",
+      "id": "SD2x02"
+    },
+    {
+      "n": 2,
+      "channel": "RC dialogue",
+      "label": "Aabrael said 'Solec, I spent hours hauling wood just to get our perimeter set up.'[x1][V]",
+      "id": "SD2x05"
+    },
+    {
+      "n": 3,
+      "channel": "RC dialogue",
+      "label": "Solec said 'Tackles, hacking away at that stubborn granite was taking forever.'[x1][V]",
+      "id": "SD2x07"
+    },
+    {
+      "n": 4,
+      "channel": "RC event",
+      "label": "Aabrael hauling.[x2][NV]",
+      "id": "J42073"
+    },
+    {
+      "n": 5,
+      "channel": "RC event",
+      "label": "Tackles digging at area.[x6][V]",
+      "id": "J42524"
+    },
+    {
+      "n": 6,
+      "channel": "RC event",
+      "label": "Aabrael hauling wood x29 to Stockpile zone 1.[x1][NV]",
+      "id": "J46048"
+    },
+    {
+      "n": 7,
+      "channel": "AC",
+      "label": "Solec fired at the raccoon.[x1][NV]",
+      "id": "b51"
+    },
+    {
+      "n": 8,
+      "channel": "AC",
+      "label": "Aabrael hauling wood x8 to wall torch lamp (building).[x1][V]",
+      "id": "J47557"
+    },
+    {
+      "n": 9,
+      "channel": "AC",
+      "label": "Tackles is on a fire starting spree. She will wander around for a while, randomly starting fires. This happened because of the trait: Pyromaniac.[x1][V]",
+      "id": "L0"
+    },
+    {
+      "n": 10,
+      "channel": "AC",
+      "label": "Aabrael slandered Tackles's hardiness.[x1][V]",
+      "id": "S71"
+    },
+    {
+      "n": 11,
+      "channel": "AC",
+      "label": "Aabrael harvesting berry bush.[x1][V]",
+      "id": "J55201"
+    },
+    {
+      "n": 12,
+      "channel": "AC",
+      "label": "Aabrael repairing wooden door.[x1][V]",
+      "id": "J56955"
+    }
+  ],
+  "rc_pairs": [
+    {
+      "dialogue_id": "SD2x05",
+      "event": "Aabrael hauling.",
+      "distance": 0.125
+    },
+    {
+      "dialogue_id": "SD2x05",
+      "event": "Aabrael hauling wood x29 to Stockpile zone 1.",
+      "distance": 0.1321
+    },
+    {
+      "dialogue_id": "SD2x07",
+      "event": "Tackles digging at area.",
+      "distance": 0.2812
+    },
+    {
+      "dialogue_id": "SD2x02",
+      "event": "Aabrael hauling.",
+      "distance": 0.3333
+    },
+    {
+      "dialogue_id": "SD2x08",
+      "event": "Solec shot his bolt-action rifle at the raccoon.",
+      "distance": 0.3333
+    },
+    {
+      "dialogue_id": "SD2x06",
+      "event": "Solec shot his bolt-action rifle at the raccoon.",
+      "distance": 0.3333
+    },
+    {
+      "dialogue_id": "SD2x04",
+      "event": "Aabrael hauling wood x8 to wall torch lamp (building).",
+      "distance": 0.339
+    },
+    {
+      "dialogue_id": "SD2x05",
+      "event": "Aabrael hauling wood x8 to wall torch lamp (building).",
+      "distance": 0.339
+    },
+    {
+      "dialogue_id": "SD2x02",
+      "event": "Aabrael hauling wood x8 to wall torch lamp (building).",
+      "distance": 0.3729
+    },
+    {
+      "dialogue_id": "SD2x07",
+      "event": "Aabrael cleaning area.",
+      "distance": 0.4667
+    },
+    {
+      "dialogue_id": "SD2x04",
+      "event": "Aabrael hauling wood x29 to Stockpile zone 1.",
+      "distance": 0.4717
+    },
+    {
+      "dialogue_id": "SD2x05",
+      "event": "Aabrael cleaning area.",
+      "distance": 0.5
+    },
+    {
+      "dialogue_id": "SD2x02",
+      "event": "Aabrael hauling wood x29 to Stockpile zone 1.",
+      "distance": 0.5094
+    },
+    {
+      "dialogue_id": "SD2x02",
+      "event": "Tackles igniting grass.",
+      "distance": 0.5161
+    }
+  ],
+  "problems": [
+    "the dialogue reply was not valid JSON (`- field:` instead of `\"field\":`); repaired"
+  ]
+}

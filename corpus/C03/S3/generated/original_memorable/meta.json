@@ -1,0 +1,172 @@
+{
+  "colony": "C03",
+  "session": "S3",
+  "condition": "original_memorable",
+  "params": {
+    "share": 0.5,
+    "total": 12,
+    "ac_seed": 42,
+    "cc_variant": "nearest",
+    "cc_candidates": "all",
+    "similarity": "ncd",
+    "cast_block": null
+  },
+  "reference_sessions": [
+    "S2"
+  ],
+  "reference_lines": 9,
+  "model": "gemini-3.5-flash-lite",
+  "narrative_prompt": "prompts/narrative.txt",
+  "dialogue_prompt": "experiments/corpus_prompts/dialogue_from_narrative_sources_memorable.txt",
+  "llm_cache_keys": {
+    "narrative": "d79e2f11e9a123bfc8e9",
+    "dialogue": "41c10425490878df5cf4"
+  },
+  "pool": [
+    {
+      "n": 1,
+      "channel": "RC dialogue",
+      "label": "Norbert said 'Stumpy, I shouldn't have joked about her facial hair like that, it was stupid.'[x1][V]",
+      "id": "SD2x04"
+    },
+    {
+      "n": 2,
+      "channel": "RC dialogue",
+      "label": "Norbert said 'Krystal, we had a nice chat about comfortable furniture and evening gowns.'[x1][V]",
+      "id": "SD2x05"
+    },
+    {
+      "n": 3,
+      "channel": "RC dialogue",
+      "label": "Norbert said 'Stumpy, I apologized to Krystal after that clumsy remark about her face.'[x1][V]",
+      "id": "SD2x06"
+    },
+    {
+      "n": 4,
+      "channel": "RC dialogue",
+      "label": "Krystal said 'Stumpy, Norbert and I sat around talking about gowns and furniture last night.'[x1][V]",
+      "id": "SD2x08"
+    },
+    {
+      "n": 5,
+      "channel": "AC",
+      "label": "Battle: the panther vs. the monkey[x1][NV]",
+      "id": "B3"
+    },
+    {
+      "n": 6,
+      "channel": "AC",
+      "label": "The monkey was disoriented by the attack.[x1][NV]",
+      "id": "b44"
+    },
+    {
+      "n": 7,
+      "channel": "AC",
+      "label": "A scratch made the monkey crumple.[x1][NV]",
+      "id": "b53"
+    },
+    {
+      "n": 8,
+      "channel": "AC",
+      "label": "A(n) monkey was afflicted with (a) Bitten off (right pinky)[x1][NV]",
+      "id": "H203"
+    },
+    {
+      "n": 9,
+      "channel": "AC",
+      "label": "Norbert refueling campfire.[x1][V]",
+      "id": "J53649"
+    },
+    {
+      "n": 10,
+      "channel": "AC",
+      "label": "Stumpy hauling berries x20 to Food storage.[x1][V]",
+      "id": "J57641"
+    },
+    {
+      "n": 11,
+      "channel": "RC event",
+      "label": "Stumpy and Norbert shared a word about facial hair.[x1][V]",
+      "id": "S66"
+    },
+    {
+      "n": 12,
+      "channel": "RC event",
+      "label": "Norbert said a word about cooking with pumpkins to Krystal.[x1][V]",
+      "id": "S69"
+    }
+  ],
+  "rc_pairs": [
+    {
+      "dialogue_id": "SD2x08",
+      "event": "Norbert said a word about cooking with pumpkins to Krystal.",
+      "distance": 0.5843
+    },
+    {
+      "dialogue_id": "SD2x06",
+      "event": "Norbert said a word about cooking with pumpkins to Krystal.",
+      "distance": 0.593
+    },
+    {
+      "dialogue_id": "SD2x05",
+      "event": "Norbert said a word about cooking with pumpkins to Krystal.",
+      "distance": 0.5952
+    },
+    {
+      "dialogue_id": "SD2x04",
+      "event": "Stumpy and Norbert shared a word about facial hair.",
+      "distance": 0.6136
+    },
+    {
+      "dialogue_id": "SD2x09",
+      "event": "Norbert said a word about cooking with pumpkins to Krystal.",
+      "distance": 0.6222
+    },
+    {
+      "dialogue_id": "SD2x07",
+      "event": "The monkey tried to kick dirt in the panther's eyes, but missed.",
+      "distance": 0.6296
+    },
+    {
+      "dialogue_id": "SD2x07",
+      "event": "The monkey tried to bash the panther with her left fist, but missed.",
+      "distance": 0.6296
+    },
+    {
+      "dialogue_id": "SD2x07",
+      "event": "Norbert said a word about cooking with pumpkins to Krystal.",
+      "distance": 0.6296
+    },
+    {
+      "dialogue_id": "SD2x03",
+      "event": "The monkey tried to bash the panther with her left fist, but missed.",
+      "distance": 0.6404
+    },
+    {
+      "dialogue_id": "SD2x03",
+      "event": "The panther missed while trying to scratch the monkey with his left claw.",
+      "distance": 0.6404
+    },
+    {
+      "dialogue_id": "SD2x03",
+      "event": "Norbert said a word about cooking with pumpkins to Krystal.",
+      "distance": 0.6404
+    },
+    {
+      "dialogue_id": "SD2x07",
+      "event": "The panther missed the monkey with a scratch from his right claw.",
+      "distance": 0.642
+    },
+    {
+      "dialogue_id": "SD2x07",
+      "event": "The panther floundered while trying to scratch the monkey with his right claw.",
+      "distance": 0.642
+    },
+    {
+      "dialogue_id": "SD2x07",
+      "event": "The panther attempted to use his right claw to tear the monkey, but missed.",
+      "distance": 0.642
+    }
+  ],
+  "problems": []
+}

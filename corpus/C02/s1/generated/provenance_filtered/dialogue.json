@@ -1,0 +1,83 @@
+[
+  {
+    "colonist": "Antonino 'Toni' Cefalu",
+    "line": "[N], that crash landing still rings in my head.",
+    "reported": "Toni said That crash landing still rings in her head.",
+    "reply": "Mine too, but at least we made it down in one piece.",
+    "sources": [
+      1
+    ]
+  },
+  {
+    "colonist": "Antonino 'Toni' Cefalu",
+    "line": "[N], I stacked enough timber to keep us sheltered for days.",
+    "reported": "Toni said She stacked enough timber to keep us sheltered for days.",
+    "reply": "Good work on the walls, we needed that security.",
+    "sources": [
+      2
+    ]
+  },
+  {
+    "colonist": "Antonino 'Toni' Cefalu",
+    "line": "[N], I can't believe Lucky and Lumi hooked up after all that shooting.",
+    "reported": "Toni said She couldn't believe Lucky and Lumi hooked up after all that shooting.",
+    "reply": "I know, right? Adrenaline makes people do strange things.",
+    "sources": [
+      11
+    ]
+  },
+  {
+    "colonist": "Marnon 'Lucky' Navarro",
+    "line": "[N], those raiders hit us hard right out of nowhere.",
+    "reported": "Lucky said Those raiders hit us hard right out of nowhere.",
+    "reply": "Yeah, they didn't give us much of a welcome.",
+    "sources": [
+      3
+    ]
+  },
+  {
+    "colonist": "Marnon 'Lucky' Navarro",
+    "line": "[N], I took a shot at Gallo before he could do real damage.",
+    "reported": "Lucky said He took a shot at Gallo before he could do real damage.",
+    "reply": "Good thing you did, that could have gone much worse.",
+    "sources": [
+      4
+    ]
+  },
+  {
+    "colonist": "Marnon 'Lucky' Navarro",
+    "line": "[N], teasing Lumi about her friends actually worked out for me.",
+    "reported": "Lucky said Teasing Lumi about her friends actually worked out for him.",
+    "reply": "Smooth move, considering she's usually so intense.",
+    "sources": [
+      11
+    ]
+  },
+  {
+    "colonist": "Lumine 'Lumi' LeBlanc",
+    "line": "[N], that arrow nearly had my name on it.",
+    "reported": "Lumi said That arrow nearly had her name on it.",
+    "reply": "You dodged it just in time, I thought you were done for.",
+    "sources": [
+      5
+    ]
+  },
+  {
+    "colonist": "Lumine 'Lumi' LeBlanc",
+    "line": "[N], I put a stop to Crow when I returned fire.",
+    "reported": "Lumi said She put a stop to Crow when she returned fire.",
+    "reply": "Your aim definitely saved us out there.",
+    "sources": [
+      8
+    ]
+  },
+  {
+    "colonist": "Lumine 'Lumi' LeBlanc",
+    "line": "[N], stripping those dead raiders of their gear was grim work.",
+    "reported": "Lumi said Stripping those dead raiders of their gear was grim work.",
+    "reply": "Somebody had to do it, and we need whatever supplies we can salvage.",
+    "sources": [
+      9
+    ]
+  }
+]

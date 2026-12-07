@@ -1,0 +1,3 @@
+Life at the New Arrivals colony was defined by relentless physical labor. Yoko 'Stumpy' Price and Norbert Moses spent their days locked in a grueling routine of hauling timber and fuel, managing the camp's infrastructure by the warmth of the newly refueled campfire. Norbert focused his efforts on erecting wooden walls and crafting much-needed beds, while Stumpy balanced the heavy lifting with gathering essential food supplies like berries for storage. 
+
+Beyond the perimeter of the fledgling camp, the wild frontier proved unforgiving. In the unseen brush, a territorial panther hunted down a stray monkey, swiftly overpowering the disoriented creature in a brief, brutal skirmish that left the primate permanently maimed.

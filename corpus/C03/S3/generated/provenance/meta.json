@@ -1,0 +1,172 @@
+{
+  "colony": "C03",
+  "session": "S3",
+  "condition": "provenance",
+  "params": {
+    "share": 0.5,
+    "total": 12,
+    "ac_seed": 42,
+    "cc_variant": "nearest",
+    "cc_candidates": "all",
+    "similarity": "ncd",
+    "cast_block": null
+  },
+  "reference_sessions": [
+    "S2"
+  ],
+  "reference_lines": 9,
+  "model": "gemini-3.5-flash-lite",
+  "narrative_prompt": "prompts/narrative.txt",
+  "dialogue_prompt": "experiments/corpus_prompts/dialogue_from_narrative_sources.txt",
+  "llm_cache_keys": {
+    "narrative": "64ad3156d5c95180826b",
+    "dialogue": "f19071fd699cf818c949"
+  },
+  "pool": [
+    {
+      "n": 1,
+      "channel": "RC dialogue",
+      "label": "Stumpy said 'Krystal, norbert spent all morning hauling logs to put up these walls.'[x1][V]",
+      "id": "SD2x01"
+    },
+    {
+      "n": 2,
+      "channel": "RC dialogue",
+      "label": "Stumpy said 'Krystal, we need every bit of steel we can get for that door.'[x1][V]",
+      "id": "SD2x02"
+    },
+    {
+      "n": 3,
+      "channel": "RC dialogue",
+      "label": "Norbert said 'Krystal, Stumpy, I spent all morning hauling logs to put up these walls.'[x1][V]",
+      "id": "SD2x04"
+    },
+    {
+      "n": 4,
+      "channel": "RC dialogue",
+      "label": "Norbert said 'Krystal, Stumpy, we need every bit of steel we can get for that door.'[x1][V]",
+      "id": "SD2x05"
+    },
+    {
+      "n": 5,
+      "channel": "RC dialogue",
+      "label": "Krystal said 'Stumpy, those logs Norbert brought in really helped get the walls built.'[x1][V]",
+      "id": "SD2x09"
+    },
+    {
+      "n": 6,
+      "channel": "AC",
+      "label": "Battle: the panther vs. the monkey[x1][NV]",
+      "id": "B3"
+    },
+    {
+      "n": 7,
+      "channel": "AC",
+      "label": "The monkey was disoriented by the attack.[x1][NV]",
+      "id": "b44"
+    },
+    {
+      "n": 8,
+      "channel": "AC",
+      "label": "A scratch made the monkey crumple.[x1][NV]",
+      "id": "b53"
+    },
+    {
+      "n": 9,
+      "channel": "AC",
+      "label": "A(n) monkey was afflicted with (a) Bitten off (right pinky)[x1][NV]",
+      "id": "H203"
+    },
+    {
+      "n": 10,
+      "channel": "AC",
+      "label": "Norbert refueling campfire.[x1][V]",
+      "id": "J53649"
+    },
+    {
+      "n": 11,
+      "channel": "RC event",
+      "label": "Norbert hauling wood x25 to wooden door (building).[x1][V]",
+      "id": "J54531"
+    },
+    {
+      "n": 12,
+      "channel": "AC",
+      "label": "Stumpy hauling berries x20 to Food storage.[x1][V]",
+      "id": "J57641"
+    }
+  ],
+  "rc_pairs": [
+    {
+      "dialogue_id": "SD2x09",
+      "event": "Norbert hauling wood x25 to wooden door (building).",
+      "distance": 0.2407
+    },
+    {
+      "dialogue_id": "SD2x04",
+      "event": "Norbert hauling wood x25 to wooden door (building).",
+      "distance": 0.2407
+    },
+    {
+      "dialogue_id": "SD2x01",
+      "event": "Norbert hauling wood x25 to wooden door (building).",
+      "distance": 0.2407
+    },
+    {
+      "dialogue_id": "SD2x05",
+      "event": "Norbert hauling wood x25 to wooden door (building).",
+      "distance": 0.2963
+    },
+    {
+      "dialogue_id": "SD2x02",
+      "event": "Norbert hauling wood x25 to wooden door (building).",
+      "distance": 0.2963
+    },
+    {
+      "dialogue_id": "SD2x09",
+      "event": "Norbert hauling wood to wall torch lamp (building).",
+      "distance": 0.3214
+    },
+    {
+      "dialogue_id": "SD2x04",
+      "event": "Norbert hauling wood to wall torch lamp (building).",
+      "distance": 0.3214
+    },
+    {
+      "dialogue_id": "SD2x01",
+      "event": "Norbert hauling wood to wall torch lamp (building).",
+      "distance": 0.3214
+    },
+    {
+      "dialogue_id": "SD2x07",
+      "event": "Norbert hauling wood x25 to wooden door (building).",
+      "distance": 0.3519
+    },
+    {
+      "dialogue_id": "SD2x08",
+      "event": "Norbert hauling wood x25 to wooden door (building).",
+      "distance": 0.3704
+    },
+    {
+      "dialogue_id": "SD2x06",
+      "event": "Norbert hauling wood x25 to wooden door (building).",
+      "distance": 0.3889
+    },
+    {
+      "dialogue_id": "SD2x07",
+      "event": "Krystal hauling wood x9 to wall torch lamp (building).",
+      "distance": 0.3898
+    },
+    {
+      "dialogue_id": "SD2x03",
+      "event": "Stumpy hauling medicine x4 to Food storage.",
+      "distance": 0.4098
+    },
+    {
+      "dialogue_id": "SD2x03",
+      "event": "Stumpy hauling medicine x25 to Food storage.",
+      "distance": 0.4098
+    }
+  ],
+  "problems": []
+}

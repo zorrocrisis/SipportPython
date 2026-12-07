@@ -1,0 +1,84 @@
+[
+  {
+    "colonist": "Carrie 'Tackles' Patterson",
+    "line": "[N], I just had to watch those flames burn out of control.",
+    "reported": "Tackles said she just had to watch those flames burn out of control.",
+    "reply": "You nearly burned our whole home down!",
+    "sources": [
+      10
+    ]
+  },
+  {
+    "colonist": "Carrie 'Tackles' Patterson",
+    "line": "[N], everything is better when it's burning.",
+    "reported": "Tackles said everything is better when it's burning.",
+    "reply": "That is completely deranged behavior.",
+    "sources": [
+      10
+    ]
+  },
+  {
+    "colonist": "Carrie 'Tackles' Patterson",
+    "line": "[N], I don't care what anyone says, those fires felt good.",
+    "reported": "Tackles said she didn't care what anyone says, those fires felt good.",
+    "reply": "You need to stay away from the fuel stores.",
+    "sources": [
+      10
+    ]
+  },
+  {
+    "colonist": "Andrzej 'Aabrael' Zadlo",
+    "line": "[N], I told her she couldn't handle real work out here.",
+    "reported": "Aabrael said he told her she couldn't handle real work out here.",
+    "reply": "You shouldn't go around provoking people like that.",
+    "sources": [
+      11
+    ]
+  },
+  {
+    "colonist": "Andrzej 'Aabrael' Zadlo",
+    "line": "[N], I was just picking berries when she lost it.",
+    "reported": "Aabrael said he was just picking berries when she lost it.",
+    "reply": "Well, your insults probably didn't help matters.",
+    "sources": [
+      11,
+      12
+    ]
+  },
+  {
+    "colonist": "Andrzej 'Aabrael' Zadlo",
+    "line": "[N], hauling wood all day is exhausting enough without the drama.",
+    "reported": "Aabrael said hauling wood all day is exhausting enough without the drama.",
+    "reply": "At least you kept the torches lit.",
+    "sources": [
+      9
+    ]
+  },
+  {
+    "colonist": "Soleceon 'Solec' Cross",
+    "line": "[N], I dropped that raccoon with a single rifle shot.",
+    "reported": "Soleceon said he dropped that raccoon with a single rifle shot.",
+    "reply": "Good shooting, the perimeter needs to stay clear.",
+    "sources": [
+      1
+    ]
+  },
+  {
+    "colonist": "Soleceon 'Solec' Cross",
+    "line": "[N], that pest didn't stand a chance against my aim.",
+    "reported": "Soleceon said that pest didn't stand a chance against his aim.",
+    "reply": "At least one thing went smoothly today.",
+    "sources": [
+      1
+    ]
+  },
+  {
+    "colonist": "Soleceon 'Solec' Cross",
+    "line": "[N], I had to take down a rogue raccoon near the fence.",
+    "reported": "Soleceon said he had to take down a rogue raccoon near the fence.",
+    "reply": "Glad you were out there watching the perimeter.",
+    "sources": [
+      1
+    ]
+  }
+]

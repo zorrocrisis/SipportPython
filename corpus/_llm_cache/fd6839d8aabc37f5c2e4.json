@@ -1,0 +1,13 @@
+{
+  "text": "Life at the New Arrivals colony settled into a precarious routine. Soleceon \"Solec\" Cross secured the perimeter, bagging a rogue raccoon with a precise rifle shot after a brief, tense exchange of gunfire with the scurrying pest. Meanwhile, Andrzej \"Aabrael\" Zadlo busied himself hauling timber and fueling the settlement's wall torches, though friction quickly mounted among the crew. Aabrael openly slandered Carrie \"Tackles\" Patterson's hardiness while foraging for berries. Strained and erratic, Tackles soon succumbed to a destructive compulsion, embarking on an unmonitored fire-starting spree across the compound.",
+  "usage": {
+    "completion_tokens": 131,
+    "prompt_tokens": 974,
+    "total_tokens": 1105,
+    "model": "gemini-3.5-flash-lite"
+  },
+  "model": "gemini-3.5-flash-lite",
+  "mode": "narrative",
+  "key": "fd6839d8aabc37f5c2e4",
+  "prompt_file": "prompts/narrative.txt"
+}

@@ -1,0 +1,8 @@
+NV._CL_Timestamp_80580_Location_(245, 0, 177)_ID_B2_Actors_Cougar21891, Rat21897_FullInfo_Battle: the cougar vs. the rat[x1][NV]
+NV._CL_Timestamp_80671_Location_(245, 0, 177)_ID_b72_Actors_Cougar21891, Rat21897_FullInfo_A scratch made the rat drop.[x1][NV]
+NV._JOB_Timestamp_81444_Location_(199, 0, 158)_ID_J14332_Actors_Human648_FullInfo_Lumi hauling medicine x5 to Stockpile zone 1.[x1][NV]
+NV._JOB_Timestamp_82651_Location_(196, 0, 156)_ID_J14749_Actors_Human648_FullInfo_Lumi hauling.[x1][NV]
+V._JOB_Timestamp_88093_Location_(189, 0, 178)_ID_J14742_Actors_Human645_FullInfo_Lucky leading Baccarat to wooden pen marker.[x1][V]
+V._JOB_Timestamp_98328_Location_(195, 0, 155)_ID_J19259_Actors_Human642_FullInfo_Toni wearing flak pants (normal 100%).[x1][V]
+V._JOB_Timestamp_100963_Location_(183, 0, 143)_ID_J23141_Actors_Human645_FullInfo_Lucky burying Crow, Keeper (dead) in grave.[x1][V]
+V._JOB_Timestamp_110122_Location_(196, 0, 175)_ID_J26596_Actors_Human645_FullInfo_Lucky deconstructing area.[x1][V]

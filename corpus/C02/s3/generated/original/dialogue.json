@@ -1,0 +1,101 @@
+[
+  {
+    "_comment": "Antonino 'Toni' Cefalu",
+    "colonist": "Antonino 'Toni' Cefalu",
+    "line": "[N], that old ruin gave me the absolute creeps before the machine even opened fire.",
+    "reported": "Toni said That old ruin gave her the absolute creeps before the machine even opened fire.",
+    "reply": "I told you we should have stayed away from those creepy ancient walls.",
+    "sources": [
+      7,
+      8,
+      9
+    ]
+  },
+  {
+    "_comment": "Antonino 'Toni' Cefalu",
+    "colonist": "Antonino 'Toni' Cefalu",
+    "line": "[N], Lucky was just telling me about training weasels while hauling that timber.",
+    "reported": "Toni said Lucky was just telling her about training weasels while hauling that timber.",
+    "reply": "Those little critters are sharper than people give them credit for.",
+    "sources": [
+      1,
+      6,
+      12
+    ]
+  },
+  {
+    "_comment": "Antonino 'Toni' Cefalu",
+    "colonist": "Antonino 'Toni' Cefalu",
+    "line": "[N], I can't believe White lost an eye in that awful crossfire.",
+    "reported": "Toni said She couldn't believe White lost an eye in that awful crossfire.",
+    "reply": "It's a brutal price to pay for a stray bullet.",
+    "sources": [
+      10,
+      11
+    ]
+  },
+  {
+    "_comment": "Marnon 'Lucky' Navarro",
+    "colonist": "Marnon 'Lucky' Navarro",
+    "line": "[N], Toni and I were just talking about old blacksmithing lore while I hauled the wood.",
+    "reported": "Lucky said He and Toni were just talking about old blacksmithing lore while he hauled the wood.",
+    "reply": "Handicrafts are a dying art out here on the rim.",
+    "sources": [
+      1,
+      6,
+      12
+    ]
+  },
+  {
+    "_comment": "Marnon 'Lucky' Navarro",
+    "colonist": "Marnon 'Lucky' Navarro",
+    "line": "[N], that mechanical sniper missed Toni by a hair before the chaos started.",
+    "reported": "Lucky said That mechanical sniper missed Toni by a hair before the chaos started.",
+    "reply": "She dodged a real bullet on that one.",
+    "sources": [
+      8,
+      9
+    ]
+  },
+  {
+    "_comment": "Marnon 'Lucky' Navarro",
+    "colonist": "Marnon 'Lucky' Navarro",
+    "line": "[N], we lost some good pork to spoilage in the storehouse today.",
+    "reported": "Lucky said They lost some good pork to spoilage in the storehouse today.",
+    "reply": "The heat gets to everything eventually if we aren't careful.",
+    "sources": [
+      5
+    ]
+  },
+  {
+    "_comment": "Lumine 'Lumi' LeBlanc",
+    "colonist": "Lumine 'Lumi' LeBlanc",
+    "line": "[N], my bullet just shattered against the limestone when I fired at that thing.",
+    "reported": "Lumi said Her bullet just shattered against the limestone when she fired at that thing.",
+    "reply": "Stone takes the impact better than metal does.",
+    "sources": [
+      11
+    ]
+  },
+  {
+    "_comment": "Lumine 'Lumi' LeBlanc",
+    "colonist": "Lumine 'Lumi' LeBlanc",
+    "line": "[N], poor White took a stray shot right to the eye during the fight.",
+    "reported": "Lumi said Poor White took a stray shot right to the eye during the fight.",
+    "reply": "We need to keep better cover during these firefights.",
+    "sources": [
+      10
+    ]
+  },
+  {
+    "_comment": "Lumine 'Lumi' LeBlanc",
+    "colonist": "Lumine 'Lumi' LeBlanc",
+    "line": "[N], that pikeman's needle missed Toni, but it sure got our blood pumping.",
+    "reported": "Lumi said That pikeman's needle missed Toni, but it sure got their blood pumping.",
+    "reply": "At least she came back in one piece.",
+    "sources": [
+      8,
+      9
+    ]
+  }
+]

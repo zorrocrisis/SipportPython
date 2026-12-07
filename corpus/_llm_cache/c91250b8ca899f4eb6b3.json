@@ -1,0 +1,15 @@
+{
+  "text": "Roused from cryptosleep by the shrieking sirens of a dying starship, Yoko 'Stumpy' Price, Norbert Moses, and Krystal Iseart jettisoned to the surface of an uncharted rimworld, narrowly escaping total destruction. \n\nAmidst the falling wreckage, survival instinct took over. Krystal armed herself with a bolt-action rifle while Norbert busied himself shoring up wooden and steel defenses. Below the soil, the colony's fortunes turned upward when they struck a rich vein of compacted steel, which Stumpy promptly began mining alongside valuable machinery. The harsh realities of the wilderness soon pressed in, however, as a cassowary relentlessly attacked and downed Clover, forcing Krystal to bravely step out and rescue the victim. Back at camp, Norbert's lighthearted attempt to flirt with Stumpy fell flat, dismissed entirely.",
+  "usage": {
+    "completion_tokens": 174,
+    "prompt_tokens": 1165,
+    "total_tokens": 1339,
+    "model": "gemini-3.5-flash-lite"
+  },
+  "model": "gemini-3.5-flash-lite",
+  "mode": "narrative",
+  "key": "c91250b8ca899f4eb6b3",
+  "cast_block": null,
+  "seconds": 6.14,
+  "prompt_file": "experiments/corpus_prompts/narrative_memory.txt"
+}

@@ -1,0 +1,111 @@
+[
+  {
+    "colonist": "Yoko 'Stumpy' Price",
+    "line": "[N], talking with norbert about past losses actually helped take the edge off today.",
+    "reported": "Stumpy said that talking with Norbert about past losses actually helped take the edge off today.",
+    "reply": "Sharing those heavy memories together always makes the burden a bit lighter to carry.",
+    "sources": [
+      1
+    ]
+  },
+  {
+    "colonist": "Yoko 'Stumpy' Price",
+    "line": "[N], that loud crash nearby really shook me up before I could even process it.",
+    "reported": "Stumpy said that loud crash nearby really shook her up before she could even process it.",
+    "reply": "It made my heart skip a beat too, coming out of nowhere like that.",
+    "sources": [
+      2
+    ]
+  },
+  {
+    "colonist": "Yoko 'Stumpy' Price",
+    "line": "[N], hauling all these foraged berries inside keeps my mind off the wilderness.",
+    "reported": "Stumpy said hauling all those foraged berries inside keeps her mind off the wilderness.",
+    "reply": "Keep at it, having our food supplies safely stored gives us one less thing to worry about.",
+    "sources": [
+      11
+    ]
+  },
+  {
+    "colonist": "Norbert Moses",
+    "line": "[N], that sudden crash out of nowhere had me completely on edge.",
+    "reported": "Norbert said that sudden crash out of nowhere had him completely on edge.",
+    "reply": "We all jumped when it hit, thinking something much worse was right on top of us.",
+    "sources": [
+      2
+    ]
+  },
+  {
+    "colonist": "Norbert Moses",
+    "line": "[N], tending this campfire helps me forget about the noises in the dark.",
+    "reported": "Norbert said tending this campfire helps him forget about the noises in the dark.",
+    "reply": "At least the warmth and the light keep the perimeter feeling a little safer.",
+    "sources": [
+      10
+    ]
+  },
+  {
+    "colonist": "Norbert Moses",
+    "line": "[N], talking about cooking with pumpkins might actually cheer krystal up a bit.",
+    "reported": "Norbert said talking about cooking with pumpkins might actually cheer Krystal up a bit.",
+    "reply": "She could definitely use a decent meal and a distraction after everything today.",
+    "sources": [
+      12
+    ]
+  },
+  {
+    "colonist": "Krystal Iseart",
+    "line": "[N], that poor little bird out in the brush never stood a chance against this place.",
+    "reported": "Krystal said that poor little bird out in the brush never stood a chance against this place.",
+    "reply": "Nature out here is completely unforgiving, leaving no room for the weak.",
+    "sources": [
+      3
+    ]
+  },
+  {
+    "colonist": "Krystal Iseart",
+    "line": "[N], mourning the ones we lost reminds me just how harsh this wilderness is.",
+    "reported": "Krystal said mourning the ones we lost reminds her just how harsh this wilderness is.",
+    "reply": "We just have to look out for each other so we don't end up the same way.",
+    "sources": [
+      1,
+      3
+    ]
+  },
+  {
+    "colonist": "Krystal Iseart",
+    "line": "[N],norbert talking about pumpkin recipes was a strange distraction from all the grief.",
+    "reported": "Krystal said Norbert talking about pumpkin recipes was a strange distraction from all the grief.",
+    "reply": "It's odd, but sometimes mundane talk is the only cure for a heavy mind.",
+    "sources": [
+      12
+    ]
+  },
+  {
+    "colonist": "Allison 'Clover' Thompson",
+    "line": "[N], I heard that awful crash earlier and haven't felt right since.",
+    "reported": "Allison said she heard that awful crash earlier and hasn't felt right since.",
+    "reply": "Try to stay inside where it's safe until your nerves settle down.",
+    "sources": [
+      2
+    ]
+  },
+  {
+    "colonist": "Allison 'Clover' Thompson",
+    "line": "[N], seeing everyone talk about who we lost makes my chest feel tight.",
+    "reported": "Allison said seeing everyone talk about who we lost makes her chest feel tight.",
+    "reply": "Come sit by the fire and try to focus on just breathing slowly.",
+    "sources": [
+      1
+    ]
+  },
+  {
+    "colonist": "Allison 'Clover' Thompson",
+    "line": "[N], the woods out there sound way too dangerous today.",
+    "reported": "Allison said the woods out there sound way too dangerous today.",
+    "reply": "That's why we stay behind the walls and let the others handle the foraging.",
+    "sources": [
+      4
+    ]
+  }
+]

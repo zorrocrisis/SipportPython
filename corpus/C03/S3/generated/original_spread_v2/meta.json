@@ -1,0 +1,172 @@
+{
+  "colony": "C03",
+  "session": "S3",
+  "condition": "original_spread_v2",
+  "params": {
+    "share": 0.5,
+    "total": 12,
+    "ac_seed": 42,
+    "cc_variant": "nearest",
+    "cc_candidates": "all",
+    "similarity": "ncd",
+    "cast_block": null
+  },
+  "reference_sessions": [
+    "S2"
+  ],
+  "reference_lines": 9,
+  "model": "gemini-3.5-flash-lite",
+  "narrative_prompt": "prompts/narrative.txt",
+  "dialogue_prompt": "experiments/corpus_prompts/dialogue_from_narrative_sources_spread_v2.txt",
+  "llm_cache_keys": {
+    "narrative": "28322e2bb790ce78d0f2",
+    "dialogue": "b70b87d4c999623ed3a9"
+  },
+  "pool": [
+    {
+      "n": 1,
+      "channel": "RC dialogue",
+      "label": "Krystal said 'Norbert, I heard something small dying out in the brush just now.'[x1][V]",
+      "id": "SD2x08"
+    },
+    {
+      "n": 2,
+      "channel": "RC dialogue",
+      "label": "Krystal said 'Stumpy, these survival meals need to be sorted properly.'[x1][V]",
+      "id": "SD2x09"
+    },
+    {
+      "n": 3,
+      "channel": "AC",
+      "label": "Battle: the panther vs. the monkey[x1][NV]",
+      "id": "B3"
+    },
+    {
+      "n": 4,
+      "channel": "AC",
+      "label": "The monkey was disoriented by the attack.[x1][NV]",
+      "id": "b44"
+    },
+    {
+      "n": 5,
+      "channel": "RC event",
+      "label": "The monkey tried to bash the panther with her left fist, but missed.[x1][NV]",
+      "id": "b49"
+    },
+    {
+      "n": 6,
+      "channel": "RC event",
+      "label": "The monkey tried to kick dirt in the panther's eyes, but missed.[x1][NV]",
+      "id": "b51"
+    },
+    {
+      "n": 7,
+      "channel": "AC",
+      "label": "A scratch made the monkey crumple.[x1][NV]",
+      "id": "b53"
+    },
+    {
+      "n": 8,
+      "channel": "AC",
+      "label": "A(n) monkey was afflicted with (a) Bitten off (right pinky)[x1][NV]",
+      "id": "H203"
+    },
+    {
+      "n": 9,
+      "channel": "RC event",
+      "label": "Crimson lightly rubbed his nose against Krystal's hand.[x1][NV]",
+      "id": "S57"
+    },
+    {
+      "n": 10,
+      "channel": "AC",
+      "label": "Norbert refueling campfire.[x1][V]",
+      "id": "J53649"
+    },
+    {
+      "n": 11,
+      "channel": "AC",
+      "label": "Stumpy hauling berries x20 to Food storage.[x1][V]",
+      "id": "J57641"
+    },
+    {
+      "n": 12,
+      "channel": "RC event",
+      "label": "Norbert said a word about cooking with pumpkins to Krystal.[x1][V]",
+      "id": "S69"
+    }
+  ],
+  "rc_pairs": [
+    {
+      "dialogue_id": "SD2x09",
+      "event": "The monkey tried to kick dirt in the panther's eyes, but missed.",
+      "distance": 0.5811
+    },
+    {
+      "dialogue_id": "SD2x09",
+      "event": "The monkey tried to bash the panther with her left fist, but missed.",
+      "distance": 0.5811
+    },
+    {
+      "dialogue_id": "SD2x09",
+      "event": "Crimson lightly rubbed his nose against Krystal's hand.",
+      "distance": 0.5811
+    },
+    {
+      "dialogue_id": "SD2x08",
+      "event": "Norbert said a word about cooking with pumpkins to Krystal.",
+      "distance": 0.5875
+    },
+    {
+      "dialogue_id": "SD2x06",
+      "event": "Norbert said a word about cooking with pumpkins to Krystal.",
+      "distance": 0.589
+    },
+    {
+      "dialogue_id": "SD2x02",
+      "event": "Norbert said a word about cooking with pumpkins to Krystal.",
+      "distance": 0.5897
+    },
+    {
+      "dialogue_id": "SD2x09",
+      "event": "The panther attempted to use his right claw to tear the monkey, but missed.",
+      "distance": 0.5946
+    },
+    {
+      "dialogue_id": "SD2x09",
+      "event": "Norbert said a word about cooking with pumpkins to Krystal.",
+      "distance": 0.5946
+    },
+    {
+      "dialogue_id": "SD2x04",
+      "event": "Norbert said a word about cooking with pumpkins to Krystal.",
+      "distance": 0.6026
+    },
+    {
+      "dialogue_id": "SD2x04",
+      "event": "The monkey tried to bash the panther with her left fist, but missed.",
+      "distance": 0.6026
+    },
+    {
+      "dialogue_id": "SD2x06",
+      "event": "The monkey tried to bash the panther with her left fist, but missed.",
+      "distance": 0.6027
+    },
+    {
+      "dialogue_id": "SD2x06",
+      "event": "The panther attempted to use his right claw to tear the monkey, but missed.",
+      "distance": 0.6027
+    },
+    {
+      "dialogue_id": "SD2x06",
+      "event": "The panther missed while trying to scratch the monkey with his left claw.",
+      "distance": 0.6027
+    },
+    {
+      "dialogue_id": "SD2x06",
+      "event": "Stumpy quipped about lavish meals with Norbert.",
+      "distance": 0.6027
+    }
+  ],
+  "problems": []
+}

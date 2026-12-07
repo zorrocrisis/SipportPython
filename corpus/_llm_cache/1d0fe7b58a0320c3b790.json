@@ -1,0 +1,15 @@
+{
+  "text": "Life in New Arrivals settled into a steady rhythm of labor and survival. While Norbert continued his heavy lifting, dragging steel over to the new stool frame to keep the colony's infrastructure growing, Stumpy tended to the campfire and secured vital rations, hauling survival meals into storage. Krystal joined the effort, carrying wood to finish the new wooden beds. \n\nOutside the walls, the wilderness remained indifferent to their presence. A wild cassowary grazed peaceably among the brush, watched over by the unseen movement of the colony's wildlife, where a panther swiftly dispatched a rat in the undergrowth.",
+  "usage": {
+    "completion_tokens": 121,
+    "prompt_tokens": 1207,
+    "total_tokens": 1328,
+    "model": "gemini-3.5-flash-lite"
+  },
+  "model": "gemini-3.5-flash-lite",
+  "mode": "narrative",
+  "key": "1d0fe7b58a0320c3b790",
+  "cast_block": null,
+  "seconds": 3.85,
+  "prompt_file": "experiments/corpus_prompts/narrative_memory.txt"
+}

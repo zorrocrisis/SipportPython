@@ -1,0 +1,23 @@
+Aabrael said 'Solec, my back is still aching from carrying all that wood to build the walls.'[x1][V]
+
+Aabrael said 'Tackles, I hauled so much timber today my arms feel like lead.'[x1][V]
+
+Aabrael hauling wood x5 to wooden wall (building).[x4][V]
+
+Aabrael hauling wood x29 to Stockpile zone 1.[x1][NV]
+
+Solec fired at the raccoon.[x1][NV]
+
+Aabrael hauling wood x8 to wall torch lamp (building).[x1][V]
+
+Aabrael hauling wood x4 to Stockpile zone 1.[x2][V]
+
+Tackles is on a fire starting spree. She will wander around for a while, randomly starting fires. This happened because of the trait: Pyromaniac.[x1][V]
+
+Aabrael hauling wood x75 to Stockpile zone 1.[x1][V]
+
+Aabrael slandered Tackles's hardiness.[x1][V]
+
+Aabrael harvesting berry bush.[x1][V]
+
+Aabrael repairing wooden door.[x1][V]

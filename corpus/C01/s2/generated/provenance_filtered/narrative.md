@@ -1,0 +1,3 @@
+Life at New Arrivals began with grueling labor as the colonists carved out their initial shelter. The abrasive artist Andrzej 'Aabrael' Zadlo strained his back hauling heavy timber for the perimeter walls, while the cynical Carrie 'Tackles' Patterson managed the salvage efforts, equipping herself with sturdy flak pants to brave the harsh frontier. 
+
+Amidst the backbreaking construction, Soleceon 'Solec' Cross struggled to break through the dense local granite. Taking a brief respite from the stone, Solec neutralized a stray raccoon with a clean bolt-action rifle shot. Soon after, their excavation efforts broke through a vein of compacted machinery, promising advanced resources for the fledgling colony's future.

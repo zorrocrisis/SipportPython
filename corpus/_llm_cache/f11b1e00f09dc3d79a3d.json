@@ -1,0 +1,13 @@
+{
+  "text": "Life at the New Arrivals colony settled into a tense routine. Amidst lingering memories of their crash landing, Toni voiced her unease near an ancient, foreboding wall, while Lumi narrowly dodged hostile arrows. Outside the perimeter, nature quietly played out its cycle as a cougar hunted a hare, though material concerns also weighed on the survivors as stored pork spoiled. \n\nThe relative peace shattered when a mechanoid pikeman ambushed Toni, its needle gun narrowly missing her. In the ensuing firefight, a combatant named White suffered a severe eye injury, and Lumi’s rifle fire chipped the surrounding limestone. Despite the close calls, daily life persisted, with Lucky casually chatting about training weasels while hauling timber for the colony's lamps.",
+  "usage": {
+    "completion_tokens": 153,
+    "prompt_tokens": 979,
+    "total_tokens": 1132,
+    "model": "gemini-3.5-flash-lite"
+  },
+  "model": "gemini-3.5-flash-lite",
+  "mode": "narrative",
+  "key": "f11b1e00f09dc3d79a3d",
+  "prompt_file": "prompts/narrative.txt"
+}

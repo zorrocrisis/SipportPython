@@ -1,0 +1,87 @@
+[
+  {
+    "colonist": "Antonino 'Toni' Cefalu",
+    "line": "[N], I made sure we've got enough timber stacked up to shelter us for days.",
+    "reported": "Toni said she made sure they had enough timber stacked up to shelter them for days.",
+    "reply": "That wood pile takes a load off my mind.",
+    "sources": [
+      1
+    ]
+  },
+  {
+    "colonist": "Antonino 'Toni' Cefalu",
+    "line": "[N], hauling all that steel and wood for the new walls nearly broke my back.",
+    "reported": "Toni said hauling all that steel and wood for the new walls nearly broke her back.",
+    "reply": "Well, the defenses look solid now at least.",
+    "sources": [
+      3,
+      10
+    ]
+  },
+  {
+    "colonist": "Antonino 'Toni' Cefalu",
+    "line": "[N], Lumi looked completely rattled after we finished stripping those dead raiders.",
+    "reported": "Toni said Lumi looked completely rattled after they finished stripping those dead raiders.",
+    "reply": "Nobody enjoys going through pockets on bodies.",
+    "sources": [
+      2
+    ]
+  },
+  {
+    "colonist": "Marnon 'Lucky' Navarro",
+    "line": "[N], Baccarat stayed right by my side the whole time I was scavenging outside.",
+    "reported": "Lucky said Baccarat stayed right by his side the whole time he was scavenging outside.",
+    "reply": "Good dog, always watching your back out there.",
+    "sources": [
+      9,
+      11
+    ]
+  },
+  {
+    "colonist": "Marnon 'Lucky' Navarro",
+    "line": "[N], I managed to salvage some decent gear off those fallen raiders out there.",
+    "reported": "Lucky said he managed to salvage some decent gear off those fallen raiders out there.",
+    "reply": "Every bit of equipment helps us survive.",
+    "sources": [
+      11
+    ]
+  },
+  {
+    "colonist": "Marnon 'Lucky' Navarro",
+    "line": "[N], I swear I saw a cougar take down a rat in the brush today.",
+    "reported": "Lucky said he swore he saw a cougar take down a rat in the brush today.",
+    "reply": "Nature's brutal out there, better stay alert.",
+    "sources": [
+      4,
+      5,
+      6
+    ]
+  },
+  {
+    "colonist": "Lumine 'Lumi' LeBlanc",
+    "line": "[N], stripping the gear off those dead raiders was some truly grim work.",
+    "reported": "Lumi said stripping the gear off those dead raiders was some truly grim work.",
+    "reply": "It had to be done if we wanted their supplies.",
+    "sources": [
+      2
+    ]
+  },
+  {
+    "colonist": "Lumine 'Lumi' LeBlanc",
+    "line": "[N], I finally got Gallo buried in the grave.",
+    "reported": "Lumi said she finally got Gallo buried in the grave.",
+    "reply": "At least he has a proper resting place now.",
+    "sources": [
+      12
+    ]
+  },
+  {
+    "colonist": "Lumine 'Lumi' LeBlanc",
+    "line": "[N], all the medicine is safely stored away in the stockpile now.",
+    "reported": "Lumi said all the medicine was safely stored away in the stockpile now.",
+    "reply": "Good, we might need those supplies sooner rather than later.",
+    "sources": [
+      7
+    ]
+  }
+]

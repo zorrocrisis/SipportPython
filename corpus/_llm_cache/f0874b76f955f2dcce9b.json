@@ -1,0 +1,14 @@
+{
+  "text": "Life at the New Arrivals colony was defined by exhausting physical labor as the colonists fortified their settlement against the wilderness. Norbert strained his back hauling heavy timber and steel doors through falling debris, drawing no sympathy from the abrasive Krystal, who complained about his constant whining to Stumpy. Amidst the grueling construction and endless supply runs—such as Norbert stoking the campfire and Stumpy storing gathered berries—the local wildlife engaged in its own brutal struggles, unseen by the colonists. A panther violently ambushed a monkey in the dense brush off-screen, quickly disabling and maiming the creature in a swift, silent display of nature's harsh indifference.",
+  "usage": {
+    "completion_tokens": 129,
+    "prompt_tokens": 1001,
+    "total_tokens": 1130,
+    "model": "gemini-3.5-flash-lite"
+  },
+  "model": "gemini-3.5-flash-lite",
+  "mode": "narrative",
+  "key": "f0874b76f955f2dcce9b",
+  "cast_block": null,
+  "prompt_file": "prompts/narrative.txt"
+}

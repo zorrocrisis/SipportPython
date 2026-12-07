@@ -1,0 +1,174 @@
+{
+  "colony": "C02",
+  "session": "s3",
+  "condition": "provenance_filtered",
+  "params": {
+    "share": 0.5,
+    "total": 12,
+    "ac_seed": 42,
+    "cc_variant": "nearest",
+    "cc_candidates": "filtered",
+    "similarity": "ncd",
+    "cast_block": null
+  },
+  "reference_sessions": [
+    "s2"
+  ],
+  "reference_lines": 9,
+  "model": "gemini-3.5-flash-lite",
+  "narrative_prompt": "prompts/narrative.txt",
+  "dialogue_prompt": "experiments/corpus_prompts/dialogue_from_narrative_sources_round1.txt",
+  "llm_cache_keys": {
+    "narrative": "4f8239abb80b973456eb",
+    "dialogue": "3633145eb1a9650dee20"
+  },
+  "pool": [
+    {
+      "n": 1,
+      "channel": "RC dialogue",
+      "label": "Toni said 'Lucky, I welded those steel plates tight enough to stop anything.'[x1][V]",
+      "id": "SD2x01"
+    },
+    {
+      "n": 2,
+      "channel": "RC dialogue",
+      "label": "Toni said 'Lumi, hauling all that timber for the gate wore my arms right out.'[x1][V]",
+      "id": "SD2x02"
+    },
+    {
+      "n": 3,
+      "channel": "RC dialogue",
+      "label": "Lumi said 'Lucky, I put the recovered medicine safely away in the stockpile.'[x1][V]",
+      "id": "SD2x08"
+    },
+    {
+      "n": 4,
+      "channel": "RC event",
+      "label": "Toni hauling steel to steel wall (building).[x1][V]",
+      "id": "J30619"
+    },
+    {
+      "n": 5,
+      "channel": "AC",
+      "label": "The cougar nipped the hare.[x1][NV]",
+      "id": "b84"
+    },
+    {
+      "n": 6,
+      "channel": "AC",
+      "label": "The hare expired.[x1][NV]",
+      "id": "b85"
+    },
+    {
+      "n": 7,
+      "channel": "AC",
+      "label": "Pork x5 has rotted away in storage.[x1][V]",
+      "id": "L15"
+    },
+    {
+      "n": 8,
+      "channel": "RC event",
+      "label": "Toni hauling slate blocks x10 to Stockpile zone 1.[x1][V]",
+      "id": "J31270"
+    },
+    {
+      "n": 9,
+      "channel": "RC event",
+      "label": "Lucky hauling wood x20 to torch lamp (building).[x1][NV]",
+      "id": "J32417"
+    },
+    {
+      "n": 10,
+      "channel": "AC",
+      "label": "As Toni draws near the ancient wall, a sense of foreboding overcomes her. She isn't sure why, but she feels that this dusty structure may contain great danger.[x1][V]",
+      "id": "L2"
+    },
+    {
+      "n": 11,
+      "channel": "AC",
+      "label": "The pikeman's needle shot missed.[x1][V]",
+      "id": "b109"
+    },
+    {
+      "n": 12,
+      "channel": "AC",
+      "label": "Battle: Free-for-all[x1][NV]",
+      "id": "B6"
+    }
+  ],
+  "rc_pairs": [
+    {
+      "dialogue_id": "SD2x01",
+      "event": "Toni hauling steel to steel wall (building).",
+      "distance": 0.1667
+    },
+    {
+      "dialogue_id": "SD2x08",
+      "event": "Toni hauling slate blocks x10 to Stockpile zone 1.",
+      "distance": 0.3929
+    },
+    {
+      "dialogue_id": "SD2x02",
+      "event": "Lucky hauling wood x20 to torch lamp (building).",
+      "distance": 0.4561
+    },
+    {
+      "dialogue_id": "SD2x02",
+      "event": "Toni hauling steel to steel wall (building).",
+      "distance": 0.4898
+    },
+    {
+      "dialogue_id": "SD2x03",
+      "event": "The cougar nipped the hare.",
+      "distance": 0.5294
+    },
+    {
+      "dialogue_id": "SD2x01",
+      "event": "Lucky hauling wood x20 to torch lamp (building).",
+      "distance": 0.5472
+    },
+    {
+      "dialogue_id": "SD2x02",
+      "event": "The pikeman beat White with its front right leg.",
+      "distance": 0.6071
+    },
+    {
+      "dialogue_id": "SD2x01",
+      "event": "The pikeman beat White with its front right leg.",
+      "distance": 0.6071
+    },
+    {
+      "dialogue_id": "SD2x01",
+      "event": "The pikeman fired its needle gun at Toni.",
+      "distance": 0.6122
+    },
+    {
+      "dialogue_id": "SD2x02",
+      "event": "The pikeman fired its needle gun at Toni.",
+      "distance": 0.6122
+    },
+    {
+      "dialogue_id": "SD2x01",
+      "event": "Lucky made a comment about training weasels to Toni.",
+      "distance": 0.6167
+    },
+    {
+      "dialogue_id": "SD2x02",
+      "event": "Lucky made a comment about training weasels to Toni.",
+      "distance": 0.6167
+    },
+    {
+      "dialogue_id": "SD2x03",
+      "event": "Battle: Free-for-all",
+      "distance": 0.6176
+    },
+    {
+      "dialogue_id": "SD2x02",
+      "event": "Toni hauling packaged survival meal x10 to Refrigeration.",
+      "distance": 0.619
+    }
+  ],
+  "problems": [
+    "line 1: field ',colonist' read as 'colonist'"
+  ]
+}

@@ -9,8 +9,9 @@ Continuity = an event in the current session that a player who remembers an earl
 | **Returning threat** | The faction that raided in session 1 raids again | high |
 | **Consequence** | A colonist injured in session 1 recovers, relapses or dies in session 2; a project started in session 1 is finished | high |
 | **Character arc** | A colonist who broke down in session 1 breaks down again, or copes better | high |
-| **Recurring presence** | The same animal or pet is still around | low |
+| **Recurring presence** | The same animal, item, pet is still around | low |
 | **Routine repetition** | The same kind of job again (hauling to the same stockpile) | low |
+| **Continued relationship** | Two colonists continuing their social interactions | low |
 
 ## Questions to settle
 

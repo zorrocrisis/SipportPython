@@ -1,0 +1,78 @@
+{
+  "SD2x01": {
+    "cited": [
+      1
+    ],
+    "sources": [
+      "NV._JOB_Timestamp_22626_Location_(116, 0, 188)_ID_J2912_Actors_Human976_FullInfo_Norbert hauling wood x5 to wooden wall (building)."
+    ]
+  },
+  "SD2x02": {
+    "cited": [
+      2
+    ],
+    "sources": [
+      "NV._JOB_Timestamp_33409_Location_(125, 0, 193)_ID_J10160_Actors_Human976_FullInfo_Norbert hauling steel x25 to steel door (building)."
+    ]
+  },
+  "SD2x03": {
+    "cited": [
+      4
+    ],
+    "sources": [
+      "V._JOB_Timestamp_78699_Location_(128, 0, 191)_ID_J25943_Actors_Human973_FullInfo_Stumpy hauling packaged survival meal x3 to Food storage."
+    ]
+  },
+  "SD2x04": {
+    "cited": [
+      1
+    ],
+    "sources": [
+      "NV._JOB_Timestamp_22626_Location_(116, 0, 188)_ID_J2912_Actors_Human976_FullInfo_Norbert hauling wood x5 to wooden wall (building)."
+    ]
+  },
+  "SD2x05": {
+    "cited": [
+      2
+    ],
+    "sources": [
+      "NV._JOB_Timestamp_33409_Location_(125, 0, 193)_ID_J10160_Actors_Human976_FullInfo_Norbert hauling steel x25 to steel door (building)."
+    ]
+  },
+  "SD2x06": {
+    "cited": [
+      10,
+      11
+    ],
+    "sources": [
+      "V._JOB_Timestamp_92807_Location_(127, 0, 197)_ID_J33911_Actors_Human976_FullInfo_Norbert hauling steel x75 to cooler (building).",
+      "V._JOB_Timestamp_94156_Location_(127, 0, 197)_ID_J34957_Actors_Human976_FullInfo_Norbert hauling steel x15 to cooler (building)."
+    ]
+  },
+  "SD2x07": {
+    "cited": [
+      7
+    ],
+    "sources": [
+      "V._JOB_Timestamp_84377_Location_(124, 0, 187)_ID_J29220_Actors_Human979_FullInfo_Krystal hauling wood x45 to wooden bed (building)."
+    ]
+  },
+  "SD2x08": {
+    "cited": [
+      9,
+      10
+    ],
+    "sources": [
+      "V._JOB_Timestamp_90935_Location_(129, 0, 195)_ID_J32837_Actors_Human976_FullInfo_Norbert hauling steel x25 to steel stool (building).",
+      "V._JOB_Timestamp_92807_Location_(127, 0, 197)_ID_J33911_Actors_Human976_FullInfo_Norbert hauling steel x75 to cooler (building)."
+    ]
+  },
+  "SD2x09": {
+    "cited": [
+      1
+    ],
+    "sources": [
+      "NV._JOB_Timestamp_22626_Location_(116, 0, 188)_ID_J2912_Actors_Human976_FullInfo_Norbert hauling wood x5 to wooden wall (building)."
+    ]
+  }
+}

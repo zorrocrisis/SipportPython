@@ -1,0 +1,76 @@
+{
+  "SD2x01": {
+    "cited": [
+      3,
+      7
+    ],
+    "sources": [
+      "V._JOB_Timestamp_75617_Location_(130, 0, 189)_ID_J25665_Actors_Human973_FullInfo_Stumpy refueling campfire.",
+      "V._JOB_Timestamp_78699_Location_(128, 0, 191)_ID_J25943_Actors_Human973_FullInfo_Stumpy hauling packaged survival meal x3 to Food storage."
+    ]
+  },
+  "SD2x02": {
+    "cited": [
+      7
+    ],
+    "sources": [
+      "V._JOB_Timestamp_78699_Location_(128, 0, 191)_ID_J25943_Actors_Human973_FullInfo_Stumpy hauling packaged survival meal x3 to Food storage."
+    ]
+  },
+  "SD2x03": {
+    "cited": [
+      11
+    ],
+    "sources": [
+      "V._JOB_Timestamp_88496_Location_(108, 0, 183)_ID_J31671_Actors_Human973_FullInfo_Stumpy hauling."
+    ]
+  },
+  "SD2x04": {
+    "cited": [
+      1
+    ],
+    "sources": [
+      "NV._JOB_Timestamp_33409_Location_(125, 0, 193)_ID_J10160_Actors_Human976_FullInfo_Norbert hauling steel x25 to steel door (building)."
+    ]
+  },
+  "SD2x05": {
+    "cited": [
+      2
+    ],
+    "sources": [
+      "NV._JOB_Timestamp_29082_Location_(26, 0, 38)_ID_J8180_Actors_Cassowary47120_FullInfo_A(n) cassowary consuming grass."
+    ]
+  },
+  "SD2x06": {
+    "cited": [
+      12
+    ],
+    "sources": [
+      "V._JOB_Timestamp_90935_Location_(129, 0, 195)_ID_J32837_Actors_Human976_FullInfo_Norbert hauling steel x25 to steel stool (building)."
+    ]
+  },
+  "SD2x07": {
+    "cited": [
+      10
+    ],
+    "sources": [
+      "V._JOB_Timestamp_84377_Location_(124, 0, 187)_ID_J29220_Actors_Human979_FullInfo_Krystal hauling wood x45 to wooden bed (building)."
+    ]
+  },
+  "SD2x08": {
+    "cited": [
+      10
+    ],
+    "sources": [
+      "V._JOB_Timestamp_84377_Location_(124, 0, 187)_ID_J29220_Actors_Human979_FullInfo_Krystal hauling wood x45 to wooden bed (building)."
+    ]
+  },
+  "SD2x09": {
+    "cited": [
+      2
+    ],
+    "sources": [
+      "NV._JOB_Timestamp_29082_Location_(26, 0, 38)_ID_J8180_Actors_Cassowary47120_FullInfo_A(n) cassowary consuming grass."
+    ]
+  }
+}

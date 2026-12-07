@@ -1,0 +1,14 @@
+{
+  "text": "The pioneers of New Arrivals established their perimeter through arduous labor, with Solec clearing stubborn granite and Aabrael tirelessly hauling timber. Amidst the routine chores of berry harvesting, maintaining doors, and hunting local wildlife, tensions simmered. Aabrael openly criticized Tackles's hardiness, compounding the friction among the isolated crew. This underlying volatility soon boiled over when Tackles succumbed to a destructive compulsion, embarking on a reckless fire-starting spree across the compound.",
+  "usage": {
+    "completion_tokens": 94,
+    "prompt_tokens": 964,
+    "total_tokens": 1058,
+    "model": "gemini-3.5-flash-lite"
+  },
+  "model": "gemini-3.5-flash-lite",
+  "mode": "narrative",
+  "key": "7f8d3c879de581e49177",
+  "cast_block": null,
+  "prompt_file": "prompts/narrative.txt"
+}

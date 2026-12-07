@@ -1,0 +1,13 @@
+{
+  "text": "Awakened abruptly by a distant crash, the colonists of New Arrivals quickly settled into their daily routines. Tensions flared briefly when Yoko 'Stumpy' Price complained to Krystal Iseart about Norbert Moses running his mouth, prompting Norbert to defend his botched attempt at humor. Meanwhile, Krystal expressed concern over a neglected bird left exposed to the elements. Out in the untamed wilderness beyond the camp, a violent struggle erupted as a panther ambushed and brutally mauled a disoriented monkey, leaving the creature maimed. Back at the settlement, normalcy returned: Norbert tended the crackling campfire, Stumpy hauled a fresh harvest of berries into storage, and the two later bantered about facial hair while Norbert discussed pumpkin recipes with Krystal.",
+  "usage": {
+    "completion_tokens": 151,
+    "prompt_tokens": 982,
+    "total_tokens": 1133,
+    "model": "gemini-3.5-flash-lite"
+  },
+  "model": "gemini-3.5-flash-lite",
+  "mode": "narrative",
+  "key": "222398d77244bdc911da",
+  "prompt_file": "prompts/narrative.txt"
+}

@@ -1,0 +1,3 @@
+Life at New Arrivals settled into a steady rhythm of labor and survival. Toni and Lumi hauled steel and wood to fortify the perimeter walls, the grueling work wearing on Toni. Nearby, local wildlife played out a brutal natural order as a cougar hunted down and killed a hare in the brush. While Lumi securely stored the colony's medicine, a small portion of pork spoiled in the storage zone. 
+
+Amidst the routine chores, an unseen threat loomed near the edge of the settlement: a mechanical pikeman fired a needle shot that narrowly missed its mark. As Toni approached the ancient ruins nearby, an overwhelming sense of foreboding washed over her, hinting at hidden dangers waiting within the dusty structures.

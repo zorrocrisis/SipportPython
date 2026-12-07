@@ -1,0 +1,86 @@
+[
+  {
+    "colonist": "Yoko 'Stumpy' Price",
+    "line": "[N], I kept the fire going while Krystal was out chasing that rodent around.",
+    "reported": "Stumpy said she kept the fire going while Krystal was out chasing that rodent around.",
+    "reply": "It wouldn't sit still for a second out there.",
+    "sources": [
+      2,
+      7
+    ]
+  },
+  {
+    "colonist": "Yoko 'Stumpy' Price",
+    "line": "[N], got all the survival meals tucked away in the storage area safely.",
+    "reported": "Stumpy said she got all the survival meals tucked away in the storage area safely.",
+    "reply": "We'll need every single one of those rations before long.",
+    "sources": [
+      3
+    ]
+  },
+  {
+    "colonist": "Yoko 'Stumpy' Price",
+    "line": "[N], hauling all this heavy gear is wearing me out already.",
+    "reported": "Stumpy said hauling all this heavy gear is wearing me out already.",
+    "reply": "Just take a breather when you need to, we've got time.",
+    "sources": [
+      9
+    ]
+  },
+  {
+    "colonist": "Norbert Moses",
+    "line": "[N], heard some kind of scuffle in the bushes while we were stacking timber.",
+    "reported": "Norbert said he heard some kind of scuffle in the bushes while we were stacking timber.",
+    "reply": "Probably just some small animal, nothing to worry about.",
+    "sources": [
+      4,
+      6
+    ]
+  },
+  {
+    "colonist": "Norbert Moses",
+    "line": "[N], Krystal grabbed that old rifle right as we landed here.",
+    "reported": "Norbert said Krystal grabbed that old rifle right as we landed here.",
+    "reply": "And she couldn't hit a single thing with it all afternoon.",
+    "sources": [
+      1
+    ]
+  },
+  {
+    "colonist": "Norbert Moses",
+    "line": "[N], watched those bullets kick up dirt all around that little guinea pig.",
+    "reported": "Norbert said he watched those bullets kick up dirt all around that little guinea pig.",
+    "reply": "It dodged every single shot like it was nothing.",
+    "sources": [
+      8,
+      11
+    ]
+  },
+  {
+    "colonist": "Krystal Iseart",
+    "line": "[N], I picked up that bolt-action rifle the moment we touched ground.",
+    "reported": "Krystal said she picked up that bolt-action rifle the moment we touched ground.",
+    "reply": "You were pretty eager to put it to use right away.",
+    "sources": [
+      1
+    ]
+  },
+  {
+    "colonist": "Krystal Iseart",
+    "line": "[N], that guinea pig dodged right out of the way at the very last second.",
+    "reported": "Krystal said that guinea pig dodged right out of the way at the very last second.",
+    "reply": "It was way too quick for your aim out there.",
+    "sources": [
+      12
+    ]
+  },
+  {
+    "colonist": "Krystal Iseart",
+    "line": "[N], hauled all that wood over to help set up our beds.",
+    "reported": "Krystal said she hauled all that wood over to help set up our beds.",
+    "reply": "Thanks for getting the sleeping quarters sorted out so fast.",
+    "sources": [
+      6
+    ]
+  }
+]

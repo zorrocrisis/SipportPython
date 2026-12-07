@@ -1,0 +1,92 @@
+[
+  {
+    "colonist": "Yoko 'Stumpy' Price",
+    "line": "[N], I spent all morning hauling meals and keeping that campfire burning.",
+    "reported": "Stumpy said she spent all morning hauling meals and keeping that campfire burning.",
+    "reply": "At least someone is keeping the camp fed and warm.",
+    "sources": [
+      2,
+      3,
+      7
+    ]
+  },
+  {
+    "colonist": "Yoko 'Stumpy' Price",
+    "line": "[N], wood and supplies just keep piling up around here.",
+    "reported": "Stumpy said wood and supplies just keep piling up around here.",
+    "reply": "We need every bit of it if we're going to survive.",
+    "sources": [
+      3,
+      6,
+      7
+    ]
+  },
+  {
+    "colonist": "Yoko 'Stumpy' Price",
+    "line": "[N], I've got to get back to tending the fire before it dies out.",
+    "reported": "Stumpy said she had to get back to tending the fire before it died out.",
+    "reply": "Make sure you grab some more wood while you are out there.",
+    "sources": [
+      2
+    ]
+  },
+  {
+    "colonist": "Norbert Moses",
+    "line": "[N], Krystal told me all about that poor bird she found outside.",
+    "reported": "Norbert said Krystal told him all about that poor bird she found outside.",
+    "reply": "It's a harsh world out there for anything alone.",
+    "sources": [
+      1
+    ]
+  },
+  {
+    "colonist": "Norbert Moses",
+    "line": "[N], Krystal was talking my ear off about getting better furniture earlier.",
+    "reported": "Norbert said Krystal was talking his ear off about getting better furniture earlier.",
+    "reply": "Well, some decent beds would make sleeping a lot easier.",
+    "sources": [
+      6,
+      12
+    ]
+  },
+  {
+    "colonist": "Norbert Moses",
+    "line": "[N], I saw Krystal completely miss that guinea pig with her rifle.",
+    "reported": "Norbert said he saw Krystal completely miss that guinea pig with her rifle.",
+    "reply": "Hunting isn't as easy as it looks from here.",
+    "sources": [
+      8,
+      11
+    ]
+  },
+  {
+    "colonist": "Krystal Iseart",
+    "line": "[N], that poor bird didn't deserve to be left out there to freeze.",
+    "reported": "Krystal said that poor bird didn't deserve to be left out there to freeze.",
+    "reply": "We have bigger problems to worry about than a stray animal.",
+    "sources": [
+      1
+    ]
+  },
+  {
+    "colonist": "Krystal Iseart",
+    "line": "[N], my shot at that guinea pig went wide by a mile.",
+    "reported": "Krystal said her shot at that guinea pig went wide by a mile.",
+    "reply": "Better luck next time, target practice takes a while.",
+    "sources": [
+      8,
+      11
+    ]
+  },
+  {
+    "colonist": "Krystal Iseart",
+    "line": "[N], these new flak pants fit surprisingly well while I'm working.",
+    "reported": "Krystal said those new flak pants fit surprisingly well while she was working.",
+    "reply": "Good gear is hard to come by around here.",
+    "sources": [
+      6,
+      9,
+      10
+    ]
+  }
+]

@@ -1,0 +1,5 @@
+V._ARC_Timestamp_17500_Location_(0, 0, 0)_ID_L0_Actors_NoSpecifiedActor_FullInfo_The three of you awake in your cryptosleep sarcophagi to the sound of sirens and ripping metal. You barely get to the escape pods before the ship is torn apart. Some time later, you land on this unknown rimworld. As pieces of the shredded starship fall around you, you start making plans to survive.[x1][V]
+NV._CL_Timestamp_38260_Location_(186, 0, 135)_ID_B0_Actors_Human642, Human22160, Human645, Human648, Human22156_FullInfo_Battle: New Arrivals vs Pact of Xodoalo[x1][NV]
+V._CL_Timestamp_38816_Location_(186, 0, 141)_ID_b33_Actors_Human22160, Human642_FullInfo_Crow stumbled around blearily.[x1][V]
+NV._JOB_Timestamp_38994_Location_(7, 0, 197)_ID_J5507_Actors_Rat21887_FullInfo_A(n) rat consuming pincushion cactus.[x1][NV]
+V._ARC_Timestamp_50531_Location_(194, 0, 168)_ID_L1_Actors_Human645, Human648_FullInfo_Lucky tried to woo Lumi by jokingly poking at her friends. Lumi responded well and is now Lucky's lover. Lucky and Lumi now want to sleep together. Consider assigning them a double bed.[x1][V]

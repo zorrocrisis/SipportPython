@@ -1,0 +1,86 @@
+[
+  {
+    "colonist": "Yoko 'Stumpy' Price",
+    "line": "[N], that crash still gives me nightmares about the alarms blaring.",
+    "reported": "Stumpy said that crash still gives her nightmares about the alarms blaring.",
+    "reply": "At least the escape pods held together long enough to get us down here.",
+    "sources": [
+      1
+    ]
+  },
+  {
+    "colonist": "Yoko 'Stumpy' Price",
+    "line": "[N], I knew there was good steel buried right under our feet.",
+    "reported": "Stumpy said she knew there was good steel buried right under their feet.",
+    "reply": "Your mining saved us hours of hauling.",
+    "sources": [
+      6,
+      9
+    ]
+  },
+  {
+    "colonist": "Yoko 'Stumpy' Price",
+    "line": "[N], Norbert really thought teasing my face would work out for him.",
+    "reported": "Stumpy said Norbert really thought teasing her face would work out for him.",
+    "reply": "He never knows when to just keep quiet and work.",
+    "sources": [
+      11
+    ]
+  },
+  {
+    "colonist": "Norbert Moses",
+    "line": "[N], hauling all that lumber for the walls nearly broke my back.",
+    "reported": "Norbert said hauling all that lumber for the walls nearly broke his back.",
+    "reply": "Well, the barricade is holding, so the effort paid off.",
+    "sources": [
+      4
+    ]
+  },
+  {
+    "colonist": "Norbert Moses",
+    "line": "[N], I only tried to joke around with her about the facial hair.",
+    "reported": "Norbert said he only tried to joke around with her about the facial hair.",
+    "reply": "You should have known better than to try that.",
+    "sources": [
+      11
+    ]
+  },
+  {
+    "colonist": "Norbert Moses",
+    "line": "[N], getting those steel doors up took forever with all the debris falling.",
+    "reported": "Norbert said getting those steel doors up took forever with all the debris falling.",
+    "reply": "Just be glad the ship didn't come down right on top of us.",
+    "sources": [
+      1,
+      7
+    ]
+  },
+  {
+    "colonist": "Krystal Iseart",
+    "line": "[N], carrying that bolt-action rifle everywhere makes me feel somewhat safer.",
+    "reported": "Krystal said carrying that bolt-action rifle everywhere makes her feel somewhat safer.",
+    "reply": "Keep it loaded; this wilderness is completely unpredictable.",
+    "sources": [
+      3
+    ]
+  },
+  {
+    "colonist": "Krystal Iseart",
+    "line": "[N], I couldn't just leave that poor creature out there to die.",
+    "reported": "Krystal said she couldn't just leave that poor creature out there to die.",
+    "reply": "It was a risky rescue, but I'm glad you brought it inside.",
+    "sources": [
+      8,
+      10
+    ]
+  },
+  {
+    "colonist": "Krystal Iseart",
+    "line": "[N], those sirens screaming in space were the worst sound I've ever heard.",
+    "reported": "Krystal said those sirens screaming in space were the worst sound she's ever heard.",
+    "reply": "Let's just focus on staying alive on this rock now.",
+    "sources": [
+      1
+    ]
+  }
+]

@@ -1,0 +1,13 @@
+{
+  "text": "The survivors of New Arrivals labored to carve out a foothold, hauling heavy timber and breaking stubborn granite. Tensions frayed beneath the strain: Aabrael complained bitterly about the heavy lifting and openly slandered Carrie's hardiness, while Solec sought brief respites from the relentless toil with solitary walks and hunting local wildlife. \n\nThe fragile peace shattered when Carrie succumbed to a destructive psychological break. Driven by her pyromania, the volatile civil servant began wandering the fledgling settlement and randomly setting fires, threatening to consume the very walls Aabrael and Solec had struggled to build.",
+  "usage": {
+    "completion_tokens": 119,
+    "prompt_tokens": 974,
+    "total_tokens": 1093,
+    "model": "gemini-3.5-flash-lite"
+  },
+  "model": "gemini-3.5-flash-lite",
+  "mode": "narrative",
+  "key": "e1fc2de831f8ca689f1b",
+  "prompt_file": "prompts/narrative.txt"
+}

@@ -1,0 +1,15 @@
+{
+  "text": "Awakening from cryptosleep to the sound of sirens, Yoko 'Stumpy' Price, Norbert Moses, and Krystal Iseart narrowly escaped their tearing starship in drop pods. Landing on an unknown rimworld amidst falling debris, they immediately set about carving out a survival strategy. \n\nAs Norbert gathered timber and steel to fortify their nascent shelter, Stumpy delved into the earth, unearthing vital compacted machinery and striking a rich deposit of compacted steel. Meanwhile, Krystal armed herself with a bolt-action rifle and soon found herself rushing out to rescue Clover after the unfortunate animal was downed outside. Amidst the grueling labor, Norbert attempted to win Stumpy's affection with a playful jab at her facial hair, though his advance was met with a cold shoulder.",
+  "usage": {
+    "completion_tokens": 161,
+    "prompt_tokens": 1088,
+    "total_tokens": 1249,
+    "model": "gemini-3.5-flash-lite"
+  },
+  "model": "gemini-3.5-flash-lite",
+  "mode": "narrative",
+  "key": "6399309f139a7ec03aab",
+  "cast_block": null,
+  "seconds": 15.49,
+  "prompt_file": "experiments/corpus_prompts/narrative_memory.txt"
+}

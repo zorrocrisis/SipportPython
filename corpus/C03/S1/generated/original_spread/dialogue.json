@@ -1,0 +1,85 @@
+[
+  {
+    "colonist": "Yoko 'Stumpy' Price",
+    "line": "[N], that ship was tearing apart right around our ears before we even hit the pods.",
+    "reported": "Stumpy said that ship was tearing apart right around our ears before we even hit the pods.",
+    "reply": "It's a miracle any of us made it out before the whole thing blew.",
+    "sources": [
+      1
+    ]
+  },
+  {
+    "colonist": "Yoko 'Stumpy' Price",
+    "line": "[N], I finally busted into that vein of compacted steel out there.",
+    "reported": "Stumpy said she finally busted into that vein of compacted steel out there.",
+    "reply": "That metal's going to make a huge difference for our defenses.",
+    "sources": [
+      6
+    ]
+  },
+  {
+    "colonist": "Yoko 'Stumpy' Price",
+    "line": "[N], Norbert thought he could joke about my facial hair while I was working.",
+    "reported": "Stumpy said Norbert thought he could joke about her facial hair while she was working.",
+    "reply": "He really picked the wrong time to try and be charming.",
+    "sources": [
+      11
+    ]
+  },
+  {
+    "colonist": "Norbert Moses",
+    "line": "[N], I spent all morning dragging timber and steel over to build those walls.",
+    "reported": "Norbert said he spent all morning dragging timber and steel over to build those walls.",
+    "reply": "The extra fortification makes this place feel a bit safer.",
+    "sources": [
+      4,
+      7
+    ]
+  },
+  {
+    "colonist": "Norbert Moses",
+    "line": "[N], did you see Krystal run out there to save that wounded creature?",
+    "reported": "Norbert asked if I saw Krystal run out there to save that wounded creature.",
+    "reply": "She surprised all of us with how fast she moved to help it.",
+    "sources": [
+      10
+    ]
+  },
+  {
+    "colonist": "Norbert Moses",
+    "line": "[N], I just tried to lighten the mood with Stumpy, but she wouldn't even look at me.",
+    "reported": "Norbert said he just tried to lighten the mood with Stumpy, but she wouldn't even look at him.",
+    "reply": "You probably should have picked a better moment for joking around.",
+    "sources": [
+      11
+    ]
+  },
+  {
+    "colonist": "Krystal Iseart",
+    "line": "[N], I grabbed that bolt-action rifle the second we touched down on this dirt.",
+    "reported": "Krystal said she grabbed that bolt-action rifle the second they touched down on this dirt.",
+    "reply": "Having a reliable gun nearby definitely puts my mind at ease.",
+    "sources": [
+      3
+    ]
+  },
+  {
+    "colonist": "Krystal Iseart",
+    "line": "[N], that poor animal was down in the dirt until I went and brought it back.",
+    "reported": "Krystal said that poor animal was down in the dirt until she went and brought it back.",
+    "reply": "It was good of you to rescue it before the weather turned.",
+    "sources": [
+      8,
+      10
+    ]
+  },
+  {
+    "colonist": "Krystal Iseart",
+    "line": "[N], those alarms on the ship were screaming right before we launched the escape pods.",
+    "reported": "Krystal said those alarms on the ship were screaming right before they launched the escape pods.",
+    "reply": "I still get chills just thinking about the sound of that metal ripping apart.",
+    "sources": [
+      1
+    ]
+  }
+]

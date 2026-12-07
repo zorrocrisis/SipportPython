@@ -1,0 +1,13 @@
+{
+  "text": "At the New Arrivals colony, daily routine focused on survival and expansion. Norbert Moses and Yoko \"Stumpy\" Price spent the morning coordinating logistics, hauling timber for foundational walls and conserving precious steel for a reinforced door, efforts acknowledged by Krystal Iseart. Amidst the construction, Norbert kept the camp warm by refueling the fire while Stumpy secured the food supply with freshly gathered berries. Unseen beyond the perimeter, nature played out its own brutal cycle as a panther ambushed and swiftly crippled a lone monkey in the wilderness.",
+  "usage": {
+    "completion_tokens": 107,
+    "prompt_tokens": 1007,
+    "total_tokens": 1114,
+    "model": "gemini-3.5-flash-lite"
+  },
+  "model": "gemini-3.5-flash-lite",
+  "mode": "narrative",
+  "key": "64ad3156d5c95180826b",
+  "prompt_file": "prompts/narrative.txt"
+}

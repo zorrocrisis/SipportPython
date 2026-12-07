@@ -1,0 +1,14 @@
+{
+  "text": "Life at the New Arrivals colony settled into a steady rhythm of survival and labor. Yoko 'Stumpy' Price and Norbert Moses managed the hearth and fortified the perimeter, sharing the burden of hauling heavy logs to reinforce the new walls and tending to the campfire as dusk fell. Nearby, Krystal Iseart’s bond animal, Crimson, quietly sustained itself on a packaged meal. Beyond the visible camp, the unforgiving wilderness claimed its own unnoticed tolls, evidenced only by a violent struggle in the undergrowth where a panther swiftly brought down a disoriented monkey, leaving the forest floor scarred by nature’s raw indifference.",
+  "usage": {
+    "completion_tokens": 125,
+    "prompt_tokens": 973,
+    "total_tokens": 1098,
+    "model": "gemini-3.5-flash-lite"
+  },
+  "model": "gemini-3.5-flash-lite",
+  "mode": "narrative",
+  "key": "1eadb5a9ec14dd7304be",
+  "cast_block": null,
+  "prompt_file": "prompts/narrative.txt"
+}

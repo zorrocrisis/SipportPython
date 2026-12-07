@@ -1,0 +1,23 @@
+Norbert said 'Stumpy, I spent all morning dragging timber and steel over to build those walls.'[x1][V]
+
+Stumpy refueling campfire.[x1][V]
+
+Stumpy hauling packaged survival meal x3 to Food storage.[x1][V]
+
+The panther tore the rat with her left claw.[x1][NV]
+
+Scratch in the body caused the rat to die.[x1][NV]
+
+Krystal hauling wood x45 to wooden bed (building).[x1][V]
+
+Stumpy hauling.[x1][V]
+
+Norbert hauling steel x25 to steel stool (building).[x1][V]
+
+Norbert hauling steel x75 to cooler (building).[x1][V]
+
+Norbert hauling steel x15 to cooler (building).[x1][V]
+
+Norbert hauling steel x25 to wind turbine (building).[x1][NV]
+
+Norbert hauling wood x45 to wooden bed (building).[x1][V]

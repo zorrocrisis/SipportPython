@@ -1,0 +1,15 @@
+{
+  "text": "Awakening from cryptosleep to the shrieking sirens of a tearing starship, Yoko 'Stumpy' Price, Norbert Moses, and Krystal Iseart barely escaped to the escape pods before their vessel disintegrated. Crash-landing on an unknown rimworld amidst falling debris, the trio immediately set to work securing their survival. Norbert began reinforcing defenses and hauling materials as the colony struck a vein of compacted steel, and Stumpy soon began unearthing valuable machinery. Amidst the grueling labor, Norbert attempted to playfully flirt with Stumpy, only to be ignored. Meanwhile, Krystal rushed out to rescue a downed stranger named Clover, bringing the injured outsider into their fold.",
+  "usage": {
+    "completion_tokens": 138,
+    "prompt_tokens": 1213,
+    "total_tokens": 1351,
+    "model": "gemini-3.5-flash-lite"
+  },
+  "model": "gemini-3.5-flash-lite",
+  "mode": "narrative",
+  "key": "bf446c0b3faa4214248a",
+  "cast_block": "- Clover (Allison 'Clover' Thompson): person with no faction, female, downed\n",
+  "seconds": 21.39,
+  "prompt_file": "experiments/corpus_prompts/narrative_memory.txt"
+}

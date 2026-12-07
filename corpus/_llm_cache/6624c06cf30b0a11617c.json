@@ -1,0 +1,15 @@
+{
+  "text": "Life at New Arrivals settled into a steady rhythm of survival and construction. Norbert Moses hauled heavy steel to the entrance, pausing to share word of a lone cassowary grazing in the wilderness outside. While the local wildlife—including a panther hunting rats in the underbrush—went about its natural cycle unseen, the colonists labored intensely. Yoko 'Stumpy' Price tended the crackling campfire and secured survival rations in food storage, while Krystal Iseart carried timber to furnish the settlement's wooden beds. Through shared exertion, the community fortified its foothold in the untamed frontier.",
+  "usage": {
+    "completion_tokens": 118,
+    "prompt_tokens": 904,
+    "total_tokens": 1022,
+    "model": "gemini-3.5-flash-lite"
+  },
+  "model": "gemini-3.5-flash-lite",
+  "mode": "narrative",
+  "key": "6624c06cf30b0a11617c",
+  "cast_block": null,
+  "seconds": 3.53,
+  "prompt_file": "prompts/narrative.txt"
+}

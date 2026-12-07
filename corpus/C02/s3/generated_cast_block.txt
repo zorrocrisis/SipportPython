@@ -1,0 +1,5 @@
+- White (White Goose): non-hostile human visitor, from faction Ancients, male, dead
+- Kisne (Kora Kisne): non-hostile human visitor, from faction Eastern Thibo, female
+- Lawman (Henry 'Lawman' Jensen): non-hostile human visitor, from faction Eastern Thibo, male
+- pikeman: hostile mechanoid, from faction Omelax Mechhive
+

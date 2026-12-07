@@ -1,0 +1,3 @@
+Roused by a sudden crash in the dead of night, the colonists of New Arrivals quickly settled into their rugged new home. Amidst the wilderness, unseen predators hunted—a panther swiftly dispatching a rat in the brush. 
+
+While Yoko "Stumpy" Price refueled the campfire and secured survival rations, Krystal Iseart busied herself gathering wood to build beds, pausing only to lament a helpless bird left exposed to the elements. Working side by side in the harsh environment, the survivors found solace in shared hardships; Stumpy and Norbert Moses bonded over memories of lost loved ones, while deep conversations about primitivism and comforts drew the weary group closer together.

@@ -1,0 +1,102 @@
+{
+  "SD3x01": {
+    "cited": [
+      7,
+      12
+    ],
+    "sources": [
+      "NV._JOB_Timestamp_147305_Location_(108, 0, 183)_ID_J54186_Actors_Human973_FullInfo_Stumpy hauling.",
+      "V._JOB_Timestamp_167619_Location_(116, 0, 189)_ID_J64977_Actors_Human973_FullInfo_Stumpy cheering up patient Clover."
+    ]
+  },
+  "SD3x02": {
+    "cited": [
+      8
+    ],
+    "sources": [
+      "V._JOB_Timestamp_153926_Location_(121, 0, 197)_ID_J57641_Actors_Human973_FullInfo_Stumpy hauling berries x20 to Food storage."
+    ]
+  },
+  "SD3x03": {
+    "cited": [
+      2
+    ],
+    "sources": [
+      "NV._CL_Timestamp_136175_Location_(108, 0, 50)_ID_B3_Actors_Panther47079, Monkey47101_FullInfo_Battle: the panther vs. the monkey"
+    ]
+  },
+  "SD3x04": {
+    "cited": [
+      6
+    ],
+    "sources": [
+      "V._JOB_Timestamp_146797_Location_(130, 0, 189)_ID_J53649_Actors_Human976_FullInfo_Norbert refueling campfire."
+    ]
+  },
+  "SD3x05": {
+    "cited": [
+      11
+    ],
+    "sources": [
+      "NV._ARC_Timestamp_165000_Location_(219, 0, 2)_ID_L2_Actors_Human66433_FullInfo_A veterinarian from Verevebium is visiting the colony. He is named Horaxius 'Wolf' Octavian. He seems to have a few items to trade."
+    ]
+  },
+  "SD3x06": {
+    "cited": [
+      2,
+      5
+    ],
+    "sources": [
+      "NV._CL_Timestamp_136175_Location_(108, 0, 50)_ID_B3_Actors_Panther47079, Monkey47101_FullInfo_Battle: the panther vs. the monkey",
+      "NV._HP_Timestamp_138486_Location_(108, 0, 51)_ID_H203_Actors_Monkey47101_FullInfo_A(n) monkey was afflicted with (a) Bitten off (right pinky)"
+    ]
+  },
+  "SD3x07": {
+    "cited": [
+      10
+    ],
+    "sources": [
+      "V._JOB_Timestamp_158733_Location_(111, 0, 182)_ID_J60478_Actors_Human979_FullInfo_Krystal wearing plasteel flak helmet (normal 95%)."
+    ]
+  },
+  "SD3x08": {
+    "cited": [
+      9
+    ],
+    "sources": [
+      "V._JOB_Timestamp_156353_Location_(125, 0, 196)_ID_J59055_Actors_YorkshireTerrier10056_FullInfo_Crimson consuming packaged survival meal."
+    ]
+  },
+  "SD3x09": {
+    "cited": [
+      11
+    ],
+    "sources": [
+      "NV._ARC_Timestamp_165000_Location_(219, 0, 2)_ID_L2_Actors_Human66433_FullInfo_A veterinarian from Verevebium is visiting the colony. He is named Horaxius 'Wolf' Octavian. He seems to have a few items to trade."
+    ]
+  },
+  "SD3x10": {
+    "cited": [
+      12
+    ],
+    "sources": [
+      "V._JOB_Timestamp_167619_Location_(116, 0, 189)_ID_J64977_Actors_Human973_FullInfo_Stumpy cheering up patient Clover."
+    ]
+  },
+  "SD3x11": {
+    "cited": [
+      2
+    ],
+    "sources": [
+      "NV._CL_Timestamp_136175_Location_(108, 0, 50)_ID_B3_Actors_Panther47079, Monkey47101_FullInfo_Battle: the panther vs. the monkey"
+    ]
+  },
+  "SD3x12": {
+    "cited": [
+      6
+    ],
+    "sources": [
+      "V._JOB_Timestamp_146797_Location_(130, 0, 189)_ID_J53649_Actors_Human976_FullInfo_Norbert refueling campfire."
+    ]
+  }
+}

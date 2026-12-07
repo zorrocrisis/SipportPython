@@ -1,0 +1,77 @@
+{
+  "SD3x01": {
+    "cited": [
+      1
+    ],
+    "sources": [
+      "V._JOB_Timestamp_88496_Location_(108, 0, 183)_ID_J31671_Actors_Human973_FullInfo_Stumpy hauling."
+    ]
+  },
+  "SD3x02": {
+    "cited": [
+      12
+    ],
+    "sources": [
+      "V._JOB_Timestamp_153926_Location_(121, 0, 197)_ID_J57641_Actors_Human973_FullInfo_Stumpy hauling berries x20 to Food storage."
+    ]
+  },
+  "SD3x03": {
+    "cited": [
+      2
+    ],
+    "sources": [
+      "NV._JOB_Timestamp_22626_Location_(116, 0, 188)_ID_J2912_Actors_Human976_FullInfo_Norbert hauling wood x5 to wooden wall (building).",
+      "NV._JOB_Timestamp_33409_Location_(125, 0, 193)_ID_J10160_Actors_Human976_FullInfo_Norbert hauling steel x25 to steel door (building)."
+    ]
+  },
+  "SD3x04": {
+    "cited": [
+      2
+    ],
+    "sources": [
+      "NV._JOB_Timestamp_22626_Location_(116, 0, 188)_ID_J2912_Actors_Human976_FullInfo_Norbert hauling wood x5 to wooden wall (building).",
+      "NV._JOB_Timestamp_33409_Location_(125, 0, 193)_ID_J10160_Actors_Human976_FullInfo_Norbert hauling steel x25 to steel door (building)."
+    ]
+  },
+  "SD3x05": {
+    "cited": [
+      10
+    ],
+    "sources": [
+      "V._JOB_Timestamp_148025_Location_(120, 0, 197)_ID_J54531_Actors_Human976_FullInfo_Norbert hauling wood x25 to wooden door (building)."
+    ]
+  },
+  "SD3x06": {
+    "cited": [
+      8
+    ],
+    "sources": [
+      "V._JOB_Timestamp_146797_Location_(130, 0, 189)_ID_J53649_Actors_Human976_FullInfo_Norbert refueling campfire."
+    ]
+  },
+  "SD3x07": {
+    "cited": [
+      3
+    ],
+    "sources": [
+      "V._JOB_Timestamp_84377_Location_(124, 0, 187)_ID_J29220_Actors_Human979_FullInfo_Krystal hauling wood x45 to wooden bed (building).",
+      "V._JOB_Timestamp_107536_Location_(116, 0, 188)_ID_J42996_Actors_Human976_FullInfo_Norbert hauling wood x45 to wooden bed (building)."
+    ]
+  },
+  "SD3x08": {
+    "cited": [
+      4
+    ],
+    "sources": [
+      "NV._CL_Timestamp_136175_Location_(108, 0, 50)_ID_B3_Actors_Panther47079, Monkey47101_FullInfo_Battle: the panther vs. the monkey"
+    ]
+  },
+  "SD3x09": {
+    "cited": [
+      11
+    ],
+    "sources": [
+      "V._JOB_Timestamp_150100_Location_(118, 0, 199)_ID_J55873_Actors_Human976_FullInfo_Norbert hauling wood to wall torch lamp (building)."
+    ]
+  }
+}

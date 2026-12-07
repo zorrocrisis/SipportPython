@@ -1,0 +1,14 @@
+{
+  "text": "Life at the New Arrivals colony settled into a steady rhythm of survival and labor. As the campfire crackled, tended by Norbert Moses, Yoko \"Stumpy\" Price remarked on the progress of their defenses, noting the completion of the outer perimeter walls. While hauling materials through the brush, Stumpy caught an ominous snap in the distance—foreshadowing a violent unseen struggle in the wilderness where a panther ambushed and brutally mauled a lone monkey. Unaware of the bloodshed unfolding just beyond the treeline, the colonists focused on mundane tasks: Stumpy hauled harvested berries to food storage, Norbert secured the wooden doors with freshly gathered timber, and Crimson sustained itself on a survival meal.",
+  "usage": {
+    "completion_tokens": 139,
+    "prompt_tokens": 972,
+    "total_tokens": 1111,
+    "model": "gemini-3.5-flash-lite"
+  },
+  "model": "gemini-3.5-flash-lite",
+  "mode": "narrative",
+  "key": "14a100a581ca46e79def",
+  "cast_block": null,
+  "prompt_file": "prompts/narrative.txt"
+}

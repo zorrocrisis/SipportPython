@@ -1,0 +1,90 @@
+[
+  {
+    "colonist": "Carrie 'Tackles' Patterson",
+    "line": "[N], my flak pants kept me safe while I sorted out all that salvage.",
+    "reported": "Tackles said Her flak pants kept her safe while she sorted out all that salvage.",
+    "reply": "At least someone managed to stay protected out there.",
+    "sources": [
+      7
+    ]
+  },
+  {
+    "colonist": "Carrie 'Tackles' Patterson",
+    "line": "[N], I handled the salvage work while the men complained about hauling logs.",
+    "reported": "Tackles said She handled the salvage work while the men complained about hauling logs.",
+    "reply": "Not all of us were complaining, some of us were just working.",
+    "sources": [
+      1,
+      2
+    ]
+  },
+  {
+    "colonist": "Carrie 'Tackles' Patterson",
+    "line": "[N], that machinery we uncovered in the ground might actually be useful.",
+    "reported": "Tackles said That machinery they uncovered in the ground might actually be useful.",
+    "reply": "It better be, after all the trouble it took to dig.",
+    "sources": [
+      10
+    ]
+  },
+  {
+    "colonist": "Andrzej 'Aabrael' Zadlo",
+    "line": "[N], carrying all that heavy timber for the walls completely ruined my back.",
+    "reported": "Andrzej said Carrying all that heavy timber for the walls completely ruined his back.",
+    "reply": "You should have let someone else handle the heavy lifting.",
+    "sources": [
+      2,
+      9
+    ]
+  },
+  {
+    "colonist": "Andrzej 'Aabrael' Zadlo",
+    "line": "[N], I spent hours hauling wood just to get our perimeter set up.",
+    "reported": "Andrzej said He spent hours hauling wood just to get their perimeter set up.",
+    "reply": "We all had to put in the hours to get those walls built.",
+    "sources": [
+      4,
+      9,
+      11
+    ]
+  },
+  {
+    "colonist": "Andrzej 'Aabrael' Zadlo",
+    "line": "[N], Solec actually managed to drop that raccoon with a single rifle shot.",
+    "reported": "Andrzej said Solec actually managed to drop that raccoon with a single rifle shot.",
+    "reply": "It was an easy enough target once it wandered too close.",
+    "sources": [
+      5,
+      6
+    ]
+  },
+  {
+    "colonist": "Soleceon 'Solec' Cross",
+    "line": "[N], hacking away at that stubborn granite was taking forever.",
+    "reported": "Solec said Hacking away at that stubborn granite was taking forever.",
+    "reply": "I told you that stone was going to be a nightmare to break.",
+    "sources": [
+      3,
+      8
+    ]
+  },
+  {
+    "colonist": "Soleceon 'Solec' Cross",
+    "line": "[N], I put a clean bullet right into that nuisance of a raccoon.",
+    "reported": "Solec said He put a clean bullet right into that nuisance of a raccoon.",
+    "reply": "Glad you didn't waste any ammo on it.",
+    "sources": [
+      5,
+      6
+    ]
+  },
+  {
+    "colonist": "Soleceon 'Solec' Cross",
+    "line": "[N], we finally hit a vein of compacted machinery beneath the dirt.",
+    "reported": "Solec said They finally hit a vein of compacted machinery beneath the dirt.",
+    "reply": "That's the best news we've had all day.",
+    "sources": [
+      10
+    ]
+  }
+]

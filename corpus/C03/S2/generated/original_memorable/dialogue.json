@@ -1,0 +1,90 @@
+[
+  {
+    "colonist": "Yoko 'Stumpy' Price",
+    "line": "[N], I keep that rifle ready because the wilderness out here isn't forgiving.",
+    "reported": "Stumpy said she keeps that rifle ready because the wilderness out here isn't forgiving.",
+    "reply": "True, especially after watching that terrible shot earlier.",
+    "sources": [
+      2,
+      10
+    ]
+  },
+  {
+    "colonist": "Yoko 'Stumpy' Price",
+    "line": "[N], I spent all evening hauling rations and making sure the campfire stayed lit.",
+    "reported": "Stumpy said she spent all evening hauling rations and making sure the campfire stayed lit.",
+    "reply": "We appreciate the hard work keeping us fed and warm.",
+    "sources": [
+      3,
+      4
+    ]
+  },
+  {
+    "colonist": "Yoko 'Stumpy' Price",
+    "line": "[N], seeing you walk around with that bolt-action makes me feel much safer.",
+    "reported": "Stumpy said seeing you walk around with that bolt-action makes her feel much safer.",
+    "reply": "Well, it didn't help much when I missed that little rodent.",
+    "sources": [
+      2,
+      10
+    ]
+  },
+  {
+    "colonist": "Norbert Moses",
+    "line": "[N], I shouldn't have joked about her facial hair like that, it was stupid.",
+    "reported": "Norbert said he shouldn't have joked about her facial hair like that, it was stupid.",
+    "reply": "At least you apologized and smoothed things over.",
+    "sources": [
+      1
+    ]
+  },
+  {
+    "colonist": "Norbert Moses",
+    "line": "[N], we had a nice chat about comfortable furniture and evening gowns.",
+    "reported": "Norbert said they had a nice chat about comfortable furniture and evening gowns.",
+    "reply": "It's nice to have a bit of normalcy out here.",
+    "sources": [
+      11,
+      12
+    ]
+  },
+  {
+    "colonist": "Norbert Moses",
+    "line": "[N], I apologized to Krystal after that clumsy remark about her face.",
+    "reported": "Norbert said he apologized to Krystal after that clumsy remark about her face.",
+    "reply": "Forget about it, we all put our foot in our mouths sometimes.",
+    "sources": [
+      1
+    ]
+  },
+  {
+    "colonist": "Krystal Iseart",
+    "line": "[N], my shot at that darting guinea pig flew right over its head.",
+    "reported": "Krystal said her shot at that darting guinea pig flew right over its head.",
+    "reply": "Small targets are harder to hit than you'd think.",
+    "sources": [
+      8,
+      10
+    ]
+  },
+  {
+    "colonist": "Krystal Iseart",
+    "line": "[N], Norbert and I sat around talking about gowns and furniture last night.",
+    "reported": "Krystal said Norbert and she sat around talking about gowns and furniture last night.",
+    "reply": "It's good to relax like that after a tense day.",
+    "sources": [
+      11,
+      12
+    ]
+  },
+  {
+    "colonist": "Krystal Iseart",
+    "line": "[N], Stumpy hauling rations and carrying that rifle just puts my mind at ease.",
+    "reported": "Krystal said Stumpy hauling rations and carrying that rifle just puts her mind at ease.",
+    "reply": "She's always looking out for everyone's survival.",
+    "sources": [
+      2,
+      4
+    ]
+  }
+]

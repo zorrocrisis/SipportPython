@@ -1,0 +1,14 @@
+{
+  "text": "Awakened by a distant crash, the pioneers of New Arrivals wasted no time establishing their foothold. Stumpy secured a steady supply of steel veins within the rock and tended the campfire, while Krystal gathered timber to construct crude bedding and hunted small game to feed the settlement. Amidst the grueling work, bonds deepened: Krystal expressed deep sympathy for a neglected bird left to the elements, and Stumpy found solace with Norbert, sharing a quiet, grieving moment over dead loved ones. Later, Stumpy and Krystal bonded over long discussions of primitivism. Unseen in the surrounding wilderness, nature took its course as a bonded panther hunted and killed a rat.",
+  "usage": {
+    "completion_tokens": 133,
+    "prompt_tokens": 918,
+    "total_tokens": 1051,
+    "model": "gemini-3.5-flash-lite"
+  },
+  "model": "gemini-3.5-flash-lite",
+  "mode": "narrative",
+  "key": "67857ca620572aca625e",
+  "cast_block": null,
+  "prompt_file": "prompts/narrative.txt"
+}

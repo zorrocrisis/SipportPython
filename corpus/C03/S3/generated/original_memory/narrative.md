@@ -1,0 +1,3 @@
+Out in the untamed wilderness beyond the settlement, a panther ambushed a disoriented monkey, felling the creature with a single, brutal scratch. Meanwhile, life at New Arrivals maintained its steady rhythm. Remembering how keeping the campfire burning helped drown out the silence, Norbert diligently refueled the flames and hauled wood to finish the wall torch lamps. 
+
+As Norbert discussed culinary ideas regarding pumpkins with Krystal—who had spent previous days laboring over the colonists' beds—Stumpy secured the food supply by storing freshly gathered berries. Norbert also delivered steel to the blueprint site for a simple research bench, slowly expanding the colony's capabilities.

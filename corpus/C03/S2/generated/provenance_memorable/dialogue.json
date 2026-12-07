@@ -1,0 +1,86 @@
+[
+  {
+    "colonist": "Yoko 'Stumpy' Price",
+    "line": "[N], Norbert wouldn't stop complaining about his back after hauling those heavy logs.",
+    "reported": "Stumpy said Norbert wouldn't stop complaining about his back after hauling those heavy logs.",
+    "reply": "He always finds something to moan about when the lifting gets heavy.",
+    "sources": [
+      1
+    ]
+  },
+  {
+    "colonist": "Yoko 'Stumpy' Price",
+    "line": "[N], installing those steel doors was a nightmare with all that falling debris around us.",
+    "reported": "Stumpy said installing those steel doors was a nightmare with all that falling debris around us.",
+    "reply": "At least they're finally holding up against the elements now.",
+    "sources": [
+      2
+    ]
+  },
+  {
+    "colonist": "Yoko 'Stumpy' Price",
+    "line": "[N], I spent all day securing our food stores and keeping the campfire going.",
+    "reported": "Stumpy said she spent all day securing our food stores and keeping the campfire going.",
+    "reply": "We appreciate the hot meals after working in the cold.",
+    "sources": [
+      3,
+      4
+    ]
+  },
+  {
+    "colonist": "Norbert Moses",
+    "line": "[N], hauling all that lumber for the walls damn near broke my back.",
+    "reported": "Norbert said hauling all that lumber for the walls damn near broke his back.",
+    "reply": "You should take a break before you hurt yourself worse.",
+    "sources": [
+      1
+    ]
+  },
+  {
+    "colonist": "Norbert Moses",
+    "line": "[N], getting those heavy steel doors up took forever with all the debris falling.",
+    "reported": "Norbert said getting those heavy steel doors up took forever with all the debris falling.",
+    "reply": "The mess was terrible, but the entrance looks secure now.",
+    "sources": [
+      2
+    ]
+  },
+  {
+    "colonist": "Norbert Moses",
+    "line": "[N], I spent hours moving steel just to finish up the cooling units.",
+    "reported": "Norbert said he spent hours moving steel just to finish up the cooling units.",
+    "reply": "That hard work keeps our supplies from spoiling.",
+    "sources": [
+      10,
+      11
+    ]
+  },
+  {
+    "colonist": "Krystal Iseart",
+    "line": "[N], my old bones were aching while I hauled wood for the new beds.",
+    "reported": "Krystal said her old bones were aching while she hauled wood for the new beds.",
+    "reply": "You shouldn't be lifting heavy timber at your age.",
+    "sources": [
+      7
+    ]
+  },
+  {
+    "colonist": "Krystal Iseart",
+    "line": "[N], Norbert kept whining about his back while we were building.",
+    "reported": "Krystal said Norbert kept whining about his back while they were building.",
+    "reply": "Everyone complains when the workload gets this heavy.",
+    "sources": [
+      1
+    ]
+  },
+  {
+    "colonist": "Krystal Iseart",
+    "line": "[N], hauling all that lumber was tough work for everyone.",
+    "reported": "Krystal said hauling all that lumber was tough work for everyone.",
+    "reply": "It's the only way we'll get this place built.",
+    "sources": [
+      7,
+      12
+    ]
+  }
+]

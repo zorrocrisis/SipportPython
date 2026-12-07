@@ -1,0 +1,15 @@
+{
+  "text": "[\n  {\"colonist\": \"Yoko 'Stumpy' Price\", \"line\": \"[N], that fire kept us warm through the dark.\", \"reported\": \"Stumpy said that fire kept us warm through the dark.\", \"reply\": \"It makes the night feel a bit shorter.\", \"sources\": [1]},\n  {\"colonist\": \"Yoko 'Stumpy' Price\", \"line\": \"[N], talking with Norbert about what we lost made me feel a bit lighter.\", \"reported\": \"Stumpy said talking with Norbert about what we lost made her feel a bit lighter.\", \"reply\": \"It helps to share the weight of those memories.\", \"sources\": [7]},\n  {\"colonist\": \"Yoko 'Stumpy' Price\", \"line\": \"[N], we stored those meals safely away in the shelter.\", \"reported\": \"Stumpy said they stored those meals safely away in the shelter.\", \"reply\": \"Good, we need to keep our rations secure.\", \"sources\": [2]},\n  {\"colonist\": \"Norbert Moses\", \"line\": \"[N], something out in the brush got another rat last night.\", \"reported\": \"Norbert said something out in the brush got another rat last night.\", \"reply\": \"I heard the noise too; we should stay alert.\", \"sources\": [3]},\n  {\"colonist\": \"Norbert Moses\", \"line\": \"[N], I hope we can manage to keep our food safe from the local wildlife.\", \"reported\": \"Norbert said he hoped they could manage to keep their food safe from the local wildlife.\", \"reply\": \"We just need to finish building the proper storage.\", \"sources\": [3]},\n  {\"colonist\": \"Norbert Moses\", \"line\": \"[N], I spent some time hauling supplies to keep things running.\", \"reported\": \"Norbert said he spent some time hauling supplies to keep things running.\", \"reply\": \"Every bit of work helps us survive out here.\", \"sources\": [8]},\n  {\"colonist\": \"Krystal Iseart\", \"line\": \"[N], my shot hit the stone instead of the guinea pig again.\", \"reported\": \"Krystal said her shot hit the stone instead of the guinea pig again.\", \"reply\": \"Your aim will improve with practice.\", \"sources\": [6]},\n  {\"colonist\": \"Krystal Iseart\", \"line\": \"[N], carrying all that wood for the beds nearly exhausted me.\", \"reported\": \"Krystal said carrying all that wood for the beds nearly exhausted her.\", \"reply\": \"At least we will finally have a decent place to sleep.\", \"sources\": [5]},\n  {\"colonist\": \"Krystal Iseart\", \"line\": \"[N], talking with Stumpy about how primitive we live gave me a lot to think about.\", \"reported\": \"Krystal said talking with Stumpy about how primitive they live gave her a lot to think about.\", \"reply\": \"We are surviving, and that is what matters right now.\", \"sources\": [9]}\n]",
+  "usage": {
+    "completion_tokens": 638,
+    "prompt_tokens": 1868,
+    "total_tokens": 2506,
+    "model": "gemini-3.5-flash-lite"
+  },
+  "model": "gemini-3.5-flash-lite",
+  "mode": "dialogue_from_narrative",
+  "key": "1263614221f9ace34df7",
+  "cast_block": null,
+  "seconds": 19.9,
+  "prompt_file": "experiments/corpus_prompts/dialogue_from_narrative_sources_memory.txt"
+}

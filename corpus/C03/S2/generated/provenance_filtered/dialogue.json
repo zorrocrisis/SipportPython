@@ -1,0 +1,84 @@
+[
+  {
+    "line": "[N], I got the rations stored away before the heat ruined them.",
+    "reported": "Stumpy said she got the rations stored away before the heat ruined them.",
+    "reply": "Good, we need to keep our food safe from the damp.",
+    "sources": [
+      5
+    ],
+    "colonist": "Yoko 'Stumpy' Price"
+  },
+  {
+    "line": "[N], the campfire's burning steady now so we can cook the evening meat.",
+    "reported": "Stumpy said the campfire's burning steady now so we can cook the evening meat.",
+    "reply": "I'll grab some wood for it once I finish hauling these logs.",
+    "sources": [
+      4
+    ],
+    "colonist": "Yoko 'Stumpy' Price"
+  },
+  {
+    "line": "[N], I spent all morning running back and forth hauling supplies for the storage.",
+    "reported": "Stumpy said she spent all morning running back and forth hauling supplies for the storage.",
+    "reply": "At least we have a proper place to keep things cold now.",
+    "sources": [
+      5,
+      9
+    ],
+    "colonist": "Yoko 'Stumpy' Price"
+  },
+  {
+    "line": "[N], those logs were heavy, but the new wall looks sturdy enough.",
+    "reported": "Norbert said those logs were heavy, but the new wall looks sturdy enough.",
+    "reply": "You did good work out there in the dirt.",
+    "sources": [
+      1
+    ],
+    "colonist": "Norbert Moses"
+  },
+  {
+    "line": "[N], I dumped seventy-five units of steel into the cooler build site.",
+    "reported": "Norbert said he dumped seventy-five units of steel into the cooler build site.",
+    "reply": "We'll need every bit of that for the heavy doors.",
+    "sources": [
+      10
+    ],
+    "colonist": "Norbert Moses"
+  },
+  {
+    "line": "[N], hauling all that steel left my arms aching.",
+    "reported": "Norbert said hauling all that steel left his arms aching.",
+    "reply": "Sit down for a minute, you've earned a break.",
+    "sources": [
+      10
+    ],
+    "colonist": "Norbert Moses"
+  },
+  {
+    "line": "[N], that poor bird was left outside to face the elements alone.",
+    "reported": "Krystal said that poor bird was left outside to face the elements alone.",
+    "reply": "There's bigger things to worry about than a wild animal.",
+    "sources": [
+      3
+    ],
+    "colonist": "Krystal Iseart"
+  },
+  {
+    "line": "[N], I finally finished hauling the wood over for the new beds.",
+    "reported": "Krystal said she finally finished hauling the wood over for the new beds.",
+    "reply": "Thank goodness, my back was killing me on the floor.",
+    "sources": [
+      8
+    ],
+    "colonist": "Krystal Iseart"
+  },
+  {
+    "line": "[N], these flak pants fit a bit tight, but they'll keep me safe.",
+    "reported": "Krystal said those flak pants fit a bit tight, but they'll keep her safe.",
+    "reply": "Better tight than catching a stray bullet out here.",
+    "sources": [
+      11
+    ],
+    "colonist": "Krystal Iseart"
+  }
+]
