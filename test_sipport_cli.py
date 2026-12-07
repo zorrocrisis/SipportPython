@@ -376,6 +376,7 @@ class TestRunGenerateFromNarrative:
             characters_bios_log=test_files["bios"],
             generation_mode="narrative",  # deliberately NOT dialogue_from_narrative
             cast_block_path="cast_block.txt",
+            final_log_pool=None,   # the older call: no final_pool.json, so no source logs
         )
 
         with patch.object(sipport, "run_generate_headless") as mock_generate:
@@ -386,6 +387,7 @@ class TestRunGenerateFromNarrative:
             supporting_content="The colony endured a long winter.",
             generation_mode="dialogue_from_narrative",
             cast_block_path="cast_block.txt",
+            pool=None,
         )
 
 

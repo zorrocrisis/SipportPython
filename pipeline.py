@@ -133,7 +133,8 @@ def run_preprocessing(full_log=None, seed=42):
         "view_data": view_data
     }
 
-def run_preprocessing_reference_channel(full_log=None, reference_log_path=None, seed=42, provenance_path=None):
+def run_preprocessing_reference_channel(full_log=None, reference_log_path=None, seed=42, provenance_path=None,
+                                        candidate_threshold=None):
     """
     Load + deduplicate the logs, compute the full NCD distance matrix,
     and build the ONE canonical hierarchical-clustering tree. This is
@@ -214,6 +215,17 @@ def run_preprocessing_reference_channel(full_log=None, reference_log_path=None, 
             distance_matrix, unique_logs, [r_short_to_full[r] for r in r_unique_logs],
             load_provenance(provenance_path))
 
+    # Filtered candidates: only the anomaly channel's cluster representatives may be paired
+    candidates = None
+    if candidate_threshold is not None:
+        candidates = cluster_representatives(full_log, candidate_threshold, seed=seed)
+        if list(candidates["unique_logs"]) != list(unique_logs):
+            raise RuntimeError("the anomaly channel's unique logs differ from the reference channel's")
+        keep = set(candidates["representatives"])
+        distance_matrix = distance_matrix.copy()
+        for i, log in enumerate(unique_logs):
+            if log not in keep:
+                distance_matrix[i, :] = float("inf")
 
     return {
         "full_log": full_log,
@@ -237,7 +249,22 @@ def run_preprocessing_reference_channel(full_log=None, reference_log_path=None, 
         "r_log_to_temporal_index": r_log_to_temporal_index,
         "provenance_path": provenance_path,
         "reference_lines_with_sources": lines_with_sources,
+        "candidate_threshold": candidate_threshold,
+        "candidate_count": len(candidates["representatives"]) if candidates else len(unique_logs),
     }
+
+
+def cluster_representatives(full_log, threshold, seed=42):
+    """
+    The anomaly channel's cluster representatives at an NCD threshold: run_preprocessing's tree cut at
+    `threshold`, each cluster standing as the log the anomaly channel itself shows for it
+    (tree_utils.build_zoomed_view, same seed). Returns {"unique_logs", "representatives"}.
+    Same rule as the corpus's "filtered" CC candidates (experiments/common/context.py).
+    """
+    state = run_preprocessing(full_log, seed=seed)
+    view = build_zoomed_view(state["root_0"], state["unique_logs"], state["counts"], state["distance_matrix"],
+                             threshold=threshold, log_dict=state["log_dict"], seed=seed)
+    return {"unique_logs": state["unique_logs"], "representatives": list(view["unique_logs_after_filtering"])}
 
 
 def log_id(full_line):
@@ -248,13 +275,32 @@ def log_id(full_line):
 
 def load_provenance(path):
     """
-    A provenance file: JSON {dialogue line _ID_: [full source log lines]}, the event logs each
-    spoken dialogue line was written from (written by the C# mod when a line is spoken).
+    A provenance file: the event logs each spoken dialogue line was written from, as
+      - JSON Lines, one {"id": "<dialogue line _ID_>", "sources": [full source log lines]} per line
+        (what the C# mod appends when a line is spoken; a later line for the same id wins), or
+      - one JSON object {"<dialogue line _ID_>": [full source log lines]}.
     """
     import json
     with open(path, "r", encoding="utf-8") as f:
-        data = json.load(f)
-    return {str(k): [s for s in v if isinstance(s, str) and s.strip()] for k, v in data.items()}
+        text = f.read()
+    try:
+        data = json.loads(text)
+    except json.JSONDecodeError:
+        data = None
+    if not isinstance(data, dict) or "id" in data:
+        data = {}
+        for row in text.splitlines():
+            row = row.strip()
+            if not row:
+                continue
+            try:
+                item = json.loads(row)
+            except json.JSONDecodeError:
+                continue
+            if isinstance(item, dict) and item.get("id") and isinstance(item.get("sources"), list):
+                data[str(item["id"])] = item["sources"]
+    return {str(k): [s for s in v if isinstance(s, str) and s.strip()]
+            for k, v in data.items() if isinstance(v, list)}
 
 
 def provenance_distance(own_matrix, unique_logs, reference_full_lines, sources_by_id):

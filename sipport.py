@@ -138,7 +138,10 @@ def parse_args():
  
     # 'generate' and 'generate_from_story'-mode only.
     parser.add_argument("--final-log-pool", dest="final_log_pool", default=None,
-                         help="[generate mode] Path to a plain text file, one formatted log line per line ")
+                         help="[generate modes] The final log pool: final_pool.json (events + memory, see pool_input.py) "
+                              "or the older plain text file, one formatted log line per line. With a final_pool.json, "
+                              "generate_from_narrative also numbers the pool as the dialogue's source logs and maps "
+                              "the numbers each line cites back to full log lines.")
     parser.add_argument("--generation-mode", dest="generation_mode", choices=["narrative", "dialogue", "dialogue_from_narrative"], default="narrative",
                          help="[generate mode] Which prompt to use (see story_llm.PROMPTS).")
     parser.add_argument("--cast-block-path", dest="cast_block_path", default=None,
@@ -154,6 +157,10 @@ def parse_args():
     parser.add_argument("--provenance-path", dest="provenance_path", default=None,
                         help="[reference_sifting_channel mode] Optional JSON file {dialogue line _ID_: [source log lines]}; "
                              "lines listed there are scored through their source logs instead of their own text")
+    parser.add_argument("--candidate-threshold", dest="candidate_threshold", type=float, default=None,
+                        help="[reference_sifting_channel mode] Optional NCD threshold: only the anomaly channel's cluster "
+                             "representatives at this threshold may be paired (the corpus's 'filtered' candidates; 0.5 there). "
+                             "Without it every event is a candidate")
     parser.add_argument("--target-reference-channel-count", dest="target_reference_channel_count", type=int, default=None,
                         help="[reference_sifting_channel mode] number of intended reference-event pairs")
     
@@ -330,6 +337,7 @@ def run_select_headless(args):
     write_to_file(args.full_log, json.dumps(result, ensure_ascii=False), "select_logs")
 
 def run_generate_from_logs(args):
+    from pool_input import is_pool_file, load_pool, narrative_input
     from story_llm import load_final_log_pool
 
     if not args.final_log_pool:
@@ -350,9 +358,10 @@ def run_generate_from_logs(args):
         })
         return
 
-    logs = load_final_log_pool(args.final_log_pool)
-
-    log_descriptions = "\n\n".join(logs)
+    if is_pool_file(args.final_log_pool):
+        log_descriptions = narrative_input(load_pool(args.final_log_pool))
+    else:
+        log_descriptions = "\n\n".join(load_final_log_pool(args.final_log_pool))
 
     run_generate_headless(
         bios_path=args.characters_bios_log,
@@ -362,6 +371,7 @@ def run_generate_from_logs(args):
     )
 
 def run_generate_from_narrative(args):
+    from pool_input import dialogue_input, is_pool_file, load_pool
 
     if not args.input_narrative_path:
         result = {"story": None, "mode": args.generation_mode, "usage": None,
@@ -384,11 +394,18 @@ def run_generate_from_narrative(args):
     with open(args.input_narrative_path, "r", encoding="utf-8", errors="ignore") as f:
         input_narrative = f.read()
 
+    # With the final pool, the dialogue sees it numbered as source logs (and the memory section)
+    pool = None
+    if is_pool_file(args.final_log_pool):
+        pool = load_pool(args.final_log_pool)
+        input_narrative = dialogue_input(input_narrative, pool)
+
     run_generate_headless(
         bios_path=args.characters_bios_log,
         supporting_content=input_narrative,
         generation_mode="dialogue_from_narrative",
-        cast_block_path=args.cast_block_path
+        cast_block_path=args.cast_block_path,
+        pool=pool,
     )
 
 def run_generate_headless(
@@ -397,6 +414,7 @@ def run_generate_headless(
     supporting_content,
     generation_mode,
     cast_block_path=None,
+    pool=None,
     ):
 
     """
@@ -445,7 +463,7 @@ def run_generate_headless(
                         return_usage=True)
         result = {"story": story, "mode": generation_mode, "usage": usage, "error": None}
         if generation_mode == "dialogue_from_narrative":
-            result["story"], result["dialogue_problems"] = clean_dialogue_reply(story, characters_bios)
+            result["story"], result["dialogue_problems"] = clean_dialogue_reply(story, characters_bios, pool)
     except Exception as e:
         # Mirror dashboard.py's generate_story(): never let an LLM/network
         # failure crash the process -- report it as data instead, same as
@@ -478,11 +496,14 @@ def run_generate_headless(
         "model": usage.get("model") if usage else None,
     })
 
-def clean_dialogue_reply(story, characters_bios):
+def clean_dialogue_reply(story, characters_bios, pool=None):
     """
     The dialogue reply as a clean JSON array (see dialogue_json.py), plus the repairs made and any
     colonist without the asked number of lines. If no array can be read at all, the reply is
     passed on unchanged and the reason is reported, so the C# side fails the way it did before.
+
+    With the final pool (see pool_input.py), each entry's cited numbers move to "cited" and
+    "sources" becomes the full log lines they stand for.
     """
     from dialogue_json import line_count_problems, parse_dialogue
     from story_llm import LINES_PER_COLONIST, colonist_names
@@ -491,6 +512,15 @@ def clean_dialogue_reply(story, characters_bios):
         entries, problems = parse_dialogue(story)
     except ValueError as e:
         return story, [f"dialogue reply not readable, passed on unchanged: {e}"]
+    if pool is not None:
+        from pool_input import resolve_sources
+        for k, e in enumerate(entries):
+            e["cited"] = e["sources"]
+            e["sources"], bad = resolve_sources(e["cited"], pool)
+            if bad:
+                problems.append(f"entry {k + 1}: source numbers out of range {bad}, ignored")
+            if not e["sources"]:
+                problems.append(f"entry {k + 1}: no valid sources cited")
     problems += line_count_problems(entries, colonist_names(characters_bios), LINES_PER_COLONIST)
     return json.dumps(entries, ensure_ascii=False, indent=2), problems
 
@@ -537,7 +567,8 @@ def run_reference_sifting_channel(args):
         t0 = time.perf_counter()
         pipeline_state = pipeline.run_preprocessing_reference_channel(
             args.full_log, reference_log_path=args.reference_log_path, seed=args.seed,
-            provenance_path=getattr(args, "provenance_path", None))
+            provenance_path=getattr(args, "provenance_path", None),
+            candidate_threshold=getattr(args, "candidate_threshold", None))
         preprocessing_duration = time.perf_counter() - t0
 
         t1 = time.perf_counter()
@@ -568,6 +599,8 @@ def run_reference_sifting_channel(args):
             "target_reference_channel_count": args.target_reference_channel_count,
             "provenance_path": getattr(args, "provenance_path", None),
             "reference_lines_with_sources": pipeline_state["reference_lines_with_sources"] if pipeline_state else None,
+            "candidate_threshold": getattr(args, "candidate_threshold", None),
+            "candidate_count": pipeline_state["candidate_count"] if pipeline_state else None,
             "selected_pairs": selection["selected_pairs"]
         })
 

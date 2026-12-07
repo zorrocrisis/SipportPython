@@ -213,9 +213,12 @@ def select_final_dialogue_channel_pool(pipeline_state, target_number_of_pairs=2)
     # Flatten the matrix and get the indices of the X lowest NCD scores
     flat_indices = np.argsort(distance_matrix, axis=None)[:target_number_of_pairs]
 
+    # Pairs with an infinite distance are not allowed (non-candidate events, see --candidate-threshold)
+    flat_indices = [k for k in flat_indices if np.isfinite(distance_matrix.flat[k])]
+
     # Convert flattened indices back to (event_index, dialogue_index)
     event_indices, dialogue_indices = np.unravel_index(
-        flat_indices, distance_matrix.shape
+        np.asarray(flat_indices, dtype=int), distance_matrix.shape
     )
 
     # Retrieve the corresponding logs and NCD scores
