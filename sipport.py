@@ -151,6 +151,9 @@ def parse_args():
     # reference_sifting_channel mode only
     parser.add_argument("--reference-log-path", dest="reference_log_path", default=None,
                          help="[reference_sifting_channel mode] Path to a plain text file, one log line per line")
+    parser.add_argument("--provenance-path", dest="provenance_path", default=None,
+                        help="[reference_sifting_channel mode] Optional JSON file {dialogue line _ID_: [source log lines]}; "
+                             "lines listed there are scored through their source logs instead of their own text")
     parser.add_argument("--target-reference-channel-count", dest="target_reference_channel_count", type=int, default=None,
                         help="[reference_sifting_channel mode] number of intended reference-event pairs")
     
@@ -441,6 +444,8 @@ def run_generate_headless(
                         cast_block=cast_block,
                         return_usage=True)
         result = {"story": story, "mode": generation_mode, "usage": usage, "error": None}
+        if generation_mode == "dialogue_from_narrative":
+            result["story"], result["dialogue_problems"] = clean_dialogue_reply(story, characters_bios)
     except Exception as e:
         # Mirror dashboard.py's generate_story(): never let an LLM/network
         # failure crash the process -- report it as data instead, same as
@@ -466,11 +471,29 @@ def run_generate_headless(
         "success": result["error"] is None,
         "error": result["error"],
         "story_length_chars": len(result["story"]) if result["story"] else None,
+        "dialogue_problems": result.get("dialogue_problems"),
         "prompt_tokens": usage.get("prompt_tokens") if usage else None,
         "completion_tokens": usage.get("completion_tokens") if usage else None,
         "total_tokens": usage.get("total_tokens") if usage else None,
         "model": usage.get("model") if usage else None,
     })
+
+def clean_dialogue_reply(story, characters_bios):
+    """
+    The dialogue reply as a clean JSON array (see dialogue_json.py), plus the repairs made and any
+    colonist without the asked number of lines. If no array can be read at all, the reply is
+    passed on unchanged and the reason is reported, so the C# side fails the way it did before.
+    """
+    from dialogue_json import line_count_problems, parse_dialogue
+    from story_llm import LINES_PER_COLONIST, colonist_names
+
+    try:
+        entries, problems = parse_dialogue(story)
+    except ValueError as e:
+        return story, [f"dialogue reply not readable, passed on unchanged: {e}"]
+    problems += line_count_problems(entries, colonist_names(characters_bios), LINES_PER_COLONIST)
+    return json.dumps(entries, ensure_ascii=False, indent=2), problems
+
 
 def run_reference_sifting_channel(args):
     """
@@ -512,7 +535,9 @@ def run_reference_sifting_channel(args):
     selection_duration = None
     try:
         t0 = time.perf_counter()
-        pipeline_state = pipeline.run_preprocessing_reference_channel(args.full_log, reference_log_path=args.reference_log_path, seed=args.seed)
+        pipeline_state = pipeline.run_preprocessing_reference_channel(
+            args.full_log, reference_log_path=args.reference_log_path, seed=args.seed,
+            provenance_path=getattr(args, "provenance_path", None))
         preprocessing_duration = time.perf_counter() - t0
 
         t1 = time.perf_counter()
@@ -541,6 +566,8 @@ def run_reference_sifting_channel(args):
             "error": error,
             "distance_matrix": pipeline_state["distance_matrix"].tolist(),
             "target_reference_channel_count": args.target_reference_channel_count,
+            "provenance_path": getattr(args, "provenance_path", None),
+            "reference_lines_with_sources": pipeline_state["reference_lines_with_sources"] if pipeline_state else None,
             "selected_pairs": selection["selected_pairs"]
         })
 

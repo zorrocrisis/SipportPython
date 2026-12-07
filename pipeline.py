@@ -12,6 +12,8 @@ caller) needs; pass its result into dashboard.build_dashboard() for the
 full UI.
 """
 
+import re
+
 from scipy.cluster.hierarchy import linkage, to_tree
 from scipy.spatial.distance import squareform
 
@@ -131,7 +133,7 @@ def run_preprocessing(full_log=None, seed=42):
         "view_data": view_data
     }
 
-def run_preprocessing_reference_channel(full_log=None, reference_log_path=None, seed=42):
+def run_preprocessing_reference_channel(full_log=None, reference_log_path=None, seed=42, provenance_path=None):
     """
     Load + deduplicate the logs, compute the full NCD distance matrix,
     and build the ONE canonical hierarchical-clustering tree. This is
@@ -205,6 +207,13 @@ def run_preprocessing_reference_channel(full_log=None, reference_log_path=None, 
     # collapse_tree_at_threshold) never rebuilds it.
     distance_matrix = compute_ncd_distance_matrix_asymmetric(unique_logs, r_unique_logs)  # square (n x m)
 
+    # With provenance, a dialogue line is scored through the source logs it was written from
+    lines_with_sources = 0
+    if provenance_path:
+        distance_matrix, lines_with_sources = provenance_distance(
+            distance_matrix, unique_logs, [r_short_to_full[r] for r in r_unique_logs],
+            load_provenance(provenance_path))
+
 
     return {
         "full_log": full_log,
@@ -225,5 +234,49 @@ def run_preprocessing_reference_channel(full_log=None, reference_log_path=None, 
         "r_unique_logs": r_unique_logs,
         "r_visibility": r_visibility,
         "r_log_to_temporal_key": r_log_to_temporal_key,
-        "r_log_to_temporal_index": r_log_to_temporal_index
+        "r_log_to_temporal_index": r_log_to_temporal_index,
+        "provenance_path": provenance_path,
+        "reference_lines_with_sources": lines_with_sources,
     }
+
+
+def log_id(full_line):
+    """The _ID_ of a full log line (e.g. "SD1x06"), or None."""
+    m = re.search(r"_ID_(.+?)_", full_line)
+    return m.group(1) if m else None
+
+
+def load_provenance(path):
+    """
+    A provenance file: JSON {dialogue line _ID_: [full source log lines]}, the event logs each
+    spoken dialogue line was written from (written by the C# mod when a line is spoken).
+    """
+    import json
+    with open(path, "r", encoding="utf-8") as f:
+        data = json.load(f)
+    return {str(k): [s for s in v if isinstance(s, str) and s.strip()] for k, v in data.items()}
+
+
+def provenance_distance(own_matrix, unique_logs, reference_full_lines, sources_by_id):
+    """
+    The (events x reference lines) distance matrix with each reference line that has sources scored
+    through them: the smallest NCD from any of its source logs to the event. A line without sources
+    (or not in the provenance file) keeps its own distance. Returns (matrix, lines with sources).
+    """
+    def description(line):
+        m = re.search(r"FullInfo_\s*(.*)", line)
+        return m.group(1).strip() if m else line.strip()
+
+    per_line = [[description(s) for s in sources_by_id.get(log_id(full) or "", [])] for full in reference_full_lines]
+    descs = sorted({d for ds in per_line for d in ds})
+    if not descs:
+        return own_matrix, 0
+    to_sources = compute_ncd_distance_matrix_asymmetric(unique_logs, descs)   # (events x sources)
+    col = {d: i for i, d in enumerate(descs)}
+    out = own_matrix.copy()
+    used = 0
+    for j, ds in enumerate(per_line):
+        if ds:
+            out[:, j] = to_sources[:, [col[d] for d in ds]].min(axis=1)
+            used += 1
+    return out, used

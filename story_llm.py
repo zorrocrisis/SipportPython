@@ -217,6 +217,26 @@ def _post_with_retry(url, headers, json_payload, timeout):
     return response
  
 
+LINES_PER_COLONIST = 3
+
+
+def colonist_names(characters_bios):
+    """Full names of the colonists in a bios text (its "Name: ..." lines), in order."""
+    return [line[len("Name:"):].strip() for line in characters_bios.splitlines()
+            if line.strip().startswith("Name:") and line[len("Name:"):].strip()]
+
+
+def fill_prompt_placeholders(system_prompt, characters_bios):
+    """
+    Fill the placeholders a prompt may contain (a prompt without them is returned unchanged):
+      <<COLONISTS>>   the colonists' full names, from the bios
+      <<LINE_COUNT>>  LINES_PER_COLONIST lines for each of them
+    """
+    names = colonist_names(characters_bios)
+    return (system_prompt.replace("<<COLONISTS>>", ", ".join(names))
+            .replace("<<LINE_COUNT>>", str(LINES_PER_COLONIST * len(names))))
+
+
 def generate_story_llm(characters_bios, supporting_content, mode="narrative", cast_block=None, return_usage=False):
     """
     Call the LLM with the current character bios + selected log
@@ -242,7 +262,7 @@ def generate_story_llm(characters_bios, supporting_content, mode="narrative", ca
         does `story = generate_story_llm(bios, descriptions)`) don't
         need to change.
     """
-    system_prompt = get_prompt(mode)   # also validates the mode
+    system_prompt = fill_prompt_placeholders(get_prompt(mode), characters_bios)   # get_prompt also validates the mode
     MODEL_URL = get_model_url()
     PROVIDER_URL = get_provider_url()
 

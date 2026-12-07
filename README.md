@@ -146,7 +146,9 @@ Each generation mode loads its system prompt from `prompts/<mode>.txt`; edit tho
 
 1. **Narrative from logs (`mode="narrative"`)**: turns the selected log events and character bios into a prose chronicle.
 2. **Dialogue from logs (`mode="dialogue"`)**: turns the selected log events and character bios directly into character dialogue.
-3. **Dialogue from narrative (`mode="dialogue_from_narrative"`)**: converts a previously generated narrative into character dialogue (JSON lines with `colonist`, `line`, `reported`, `reply`).
+3. **Dialogue from narrative (`mode="dialogue_from_narrative"`)**: converts a previously generated narrative into character dialogue (JSON lines with `colonist`, `line`, `reported`, `reply`, `sources`). `sipport.py` cleans the reply before printing it (`dialogue_json.py`): it repairs the format errors seen so far (unquoted or missing keys, a misspelt `colonist` key, a source number in place of `[N]`), and reports each repair, plus any colonist without 3 lines, in `dialogue_problems`.
+
+A prompt may contain two placeholders, filled from the bios before the call (`story_llm.fill_prompt_placeholders`): `<<COLONISTS>>` (the colonists' full names) and `<<LINE_COUNT>>` (3 lines for each).
 
 All modes accept an optional **cast block**: a list of the other characters appearing in the events (raiders, visitors, tamed animals, ...), built by the C# mod, so the LLM knows who they are.
 
@@ -267,7 +269,7 @@ The headless modes are called by the C# RimWorld mod. Each prints one line of JS
 | :--- | :--- | :--- |
 | `preprocess` | Loads the logs and builds the clustering tree. | `--full-log`, `--bios-log` |
 | `select` | Preprocessing, then selects a final log pool. | `--ncd-threshold`, `--control`, `--strategy`, `--depth`, `--target-count`, `--seed` |
-| `reference_sifting_channel` | Preprocessing with past dialogue, then selects event-dialogue pairs for the reference channel. | `--full-log`, `--reference-log-path`, `--target-reference-channel-count` |
+| `reference_sifting_channel` | Preprocessing with past dialogue, then selects event-dialogue pairs for the reference channel. With `--provenance-path`, a dialogue line listed there is scored through its source logs (the smallest NCD from any of them to the event) instead of its own text. | `--full-log`, `--reference-log-path`, `--target-reference-channel-count`, `--provenance-path` |
 | `generate_from_logs` | Calls the LLM on an already-selected log pool (no preprocessing, no scipy/numpy import). | `--final-log-pool`, `--bios-log`, `--generation-mode`, `--cast-block-path` |
 | `generate_from_narrative` | Calls the LLM on an already-generated narrative. | `--input-narrative-path`, `--bios-log`, `--generation-mode`, `--cast-block-path` |
 
@@ -280,6 +282,9 @@ python sipport.py select --full-log "logs.txt" --bios-log "bios.txt" --ncd-thres
 
 # Reference channel: pair this session's events with past dialogue lines
 python sipport.py reference_sifting_channel --full-log "logs.txt" --reference-log-path "dialogue_logs.txt" --target-reference-channel-count 6
+
+# The same, scoring each dialogue line through its source logs ({"<dialogue _ID_>": ["<full source log line>", ...]})
+python sipport.py reference_sifting_channel --full-log "logs.txt" --reference-log-path "dialogue_logs.txt" --target-reference-channel-count 6 --provenance-path "dialogue_provenance.json"
 
 # Narrative from a pre-selected log pool, with a cast block
 python sipport.py generate_from_logs --final-log-pool "selected_logs.txt" --bios-log "bios.txt" --generation-mode narrative --cast-block-path "cast_block.txt"
