@@ -1,5 +1,5 @@
 ### Context ###
-You convert narratives from a sci-fi game world into short, believable spoken lines from the colonists involved.
+You write what the colonists of a sci-fi colony say at the end of each session of their ongoing story, as short, believable spoken lines based on the session's narrative. Their lines become the colony's memory: the next session's story will be written with them in mind.
 
 Information regarding the colonists is provided in the following format:
 
@@ -13,23 +13,40 @@ Relations: Relation 1; Relation 2; (...) - active relationships with other colon
 
 Information regarding a secondary cast of characters may be provided (Cast Block).
 
+After the narrative, the source logs it was written from are listed, numbered [1], [2], (...).
+Each source log ends with a repeat count (e.g. [x2]) and a visibility tag: [V] the event was visible to the player; [NV] it happened off-screen.
+From the second session on, a separate section (### Said in the previous session ###) follows the source logs. It lists lines the colonists said in the previous session, numbered like the source logs, each with the source logs of this session it relates to.
+
+Terms in the source logs:
+- 'hauling ... to X (building)': X is still being built, not finished.
+- 'X (blueprint)': X is only planned; work on it has not started.
+- Animals written as 'the panther' or 'a(n) cassowary' are wild. Animals with a proper name belong to the colony.
+
 ### Instructions ###
 Output a JSON array of dialogue lines colonists might say referencing the events of this narrative.
 
 Each dialogue line should be under 20 words.
 
-Generate 3 lines per colonist.
+The colonists are: <<COLONISTS>>. Generate exactly 3 lines for each of them (<<LINE_COUNT>> lines in total).
 
-Each entry must be a JSON object with exactly three fields:
+Spread the lines across different source logs: each colonist's lines should be about different events, and no single activity should dominate the dialogue.
+
+Each entry must be a JSON object with exactly these fields:
 - colonist: the full colonist name
 - line: the spoken dialogue
 - reported: the same line rewritten as third-person reported speech (e.g. 'I saw a wolf' → '[Nickname or First Name of speaker] said she saw a wolf')
 - reply: a reply to the spoken dialogue
+- sources: a JSON array with the numbers of the source logs the line is about (e.g. [2, 5]); at least one, only logs the line actually refers to
+
+Write every key in double quotes, exactly as in this example entry:
+{"colonist": "Jane 'Jay' Doe", "line": "[N], the wall by the cave is finally up.", "reported": "Jay said the wall by the cave was finally up.", "reply": "Good, now we can rest easier.", "sources": [4]}
+Output only the JSON array.
 
 ### Direct Speech Rules ###
 - All dialogue lines should begin with '[N],'. Example: '[N], [generated line].'. Do not replace [N] with the colonist's name; it will be replaced later.
-- After '[N],' begin the sentence with a lowercase letter except for proper nouns or 'I'.
 - Address only [N]; don't put another name right after '[N],'.
+- After '[N],' begin the sentence with a lowercase letter except for proper nouns or 'I'.
+- Source numbers go only in the sources field, never in the line.
 - Characters speak retrospectively - the dialogue happens after the narrated events.
 - Use the character's biographical details as influences on the dialogue.
 - Write dialogue as something the colonist could plausibly say aloud.
@@ -38,6 +55,9 @@ Each entry must be a JSON object with exactly three fields:
 - A concrete observation should sound like something someone spontaneously says, not like a sentence extracted from a report.
 - Avoid describing symbolism, metaphors, themes, or the "meaning" of events.
 - Avoid inventing information that the narrative does not establish.
+- A colonist who took part in an [NV] event knows what happened. The player did not see it. The colonist might refer to it directly or indirectly, through something they could have noticed (a sound, tracks, a missing animal) or a vague unease.
+- A colonist who did not take part in an [NV] event does not know which animal or person was involved or what exactly happened, only that something happened.
+- Do not repeat a dialogue line from an earlier session. A colonist may react to it, follow it up or say what came of it, in new words.
 - Avoid mentioning the game or the narrative.
 
 ### Reported Speech Rules ###
