@@ -12,7 +12,7 @@ The final log pool as the C# mod writes it (final_pool.json), and the two LLM in
 channel put in the pool, each with the events it was paired with ("related") and, if known, the
 event logs it was itself written from ("sources", from the provenance file).
 
-Narrative input (generate_from_logs): the event labels, then a "### Said in the previous session ###"
+Narrative input (generate_from_logs): the event labels, then a "### Said in earlier sessions ###"
 section with each memory line and its related events as text.
 Dialogue input (generate_from_narrative): the narrative, then "### Source Logs ###" with the events
 numbered [1]..[n] and the memory section numbered on from [n+1], each memory line with the numbers of
@@ -25,6 +25,7 @@ The same format is built by experiments/corpus_generate.py for the offline corpu
 import json
 import re
 
+MEMORY_HEADER = "### Said in earlier sessions ###"   # named in prompts/narrative.txt and dialogue_from_narrative.txt
 TAGS = re.compile(r"(\[x\d+\])?(\[N?V\])?\s*$")
 ID = re.compile(r"_ID_([^_]+)_")
 
@@ -72,7 +73,7 @@ def related_indices(pool):
 
 
 def memory_section(pool, numbered):
-    """The "### Said in the previous session ###" section ("" without memory)."""
+    """The "### Said in earlier sessions ###" section ("" without memory), memory in file order (oldest first)."""
     events, n = pool["events"], len(pool["events"])
     rows = []
     for k, (m, rel) in enumerate(zip(pool["memory"], related_indices(pool))):
@@ -82,7 +83,7 @@ def memory_section(pool, numbered):
         else:
             rows.append(f"- {plain(m['label'])}" + "".join(
                 f"\n  Related event this session: {plain(events[j]['label'])}" for j in rel))
-    return "\n\n### Said in the previous session ###\n" + "\n".join(rows) if rows else ""
+    return "\n\n" + MEMORY_HEADER + "\n" + "\n".join(rows) if rows else ""
 
 
 def narrative_input(pool):

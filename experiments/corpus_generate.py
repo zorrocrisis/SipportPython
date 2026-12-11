@@ -71,6 +71,9 @@ SOURCES_PROMPT = paths.EXPERIMENTS_DIR / "corpus_prompts" / "dialogue_from_narra
 SESSION_DIR = re.compile(r"^s(\d+)$", re.IGNORECASE)
 
 SHARE, TOTAL, AC_SEED, VARIANT = 0.5, 12, 42, "nearest"
+# How many previous sessions' generated dialogue the RC reads. Every run before Dec 2026 read only the
+# previous session's (1); outputs with another value go to generated/<condition>_ref<N>/.
+REFERENCE_SESSIONS = 2
 # condition -> (does the RC score past dialogue through its sources?, CC candidates, reference share)
 CONDITION_SPECS = {
     "original": (False, "all", SHARE),
@@ -345,26 +348,34 @@ def last_timestamp(path):
     return last
 
 
+def output_name(cond, reference_sessions):
+    """
+    The output folder of a condition: its name when the RC reads only the previous session's dialogue
+    (how every earlier run was made), with "_ref<N>" when it reads the last N sessions'.
+    """
+    return cond if reference_sessions == 1 else f"{cond}_ref{reference_sessions}"
+
+
 def run_session(colony, sdir, n, cond, earlier, dry_run, use_cast=True, overwrite=False,
-                dialogue_prompt=SOURCES_PROMPT, narrative_prompt=None):
+                dialogue_prompt=SOURCES_PROMPT, narrative_prompt=None, reference_sessions=1):
     """
     earlier: list of (session dir, n) before this one (same colony).
     Returns a summary dict; writes sdir/generated/<cond>/, unless it already exists and overwrite is off.
     """
     use_provenance, cc_candidates, share, *rest = CONDITION_SPECS[cond]
     variant, cap = rest if rest else (VARIANT, None)
-    gen = sdir / "generated" / cond
+    out = output_name(cond, reference_sessions)
+    gen = sdir / "generated" / out
     if (gen / "meta.json").exists() and not overwrite:
         return {"session": sdir.name, "cond": cond, "new_calls": 0, "kept": True}
-    gen.mkdir(parents=True, exist_ok=True)
     events_path = sdir / "formatted_event_logs.txt"
     bios_text = load_bios_text(sdir / "character_bios.txt")
 
-    # RC reference: the previous session's generated dialogue in this condition only (its provenance
-    # already ends in event logs, so older sessions aren't needed to resolve it)
+    # RC reference: the generated dialogue of the last `reference_sessions` sessions in this condition (and
+    # output). Each line's provenance comes from its own session and already ends in event logs.
     ref_lines, sources_by_id = [], {}
-    for edir, _ in earlier[-1:]:
-        eg = edir / "generated" / cond
+    for edir, _ in earlier[-reference_sessions:]:
+        eg = edir / "generated" / out
         if not (eg / "dialogue_logs.txt").exists():
             raise RuntimeError(f"{eg} has no dialogue_logs.txt: run the earlier session first")
         ref_lines += [l for l in (eg / "dialogue_logs.txt").read_text(encoding="utf-8").splitlines() if l.strip()]
@@ -372,6 +383,7 @@ def run_session(colony, sdir, n, cond, earlier, dry_run, use_cast=True, overwrit
         sources_by_id.update({k: v["sources"] for k, v in prov.items()})
 
     if ref_lines:
+        gen.mkdir(parents=True, exist_ok=True)
         ref_path = gen / "rc_reference.txt"
         ref_path.write_text("\n".join(ref_lines) + "\n", encoding="utf-8")
         ctx = CorpusContext(events_path=events_path, dialogue_path=ref_path,
@@ -418,7 +430,9 @@ def run_session(colony, sdir, n, cond, earlier, dry_run, use_cast=True, overwrit
                 else:
                     rows.append(f"- {plain(pool[i])}" + "".join(f"\n  Related event this session: {plain(pool[j])}"
                                                              for j in rel))
-            return "\n\n### Said in the previous session ###\n" + "\n".join(rows) if rows else ""
+            # Runs with one reference session used the old header (and its prompts); see output_name
+            header = "### Said in the previous session ###" if reference_sessions == 1 else "### Said in earlier sessions ###"
+            return "\n\n" + header + "\n" + "\n".join(rows) if rows else ""
 
         pool_text = "\n\n".join(p["label"] for p in pool[:n_events]) + memory_section(False)
     else:
@@ -534,6 +548,7 @@ def run_session(colony, sdir, n, cond, earlier, dry_run, use_cast=True, overwrit
                     srcs.append(s)
         provenance[did] = {"cited": cited, "sources": srcs}
 
+    gen.mkdir(parents=True, exist_ok=True)   # only now: a dry run that stops early leaves no empty folder
     (gen / "pool.txt").write_text(pool_text + "\n", encoding="utf-8")
     (gen / "narrative.md").write_text(narr["text"].strip() + "\n", encoding="utf-8")
     (gen / "dialogue.json").write_text(json.dumps(entries, ensure_ascii=False, indent=2), encoding="utf-8")
@@ -543,7 +558,8 @@ def run_session(colony, sdir, n, cond, earlier, dry_run, use_cast=True, overwrit
             "params": {"share": share, "total": TOTAL, "ac_seed": AC_SEED, "cc_variant": variant,
                        **({"cc_cap": cap} if cap else {}),
                        "cc_candidates": cc_candidates, "similarity": "ncd", "cast_block": cast_block},
-            "reference_sessions": [e.name for e, _ in earlier[-1:]], "reference_lines": len(ref_lines),
+            "output": out, "reference_session_limit": reference_sessions,
+            "reference_sessions": [e.name for e, _ in earlier[-reference_sessions:]], "reference_lines": len(ref_lines),
             "model": narr["model"], "narrative_prompt": (Path(narrative_prompt).resolve().relative_to(paths.REPO_ROOT).as_posix()
                                  if narrative_prompt else "prompts/narrative.txt"),
             "dialogue_prompt": Path(dialogue_prompt).resolve().relative_to(paths.REPO_ROOT).as_posix(),
@@ -601,7 +617,13 @@ def main():
     ap.add_argument("--dialogue-prompt", type=Path, default=SOURCES_PROMPT,
                     help="dialogue prompt file (default: the current one; "
                          "experiments/corpus_prompts/dialogue_from_narrative_sources_round1.txt is the first round's)")
+    ap.add_argument("--reference-sessions", type=int, default=REFERENCE_SESSIONS,
+                    help="how many previous sessions' dialogue the RC reads (default %(default)s). Outputs go to "
+                         "generated/<condition>_ref<N>/; with 1 they go to generated/<condition>/, where every "
+                         "earlier run (made with 1) is")
     a = ap.parse_args()
+    if a.reference_sessions < 1:
+        ap.error("--reference-sessions must be at least 1")
     if a.system_certs:
         import truststore
         truststore.inject_into_ssl()
@@ -616,15 +638,17 @@ def main():
                 r = run_session(cdir.name, sdir, n, cond, sess[:i], a.dry_run,
                                 use_cast=not a.no_cast_block, overwrite=a.overwrite,
                                 dialogue_prompt=a.dialogue_prompt.resolve(),
-                                narrative_prompt=a.narrative_prompt.resolve() if a.narrative_prompt else None)
+                                narrative_prompt=a.narrative_prompt.resolve() if a.narrative_prompt else None,
+                                reference_sessions=a.reference_sessions)
+                cond_out = output_name(cond, a.reference_sessions)
                 calls += r["new_calls"]
                 if r.get("kept"):
-                    print(f"{cdir.name}/{sdir.name} {cond}: already generated, kept (--overwrite to redo)")
+                    print(f"{cdir.name}/{sdir.name} {cond_out}: already generated, kept (--overwrite to redo)")
                     continue
                 if r.get("pending"):
-                    print(f"{cdir.name}/{sdir.name} {cond}: needs the LLM (dry run stops this chain here)")
+                    print(f"{cdir.name}/{sdir.name} {cond_out}: needs the LLM (dry run stops this chain here)")
                     break
-                print(f"{cdir.name}/{sdir.name} {cond}: {r['lines']} dialogue lines, {r['rc_in_pool']} RC logs in pool, "
+                print(f"{cdir.name}/{sdir.name} {cond_out}: {r['lines']} dialogue lines, {r['rc_in_pool']} RC logs in pool, "
                       f"{r['new_calls']} new calls" + (f"; problems: {r['problems']}" if r["problems"] else ""))
     print(f"done; {calls} new API calls" + (" needed" if a.dry_run else ""))
 

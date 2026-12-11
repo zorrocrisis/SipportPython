@@ -134,7 +134,7 @@ class TestPoolInput:
         from pool_input import narrative_input
         assert narrative_input(POOL) == (
             "Norbert hauling steel x25 to steel stool (building).[x1][V]\n\nThe panther tore the rat.[x2][NV]"
-            "\n\n### Said in the previous session ###\n"
+            "\n\n### Said in earlier sessions ###\n"
             "- Norbert said 'Stumpy, we need steel.'\n"
             "  Related event this session: Norbert hauling steel x25 to steel stool (building).\n"
             "- Krystal said 'Quiet day.'")
@@ -144,7 +144,7 @@ class TestPoolInput:
         assert dialogue_input("The story. \n", POOL) == (
             "The story.\n\n### Source Logs ###\n"
             "[1] Norbert hauling steel x25 to steel stool (building).[x1][V]\n[2] The panther tore the rat.[x2][NV]"
-            "\n\n### Said in the previous session ###\n"
+            "\n\n### Said in earlier sessions ###\n"
             "[3] Norbert said 'Stumpy, we need steel.' (related source logs of this session: [1])\n"
             "[4] Krystal said 'Quiet day.' (related source logs of this session: none)")
 

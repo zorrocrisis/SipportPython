@@ -15,7 +15,7 @@ Information regarding a secondary cast of characters may be provided (Cast Block
 
 After the narrative, the source logs it was written from are listed, numbered [1], [2], (...).
 Each source log ends with a repeat count (e.g. [x2]) and a visibility tag: [V] the event was visible to the player; [NV] it happened off-screen.
-From the second session on, a separate section (### Said in the previous session ###) follows the source logs. It lists lines the colonists said in the previous session, numbered like the source logs, each with the source logs of this session it relates to.
+From the second session on, a separate section (### Said in earlier sessions ###) follows the source logs. It lists lines the colonists said in the last two sessions, oldest first, numbered like the source logs, each with the source logs of this session it relates to.
 
 Terms in the source logs:
 - 'hauling ... to X (building)': X is still being built, not finished.
